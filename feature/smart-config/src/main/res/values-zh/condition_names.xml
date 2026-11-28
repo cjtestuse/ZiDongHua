@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="default_condition_color">颜色条件</string>
+    <string name="default_condition_number">数值条件</string>
+    <string name="default_condition_text">文字条件</string>
+    <string name="default_condition_image">图片条件</string>
+    <string name="default_condition_broadcast">广播条件</string>
+    <string name="default_condition_counter">计数器条件</string>
+    <string name="default_condition_timer">时间条件</string>
+</resources>

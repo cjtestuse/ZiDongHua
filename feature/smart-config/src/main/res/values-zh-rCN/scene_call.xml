@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="item_run_scene_title" tools:ignore="MissingTranslation">调用场景</string>
+    <string name="item_run_scene_desc" tools:ignore="MissingTranslation">执行一个已保存的场景，完成后继续后续动作。</string>
+    <string name="item_run_scene_details_text" tools:ignore="MissingTranslation">调用场景：%1$s</string>
+    <string name="dialog_title_run_scene" tools:ignore="MissingTranslation">调用场景</string>
+    <string name="field_run_scene_scenario_title" tools:ignore="MissingTranslation">场景</string>
+    <string name="message_empty_scene_list_title" tools:ignore="MissingTranslation">暂无可用场景</string>
+    <string name="message_empty_scene_list_desc" tools:ignore="MissingTranslation">请先创建并保存包含规则的场景。</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?attr/colorSurface">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar" style="@style/AppTheme.Widget.Toolbar"
+        app:title="@string/shizuku_self_test_title" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+            android:gravity="center_vertical" android:padding="16dp">
+
+        <androidx.core.widget.NestedScrollView android:layout_width="0dp"
+            android:layout_height="match_parent" android:layout_weight="1" android:fillViewport="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingEnd="16dp">
+                <com.google.android.material.textview.MaterialTextView android:id="@+id/selfTestProgress"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceTitleMedium" android:textColor="?attr/colorPrimary"
+                    android:text="@string/shizuku_self_test_progress_ready" />
+                <com.google.android.material.textview.MaterialTextView android:id="@+id/selfTestInstruction"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginVertical="12dp" android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:text="@string/shizuku_self_test_preparing" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/primaryButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/shizuku_self_test_begin" android:enabled="false" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/diagnosticButton"
+                    style="@style/AppTheme.Widget.TextButtonQuiet" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:visibility="gone" android:text="@string/shizuku_copy_diagnostics" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/cancelButton"
+                    style="@style/AppTheme.Widget.TextButtonQuiet" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="@android:string/cancel" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <com.xm.zidonghua.settings.RecordingSelfTestView
+            android:id="@+id/selfTestBoard" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" />
+    </LinearLayout>
+</LinearLayout>

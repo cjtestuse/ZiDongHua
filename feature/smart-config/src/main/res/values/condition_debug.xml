@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="condition_debug_invalid_area">The detection area is unavailable. Select the area again and check the screen orientation.</string>
+    <string name="condition_debug_missing_image">The reference image could not be loaded. Capture the condition image again.</string>
+    <string name="condition_debug_detector_unavailable">Screen recognition is unavailable. Check screen sharing and recognition model readiness, then retry.</string>
+    <string name="condition_debug_number_missing">No valid number was recognized. Required: %1$s.</string>
+    <string name="condition_debug_number_area_hint">Select complete digits without surrounding text. Time such as 01:08 cannot be directly compared with the number 8.</string>
+    <string name="condition_debug_number_uncertain">Candidate number: %1$s. Recognition confidence is too low.</string>
+    <string name="condition_debug_number_pass">Recognized %1$s; satisfies %2$s.</string>
+    <string name="condition_debug_number_mismatch">Recognized %1$s; does not satisfy %2$s.</string>
+    <string name="condition_debug_confidence">Recognition confidence: %1$s%%; required: at least %2$d%%.</string>
+    <string name="condition_debug_number_hint">The entire numeric value is compared, rather than a digit within it.</string>
+    <string name="condition_debug_recognition_hint">Check the selected area, text size, and clarity before adjusting the confidence requirement.</string>
+    <string name="condition_debug_expected_absent">The target is still detected, but this condition requires it to be absent.</string>
+    <string name="condition_debug_absent_pass">The target is not detected, as required.</string>
+    <string name="condition_debug_present_pass">The target is detected, as required.</string>
+    <string name="condition_debug_not_found">No target meeting the matching requirement was found.</string>
+    <string name="condition_debug_match_score">Match: %1$s%%; required: at least %2$d%%.</string>
+    <string name="condition_debug_absent_hint">Wait for the target to disappear, or check whether this condition should require it to appear.</string>
+    <string name="condition_debug_visual_hint">Check the current screen, selected area, target appearance, and matching requirement.</string>
+    <string name="condition_debug_counter_missing">Counter “%1$s” is missing. Check the counters in this scene.</string>
+    <string name="condition_debug_counter_pass">Counter “%1$s” is %2$s; satisfies %3$s.</string>
+    <string name="condition_debug_counter_mismatch">Counter “%1$s” is %2$s; does not satisfy %3$s. Check its starting value and earlier actions.</string>
+    <string name="condition_debug_reference_counter_missing">Reference counter “%1$s” is unavailable; this check used 0. Correct the counter reference.</string>
+    <string name="condition_debug_timer_pass">The timer has reached its configured duration.</string>
+    <string name="condition_debug_timer_missing">The timer is not running. Check whether this rule is enabled, then restart debugging.</string>
+    <string name="condition_debug_timer_remaining">The timer has not reached its duration; approximately %1$d seconds remain. Wait, then check again.</string>
+    <string name="condition_debug_broadcast_pass">Broadcast received: %1$s.</string>
+    <string name="condition_debug_broadcast_missing">No broadcast received: %1$s. Send it after debugging starts; earlier broadcasts do not satisfy this check.</string>
+    <string name="condition_debug_value_unknown">unknown</string>
+    <string name="condition_debug_details_missing">Detailed values are unavailable for this check. Check the conditions again.</string>
+    <string name="condition_debug_tap_details">Tap to view check details</string>
+    <string name="condition_debug_action_results">Action results</string>
+</resources>

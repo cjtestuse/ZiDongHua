@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="compact_settings_label">Settings</string>
+    <string name="compact_rule_actions">%1$s actions</string>
+    <string name="compact_rule_once">1 pass</string>
+    <string name="compact_rule_count">%1$d passes</string>
+    <string name="compact_rule_trigger_limit">%1$d triggers</string>
+    <string name="compact_rule_trigger_unlimited">Unlimited triggers</string>
+    <string name="compact_rule_all_conditions">All %1$d conditions</string>
+    <string name="compact_rule_any_conditions">Any of %1$d conditions</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <dimen name="editor_list_horizontal_inset">12dp</dimen>
+    <dimen name="editor_list_vertical_inset">2dp</dimen>
+    <dimen name="editor_rule_row_min_height">72dp</dimen>
+    <dimen name="editor_action_row_min_height">72dp</dimen>
+    <dimen name="editor_list_row_padding">8dp</dimen>
+    <dimen name="editor_condition_row_margin">2dp</dimen>
+    <dimen name="editor_condition_content_padding">8dp</dimen>
+    <dimen name="editor_child_row_min_height">56dp</dimen>
+    <dimen name="editor_child_row_padding">4dp</dimen>
+    <dimen name="editor_row_icon_size">24dp</dimen>
+    <dimen name="editor_section_header_top">4dp</dimen>
+    <dimen name="editor_batch_vertical_padding">0dp</dimen>
+</resources>

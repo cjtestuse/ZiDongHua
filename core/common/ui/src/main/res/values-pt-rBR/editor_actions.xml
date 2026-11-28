@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_action_save">Save</string>
+    <string name="editor_action_copy">Copy</string>
+    <string name="editor_action_delete">Delete</string>
+    <string name="editor_action_clear">Clear</string>
+    <string name="editor_action_add">Add</string>
+    <string name="editor_action_record">Record</string>
+    <string name="editor_action_debug">Step debug</string>
+    <string name="editor_action_manage">Manage</string>
+    <string name="editor_action_test">Test recognition</string>
+    <string name="editor_select_all">Select all</string>
+    <string name="editor_clear_selection">Deselect all</string>
+    <string name="editor_exit_selection">Exit selection</string>
+    <string name="editor_selection_count">Selected: %1$d / %2$d</string>
+    <string name="editor_action_undo">Undo</string>
+    <string name="editor_menu_start">Run</string>
+    <string name="editor_menu_pause">Pause</string>
+    <string name="editor_menu_stop">End</string>
+    <string name="editor_menu_config">Configure</string>
+    <string name="editor_menu_debug">Debug</string>
+    <string name="editor_menu_move">Move</string>
+    <string name="editor_menu_help">Help</string>
+    <string name="editor_menu_confirm">Confirm</string>
+    <string name="editor_menu_cancel">Cancel</string>
+    <string name="editor_menu_visibility">Show/hide</string>
+    <string name="editor_menu_continue">Continue</string>
+    <string name="editor_menu_finish">Finish</string>
+    <string name="editor_menu_steps">Steps</string>
+    <string name="editor_menu_add_step">Add step</string>
+    <string name="editor_menu_back">Back</string>
+    <string name="editor_menu_record">Record</string>
+</resources>

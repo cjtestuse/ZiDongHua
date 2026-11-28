@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_section">诊断与日志</string>
+    <string name="diagnostics_export">导出诊断日志</string>
+    <string name="diagnostics_export_description">导出运行、错误和设备信息用于排查，不含输入文字或截图。</string>
+    <string name="diagnostics_clear">清除诊断日志</string>
+    <string name="diagnostics_clear_description">删除本机保存的诊断记录。</string>
+    <string name="diagnostics_retention">日志仅本地保存，总量不超过1MB；记录或导出时清理7天前的记录。</string>
+    <string name="diagnostics_clear_confirmation">清除本机保存的诊断记录？已导出的文件仍需单独删除。</string>
+    <string name="diagnostics_clear_button">清除</string>
+    <string name="diagnostics_exported">诊断日志已导出</string>
+    <string name="diagnostics_cleared">诊断日志已清除</string>
+    <string name="diagnostics_export_failed">导出失败，请检查保存位置后重试。</string>
+    <string name="diagnostics_clear_failed">清除失败，请重试。</string>
+</resources>

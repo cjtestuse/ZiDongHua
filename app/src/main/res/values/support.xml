@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="support_section">Support &amp; Thanks</string>
+    <string name="support_entry">Support the developer</string>
+    <string name="support_toolbar">With thanks</string>
+    <string name="support_welcome_title">Support the maker. Keep good tools growing.</string>
+    <string name="support_welcome_body">If ZiDongHua has helped you, please support its continued development.\n\nYour support encourages me to keep refining its features and making it easier to use.</string>
+    <string name="support_continue">I would like to support you</string>
+    <string name="support_confirm_title">Confirm your support</string>
+    <string name="support_confirm_message">Would you like to support ZiDongHua and help it keep improving?</string>
+    <string name="support_confirm">Confirm support</string>
+    <string name="support_confirm_cancel">Let me think</string>
+    <string name="support_return">Return</string>
+    <string name="support_thanks_title">Your kindness has reached me.</string>
+    <string name="support_thanks_body">Your willingness to support this work is already encouragement enough. You do not need to give anything more, pay, or complete any other task.\n\nI have a small gift for you, too.</string>
+    <string name="support_reveal">See your gift</string>
+    <string name="support_back">Back</string>
+    <string name="support_gift_title">A little gift. A little less effort.</string>
+    <string name="support_gift_body">Record repeated screen interactions to create rules or actions.\n\nLess manual setup. More time for yourself.</string>
+    <string name="support_gift_detail">Record rules · Record actions · Re-record touch gestures</string>
+    <string name="support_activate">Enable recording</string>
+    <string name="support_activating">Opening your gift…</string>
+    <string name="support_retry">Try again</string>
+    <string name="support_activation_failed">The setting could not be saved. Please try again; recording has not been enabled.</string>
+    <string name="support_received_title">This gift is yours.</string>
+    <string name="support_received_body">Recording is now enabled in your rule and action editors.\n\nThank you for your support. May it save you a little more time.</string>
+    <string name="support_finish">Done</string>
+</resources>

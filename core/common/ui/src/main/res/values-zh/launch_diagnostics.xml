@@ -1,0 +1,4 @@
+<resources>
+    <string name="activity_launch_unconfirmed">启动请求已发送，但未确认目标窗口。若未打开，请在设置中导出诊断日志。</string>
+    <string name="activity_launch_rejected">无法发送启动请求，具体原因已记录。请在设置中导出诊断日志。</string>
+</resources>

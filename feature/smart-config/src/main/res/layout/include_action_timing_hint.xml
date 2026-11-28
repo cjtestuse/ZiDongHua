@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:paddingHorizontal="12dp" android:paddingVertical="4dp" android:visibility="gone">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/timing_notice"
+        style="@style/AppTheme.Widget.CardFilled" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:clickable="true" android:focusable="true" app:cardCornerRadius="12dp"
+        app:cardElevation="0dp" app:strokeWidth="0dp" app:cardBackgroundColor="?attr/colorWarningContainer">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp"
+            android:paddingEnd="4dp" android:minHeight="56dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@+id/timing_warning"
+                android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp"
+                android:importantForAccessibility="no" app:srcCompat="@drawable/ic_warning"
+                app:tint="?attr/colorOnWarningContainer"/>
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/timing_gap_title"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:paddingVertical="8dp" android:textAppearance="@style/AppTheme.Type.LabelLarge"
+                android:includeFontPadding="false" android:textColor="?attr/colorOnWarningContainer"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/timing_view_all"
+                style="@style/AppTheme.Widget.TextButtonQuiet" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/timing_review_all"
+                android:textColor="?attr/colorOnWarningContainer"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

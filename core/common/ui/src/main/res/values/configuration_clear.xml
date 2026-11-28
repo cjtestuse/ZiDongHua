@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="configuration_clear">Clear</string>
+    <string name="configuration_clear_rules_title">Clear all rules?</string>
+    <string name="configuration_clear_rules_message">Clear all %1$d rules in this scene. Its name, settings and counters will be kept. Changes take effect after saving.</string>
+</resources>

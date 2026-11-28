@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+<string name="help_slideshow_image_condition_area_title">Detection area</string>
+
+<string name="help_slideshow_image_condition_area_step_2_text">For a custom detection area, drag or resize the selection. A smaller area is usually faster to recognize; include only the positions where the target may appear.</string>
+
+
+<string name="help_slideshow_image_condition_capture_step_3_text">Image detection is more accurate when applied
+        to things to detect that have a lot of borders. It is also faster if the image is smaller, but it will lose
+        confidence if the image is too small and lacks details. Try to keep that in mind when creating new image
+        conditions.\n\nIf you are trying to detect very small things, you might want to use one or several Color Conditions
+        instead, they are more reliable for such cases, and way faster.</string>
+
+
+
+
+<string name="help_slideshow_text_condition_area_step_2_text">For text that may appear in different positions, keep the detection area as small as possible. Larger areas take longer to recognize.\n\nIf the possible positions are known, several smaller conditions can be faster than one large area. Use step debugging to check each condition result.</string>
+
+
+
+
+<string name="button_text_help_next">Next</string>
+
+<string name="help_slideshow_image_condition_capture_step_2_text">Be careful with images containing transparent
+        areas. If the background behind the transparent surface changes, the detection algorithm will detect the changes
+        in color or shape and will not consider it as detected. \n\nTry to avoid transparent parts in your condition
+        while keeping enough static details for detection. You can also change the detection tolerance in order to
+        compensate for the possible changes in small transparent areas. \n\nIf there is a text within the target you
+        want to match, you might want to consider using a Text Condition, as they are less impacted by background
+        change noise.</string>
+
+
+<string name="help_slideshow_number_condition_area_title">Number detection area</string>
+
+<string name="help_slideshow_image_condition_area_step_3_text">Full-screen detection searches the whole screen. It usually takes longer than checking a fixed position or a small area. Use it when the target position is uncertain.</string>
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_1_text">When capturing for an image condition,
+        you need to avoid changing parts such as the background. The capture needs to look as close as possible to what
+        will be displayed when detecting.\n\nTry to always capture as close as possible to the target you want to match
+        while keeping enough details for detection.\n\nNote: You can pinch to zoom to the capture and control more
+        precisely the area.</string>
+
+
+<string name="dialog_title_stop_hint">Stopping a running scenario</string>
+
+<string name="help_slideshow_text_condition_area_step_1_text">Select the complete text with a small margin. Avoid cutting off characters or touching the selection edge.\n\nText recognition always uses original screen pixels. Scene image-search quality does not change OCR input. For small text, enlarge it in the target app where possible, exclude unrelated areas and use the condition preview to check the result.</string>
+
+
+<string name="help_slideshow_number_condition_area_step_1_text">Select the complete number, including its sign and separators, with a small margin. Keep unrelated text outside.\n\nNumber recognition always uses original screen pixels, independent of scene image-search quality. For small digits, enlarge them in the target app where possible and check the number format and detected value in the condition preview.</string>
+
+
+
+
+<string name="help_slideshow_image_condition_capture_title">Image capture</string>
+
+<string name="help_slideshow_text_condition_area_title">Text detection area</string>
+
+<string name="button_text_help_close">Close</string>
+
+
+
+<string name="help_slideshow_image_condition_area_step_1_text">When creating an Image Condition, you can define
+        where the detection will occur on the screen by changing the detection type.\n\nBy default, a new Image
+        Condition will always detect at the same spot as the capture. This is the fastest way for detecting an image.
+        \n\nIf the image you need to detect can be displayed at several places, you then need to use one of the other
+        options.</string>
+
+
+</resources>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">التشخيص والسجلات</string>
+    <string name="diagnostics_export">تصدير سجلات التشخيص</string>
+    <string name="diagnostics_export_description">تصدير الحالات وأنواع الأخطاء ومعلومات الجهاز، دون محتوى السيناريوهات أو النص المُدخل أو لقطات الشاشة.</string>
+    <string name="diagnostics_clear">مسح سجلات التشخيص</string>
+    <string name="diagnostics_clear_description">حذف سجلات التشخيص المحفوظة على هذا الجهاز.</string>
+    <string name="diagnostics_retention">تُحفظ السجلات محليًا فقط، بحد أقصى 1 ميغابايت. تُحذف السجلات الأقدم من 7 أيام عند التسجيل أو التصدير.</string>
+    <string name="diagnostics_clear_confirmation">هل تريد مسح سجلات التشخيص من هذا الجهاز؟ يجب حذف الملفات المصدّرة سابقًا بشكل منفصل.</string>
+    <string name="diagnostics_clear_button">مسح</string>
+    <string name="diagnostics_exported">تم تصدير سجلات التشخيص</string>
+    <string name="diagnostics_cleared">تم مسح سجلات التشخيص</string>
+    <string name="diagnostics_export_failed">تعذّر التصدير. تحقّق من موقع الحفظ وحاول مجددًا.</string>
+    <string name="diagnostics_clear_failed">تعذّر مسح السجلات. حاول مجددًا.</string>
+</resources>

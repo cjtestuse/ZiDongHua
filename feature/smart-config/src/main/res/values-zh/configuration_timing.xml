@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">屏幕操作</string>
+    <string name="config_actions_wait">等待与衔接</string>
+    <string name="config_actions_apps">应用与系统</string>
+    <string name="config_actions_flow">逻辑与管理</string>
+    <string name="config_wait_duration_title">等待一段时间</string>
+    <string name="config_wait_preset">%1$s秒</string>
+    <string name="config_wait_hint">固定等待适合动画缓冲；加载时间不确定时，建议等待条件满足。</string>
+    <string name="config_gap_then">成立分支</string>
+    <string name="config_gap_else">否则分支</string>
+</resources>

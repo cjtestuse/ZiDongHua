@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="settings_section_runtime" tools:ignore="MissingTranslation">运行与兼容性</string>
+    <string name="runtime_compatibility_summary" tools:ignore="MissingTranslation">无障碍服务、后台运行限制与屏幕捕获的排查方法。</string>
+    <string name="settings_section_data_backup" tools:ignore="MissingTranslation">数据与备份</string>
+    <string name="field_import_backup_title" tools:ignore="MissingTranslation">导入备份</string>
+    <string name="field_import_backup_desc" tools:ignore="MissingTranslation">从兼容的 ZIP 备份恢复场景、条件图片和分组。</string>
+    <string name="field_export_backup_title" tools:ignore="MissingTranslation">导出备份</string>
+    <string name="field_export_backup_desc" tools:ignore="MissingTranslation">将全部或选定场景、条件图片和分组保存为 ZIP 文件。</string>
+    <string name="field_export_all_backup_title" tools:ignore="MissingTranslation">导出全部场景</string>
+    <string name="accessibility_recovery_title" tools:ignore="MissingTranslation">无障碍服务未连接</string>
+    <string name="accessibility_recovery_message" tools:ignore="MissingTranslation">系统尚未连接无障碍服务，暂时无法打开场景配置。这不一定表示权限被关闭，可先点击“重试”等待连接。\n\n若每次划掉后台后都会出现，请先取消并在“设置 → 诊断与日志”导出日志，再检查系统无障碍开关和后台运行限制。仍无法恢复时，可将 ZiDongHua 服务关闭后重新开启，再返回继续。</string>
+    <string name="accessibility_recovery_settings" tools:ignore="MissingTranslation">前往设置</string>
+    <string name="accessibility_recovery_retry" tools:ignore="MissingTranslation">重试</string>
+    <string name="accessibility_settings_unavailable" tools:ignore="MissingTranslation">无法打开系统设置。请手动进入手机的无障碍设置，重新开启 ZiDongHua 服务。</string>
+</resources>

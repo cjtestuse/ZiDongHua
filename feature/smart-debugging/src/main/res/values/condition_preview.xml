@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="preview_allowed_difference">Allowed difference</string>
+    <string name="preview_minimum_confidence">Min. confidence</string>
+    <string name="preview_minimum_similarity">Min. similarity</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <dimen name="configuration_form_padding_top">16dp</dimen>
+    <dimen name="configuration_form_padding_bottom">24dp</dimen>
+    <dimen name="configuration_form_spacing">12dp</dimen>
+    <dimen name="configuration_section_spacing">24dp</dimen>
+    <dimen name="configuration_card_padding">16dp</dimen>
+    <dimen name="form_input_padding_vertical">16dp</dimen>
+</resources>

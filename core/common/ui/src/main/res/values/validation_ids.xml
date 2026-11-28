@@ -1,0 +1,6 @@
+<resources>
+    <item type="id" name="configuration_validation_state"/>
+    <item type="id" name="configuration_completion_refresh"/>
+    <item type="id" name="configuration_reveal"/>
+    <item type="id" name="configuration_requirement_label"/>
+</resources>

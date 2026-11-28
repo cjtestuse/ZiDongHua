@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/editor_list_horizontal_inset">
+    <LinearLayout android:id="@+id/batch_normal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/batch_start" style="@style/AppTheme.Widget.TextButtonQuiet"
+            android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/productivity_batch" app:icon="@drawable/ic_batch_select"/>
+        <Space android:id="@+id/batch_spacer" android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/batch_undo" style="@style/AppTheme.Widget.EditorAction"
+            android:text="@string/editor_action_undo" app:icon="@drawable/ic_draft_undo" android:contentDescription="@string/productivity_undo" android:visibility="gone"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/batch_selection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:background="@drawable/bg_editor_list_item" android:paddingHorizontal="8dp"
+        android:paddingVertical="@dimen/editor_batch_vertical_padding" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:baselineAligned="false">
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/batch_count" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="8dp" android:maxLines="1" android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:textAppearance="@style/AppTheme.Type.LabelLarge"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/batch_close" style="@style/AppTheme.Widget.EditorAction"
+                android:text="@string/editor_exit_selection" android:contentDescription="@string/editor_exit_selection"/>
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:id="@+id/batch_all" style="@style/AppTheme.Widget.EditorAction.Batch"
+                android:text="@string/editor_select_all" android:contentDescription="@string/editor_select_all"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/batch_copy" style="@style/AppTheme.Widget.EditorAction.Batch"
+                android:text="@string/editor_action_copy" android:contentDescription="@string/productivity_batch_copy"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/batch_move" style="@style/AppTheme.Widget.EditorAction.Batch"
+                android:text="@string/productivity_batch_move_short" android:contentDescription="@string/productivity_batch_move"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/batch_delete" style="@style/AppTheme.Widget.EditorAction.Batch.Destructive"
+                android:text="@string/editor_action_delete" android:contentDescription="@string/productivity_batch_delete"/>
+            <androidx.constraintlayout.helper.widget.Flow android:layout_width="0dp" android:layout_height="wrap_content"
+                app:constraint_referenced_ids="batch_all,batch_copy,batch_move,batch_delete" app:flow_wrapMode="chain" app:flow_horizontalStyle="packed"
+                app:flow_horizontalBias="0" app:flow_horizontalGap="0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</LinearLayout>

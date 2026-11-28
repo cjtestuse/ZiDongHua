@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+    android:gravity="center_vertical" android:paddingHorizontal="16dp" android:paddingVertical="12dp" android:minHeight="64dp"
+    android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/timing_item_icon"
+        android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="12dp"
+        android:importantForAccessibility="no"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/timing_item_title"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="@style/AppTheme.Type.TitleSmall" android:textColor="?attr/colorOnSurface"/>
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/timing_item_location"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:textAppearance="@style/AppTheme.Type.BodySmall" android:textColor="?attr/colorOnSurfaceVariant"/>
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_marginStart="8dp" android:importantForAccessibility="no"
+        app:srcCompat="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+</LinearLayout>

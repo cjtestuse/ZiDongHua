@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scenario_randomization_default">Décalage aléatoire par défaut</string>
+    <string name="scenario_randomization_default_off">Les règles suivent les valeurs exactes, sauf si elles sont configurées individuellement.</string>
+    <string name="scenario_randomization_default_on">Les règles utilisent de petits décalages aléatoires, sauf si elles sont configurées individuellement. Les trajectoires tactiles enregistrées restent inchangées.</string>
+    <string name="rule_randomization_inherit_on">Suivre la scène (activé)</string>
+    <string name="rule_randomization_inherit_off">Suivre la scène (désactivé)</string>
+    <string name="rule_randomization_on">Activer</string>
+    <string name="rule_randomization_off">Désactiver</string>
+    <string name="rule_randomization_summary_on">Décalages aléatoires activés</string>
+    <string name="rule_randomization_summary_off">Décalages aléatoires désactivés</string>
+    <string name="rule_randomization_effect">%1$s. Concerne les appuis, les balayages et les attentes ; les trajectoires tactiles enregistrées restent inchangées.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_delete_condition">Delete</string>
+    <string name="rule_delete_condition_title">Delete condition?</string>
+    <string name="rule_delete_condition_message">Delete “%1$s” from this rule?</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="toolbar_more">更多选项</string>
+    <string name="toolbar_delete">删除</string>
+    <string name="quick_action_record">录制</string>
+    <string name="copy_selected">复制</string>
+    <string name="copy_selected_count">复制 (%1$d)</string>
+    <string name="toolbar_debug_rule">调试本条规则</string>
+</resources>

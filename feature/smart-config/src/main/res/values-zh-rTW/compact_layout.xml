@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="compact_settings_label">設定</string>
+    <string name="compact_rule_actions">%1$s動作</string>
+    <string name="compact_rule_once">1遍</string>
+    <string name="compact_rule_count">%1$d遍</string>
+    <string name="compact_rule_trigger_limit">觸發%1$d次</string>
+    <string name="compact_rule_trigger_unlimited">不限觸發</string>
+    <string name="compact_rule_all_conditions">全部%1$d條件</string>
+    <string name="compact_rule_any_conditions">任一%1$d條件</string>
+</resources>

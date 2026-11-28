@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="execution_rule_count">规则触发次数上限</string>
+    <string name="execution_gesture_count">当前动作重复次数</string>
+    <string name="execution_gesture_delay">动作后等待（毫秒）</string>
+    <string name="execution_max_duration">场景最长运行时间（分钟）</string>
+    <string name="execution_direct_title">直接执行</string>
+    <string name="execution_direct_desc">未配置条件，开始场景后直接执行动作。点击可添加条件。</string>
+    <string name="execution_direct">直接执行</string>
+    <string name="execution_conditional">满足条件执行</string>
+    <string name="execution_count">%1$d 次</string>
+    <string name="execution_infinite">持续执行</string>
+</resources>

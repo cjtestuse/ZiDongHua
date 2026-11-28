@@ -1,0 +1,11 @@
+* text=auto
+*.bin binary
+*.png binary
+*.webp binary
+*.ttf binary
+*.jar binary
+*.zip binary
+
+# Model dictionaries contain meaningful whitespace; preserve exact model bytes.
+core/smart/detection-models/src/main/assets/models/** -text
+core/smart/detection-models/src/main/assets/models/text/recognize/**/dict.txt whitespace=-blank-at-eol

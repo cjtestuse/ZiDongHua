@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="product_more_actions">More actions</string>
+    <string name="product_edit_info">Edit details</string>
+    <string name="product_rules_summary">Ordinary · %1$d rules</string>
+    <string name="product_scenario_empty">%1$s · Not configured</string>
+    <string name="product_copy">Duplicate</string>
+    <string name="product_delete">Delete</string>
+<string name="product_recording_standard">Standard recording · Accessibility</string>
+    <string name="product_recording_enabled">Passive recording enabled · Shizuku ADB</string>
+    <string name="product_recording_checking">Checking recording availability…</string>
+    <string name="product_recording_attention">Recording needs attention</string>
+</resources>

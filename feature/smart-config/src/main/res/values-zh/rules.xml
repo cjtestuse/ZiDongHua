@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_title">规则</string>
+    <string name="rule_title">规则</string>
+    <string name="rule_conditions_title">条件</string>
+    <string name="rule_condition_type_title">添加条件</string>
+    <string name="rule_move_up">上移</string>
+    <string name="rule_move_down">下移</string>
+    <string name="rule_test_condition">测试识别</string>
+    <string name="rule_default_name">新规则</string>
+    <string name="rule_operator_all">全部</string>
+    <string name="rule_operator_any">任意</string>
+    <string name="rule_enabled_on_start">场景开始时启用本规则</string>
+    <string name="rule_continue_title">沿用当前画面</string>
+    <string name="rule_continue_off">执行后获取新画面，再检查后面的规则。</string>
+    <string name="rule_continue_on">执行后继续使用当前画面检查后面的规则；适合动作不会改变目标画面的情况。</string>
+    <string name="rule_cooldown_title">再次执行间隔</string>
+    <string name="rule_cooldown_desc">整组动作完成后，等待指定时间才能再次执行本规则；等待期间仍会检查其他规则。</string>
+    <string name="rule_more_condition_actions">更多条件操作</string>
+    <string name="rule_fixed_position_required">这组条件可能在未识别到目标时执行，请选择固定点击位置。</string>
+    <string name="rules_empty_title">尚未添加规则</string>
+    <string name="rules_empty_desc">点击右下角按钮新增或录制规则，也可通过顶部按钮复制规则。配置动作即可运行，也可添加触发条件。</string>
+    <string name="rule_enabled_on_start_desc">播放场景时，本规则参与条件检查和动作执行。</string>
+    <string name="rule_disabled_on_start_desc">播放场景时，本规则默认不执行，需要由动作启用后才参与检查。</string>
+</resources>

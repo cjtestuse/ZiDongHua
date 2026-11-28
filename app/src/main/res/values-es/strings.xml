@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">@string/message_permission_desc_accessibility</string>
+
+    <!--
+      - Titles for the dialogs displayed from the activity.
+      - Regular Android dialog title characters size.
+      -->
+    <string name="dialog_title_add_scenario">Nuevo guión</string>
+
+    <!--
+      - Text for menu items.
+      - Should be short and concise.
+      -->
+    <string name="menu_item_title_select_all">Seleccionar todo</string>
+    <string name="menu_item_title_cancel">Cancelar</string>
+    <string name="menu_item_title_search">Buscar</string>
+    <string name="menu_item_title_settings">Ajustes</string>
+    <string name="item_scenario_filter_by_recent">Reciente</string>
+
+    <!--
+      - Text for items in a list or vertical layout.
+      -  * Title should be short and concise.
+      -  * Desc can have more space to describe the title
+      -  * Error have the same space as desc
+      -->
+<string name="item_title_smart_scenario">Normal</string>
+
+    <!--
+      - Empty list messages.
+      - Views handles any length here, but try to be concise.
+      -->
+    <string name="message_empty_scenario_list">Crea tu primer guión y empieza a automatizar tareas en tu teléfono</string>
+
+    <!--
+      - Messages.
+      - Views handles any length here, so no limitations.
+      -->
+    <string name="message_delete_scenario">Esto eliminará %1$s. Estás seguro ?</string>
+
+    <!--
+      - Section titles.
+      - Should be short and concise.
+      -->
+
+    <!--
+      - Toast messages.
+      - Can be pretty long (2 lines).
+      -->
+    <string name="toast_denied_foreground_permission">No se pudo abrir la configuración. Revisa accesibilidad y superposición, o exporta el diagnóstico.</string>
+
+    <!--
+      - TextButton content.
+      - Should be short and concise.
+      -->
+    <string name="button_text_create_scenario">Crear un guión</string>
+
+    <!--
+      - Content description texts.
+      - They are use as accessibility texts for visually impaired people. They will not be displayed but spoken.
+      -->
+    <string name="content_desc_add_scenario">Crear un nuevo guión</string>
+
+    <!-- Default name when creating a new scenario -->
+    <string name="default_scenario_name">Nombre predeterminado</string>
+
+    <!-- Settings Activity  ======================================================================================== -->
+
+    <string name="activity_settings_title">Ajustes</string>
+
+    <string name="field_force_entire_screen_title">Forzar pantalla completa</string>
+    <string name="field_force_entire_screen_desc">Fuerce el selector de captura de pantalla a \"Pantalla completa\". Puede que no funcione dependiendo de su dispositivo</string>
+
+    <string name="field_input_block_workaround_title">Desbloquear pantalla táctil</string>
+    <string name="field_input_block_workaround_desc">En dispositivos Pixel con Android 15, el uso de un control automático puede bloquear la pantalla táctil.\nPara desbloquearla, debes tocar la pantalla con varios dedos al mismo tiempo. Esta configuración intenta simular esto cada 10 segundos.</string>
+
+</resources>

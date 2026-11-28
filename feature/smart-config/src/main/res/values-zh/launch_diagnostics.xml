@@ -1,0 +1,4 @@
+<resources>
+    <string name="launch_diagnostic_dispatched_status">请求已发送 · 目标尚未确认</string>
+    <string name="launch_diagnostic_pending_notice">本步结束时已发送启动请求，尚未确认目标窗口。目标可能进入登录或授权页；最终观察结果可在「设置 → 导出诊断日志」中查看。</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="product_ui_save">保存</string>
+    <string name="product_ui_back">返回上一级</string>
+    <string name="product_ui_manage">管理</string>
+    <string name="product_ui_execution">执行设置</string>
+    <string name="product_ui_expand">展开</string>
+    <string name="product_ui_collapse">收起</string>
+    <string name="product_ui_editor_context">%1$s：%2$s</string>
+</resources>

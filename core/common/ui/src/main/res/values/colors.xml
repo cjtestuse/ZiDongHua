@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+    <color name="warning_container">#FFF1D6</color>
+    <color name="on_warning_container">#6B4100</color>
+<color name="listBackground">@color/surface</color>
+
+<color name="overlayMenuButtons">#FFFFFF</color>
+    <color name="overlayViewPrimary">#FFFFFF</color>
+<color name="overlayClickSelectorBackground">#77000000</color>
+    <color name="overlayActionsBriefBackground">#99000000</color>
+    <color name="overlayGestureRecorder">#FFF00006</color>
+
+<color name="event_conditions_color">@color/md_theme_light_primary</color>
+    <color name="event_actions_color">@color/md_theme_light_primary</color>
+<color name="event_test_color">@color/md_theme_light_onSurface</color>
+
+    <!-- Material 3 Theme colors -->
+<color name="md_theme_light_primary">#355EC9</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E7EDFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#244A9D</color>
+    <color name="md_theme_light_secondary">#5C697D</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#E9EDF5</color>
+    <color name="md_theme_light_onSecondaryContainer">#354359</color>
+    <color name="md_theme_light_tertiary">#006C64</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#D5F3EB</color>
+    <color name="md_theme_light_onTertiaryContainer">#005048</color>
+    <color name="md_theme_light_error">#A53F3F</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#93000A</color>
+<color name="md_theme_light_onBackground">#202938</color>
+<color name="md_theme_light_onSurface">#202938</color>
+    <color name="md_theme_light_surfaceVariant">#EDF1F7</color>
+    <color name="md_theme_light_onSurfaceVariant">#5D6879</color>
+    <color name="md_theme_light_outline">#8893A4</color>
+    <color name="md_theme_light_inverseOnSurface">#F1F3FA</color>
+    <color name="md_theme_light_inverseSurface">#303846</color>
+    <color name="md_theme_light_inversePrimary">#BBC3FF</color>
+<color name="md_theme_light_outlineVariant">#E0E6EF</color>
+<color name="md_theme_dark_onSurface">#DFE3E7</color>
+</resources>

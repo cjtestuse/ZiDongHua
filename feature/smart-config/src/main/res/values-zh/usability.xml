@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="usability_select_counter">选择计数器</string>
+    <string name="usability_discard_title">放弃未保存的修改？</string>
+    <string name="usability_discard">放弃修改</string>
+    <string name="usability_keep_editing">继续编辑</string>
+</resources>

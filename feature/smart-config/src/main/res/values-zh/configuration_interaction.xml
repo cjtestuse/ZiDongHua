@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_conditions_required_title">添加条件</string>
+    <string name="config_conditions_required_hint">点击“新增”添加条件，点击已配置的条件可直接编辑。</string>
+    <string name="config_field_required">请输入名称</string>
+    <string name="config_duration_range">允许范围：%1$s～%2$s</string>
+    <string name="config_integer_range">请输入 %1$s～%2$s 的整数</string>
+    <string name="config_wait_limit">最长等待</string>
+    <string name="config_check_interval">检查间隔</string>
+    <string name="config_gesture_repeat_delay">每次动作后的等待</string>
+    <string name="config_finish">完成</string>
+    <string name="config_copy_edit">复制并编辑</string>
+    <string name="config_finish_draft">完成，返回上一级草稿</string>
+    <string name="config_unsaved">未保存 · 修改仅保留在当前草稿</string>
+    <string name="config_branch_actions_required">请添加满足条件后执行的动作。</string>
+    <string name="config_conditions_title">条件</string>
+    <string name="config_conditions_all_desc">全部条件都满足时，条件成立。</string>
+    <string name="config_conditions_any_desc">任意一个条件满足时，条件成立。</string>
+    <string name="config_after_action_delay_hint">每次执行后都会等待，包括最后一次。</string>
+</resources>

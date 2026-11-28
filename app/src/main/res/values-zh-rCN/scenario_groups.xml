@@ -1,0 +1,66 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+<string name="dialog_title_manage_groups">管理分组</string>
+
+<string name="dialog_title_create_group">新建分组</string>
+
+<string name="dialog_title_delete_group">删除分组</string>
+
+<string name="dialog_group_name_hint">分组名称</string>
+
+<string name="default_group_name">默认</string>
+
+<string name="item_scenario_filter_by_favorite">常用</string>
+
+<string name="group_action_create_short">新建</string>
+
+<string name="group_action_delete_short">删除</string>
+
+<string name="content_desc_recording_back_to_editor">返回上一层</string>
+
+<string name="content_desc_recording_finish_recording">结束录制</string>
+
+<string name="content_desc_recording_open_add_step">打开新增步骤菜单</string>
+
+<string name="message_recording_recorder_instruction">录制屏幕操作；暂停后可手动新增或编辑规则、动作。</string>
+<string name="message_recording_recorder_navigation_instruction">录制点击和滑动；从屏幕边缘向内滑动可返回，底部上滑回主页，上滑后停顿打开最近任务。</string>
+
+<string name="message_recording_recorder_preview_click">检测到点击 (%1$d, %2$d)，松手后会加入录制内容。</string>
+
+<string name="message_recording_recorder_preview_swipe">检测到滑动 (%1$d, %2$d) → (%3$d, %4$d)，松手后会加入录制内容。</string>
+
+<string name="message_recording_recorder_replaying">正在预演刚录制的操作（%1$s）。按音量减可取消本次预演。</string>
+
+<string name="message_recording_recorder_added_click">已添加点击 (%1$d, %2$d)。</string>
+
+<string name="message_recording_recorder_added_swipe">已添加滑动 (%1$d, %2$d) → (%3$d, %4$d)。</string>
+
+<string name="message_recording_recorder_added_back">已添加返回步骤。</string>
+
+<string name="message_recording_recorder_added_home">已添加主页步骤。</string>
+
+<string name="message_recording_recorder_added_recents">已添加最近任务步骤。</string>
+
+<string name="message_empty_search_scenario_list">没有匹配当前搜索的场景</string>
+
+<string name="message_empty_group_scenario_list">当前分组还没有场景</string>
+
+<string name="message_empty_filtered_scenario_list">当前筛选条件下没有可见场景</string>
+
+<string name="message_delete_group">删除 %1$s 后，组内场景会移动到“%2$s”。</string>
+
+<string name="message_group_name_empty">请输入分组名称。</string>
+
+<string name="message_group_name_duplicate">已经存在同名分组。</string>
+
+<string name="message_group_name_too_long">分组名称请控制在 24 个字符以内。</string>
+
+<string name="toast_denied_screen_sharing_permission">用户拒绝屏幕共享权限</string>
+
+<string name="button_text_clear_search">清空搜索</string>
+
+<string name="button_text_clear_filters">清除筛选</string>
+
+<string name="input_field_label_scenario_group">分组</string>
+
+</resources>

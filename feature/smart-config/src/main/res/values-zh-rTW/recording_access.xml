@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rules_empty_manual_desc">點選右下角按鈕新增規則，也可透過頂部按鈕複製規則。配置動作即可執行，也可加入觸發條件。</string>
+    <string name="actions_empty_manual_desc">點選右下角按鈕新增動作，也可透過頂部按鈕複製動作。</string>
+</resources>

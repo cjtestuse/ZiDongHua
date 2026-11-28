@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scene_execution_count">场景执行轮数</string>
+    <string name="scene_execution_count_hint">整场结束后重新开始，包含首次执行；最长运行时间约束全部轮次。</string>
+    <string name="scene_unbounded_rule_warning">存在可持续触发的规则，本轮可能无法结束。请检查触发次数或规则的结束路径。</string>
+    <string name="scene_round_boundary">跨场景轮次的衔接</string>
+    <string name="scene_round_boundary_body">上一轮的操作可能改变界面，下一轮将重新检查条件并执行。请确认轮尾与下一轮入口之间的等待保障。</string>
+    <string name="scene_round_progress">场景第 %1$d / %2$d 轮</string>
+    <string name="scene_round_progress_unlimited">场景第 %1$d 轮 · 不限</string>
+    <string name="scene_round_waiting">本轮检查结束，仍有规则等待触发</string>
+    <string name="scene_no_enabled_rules">没有在每轮开始时启用的规则，无法重复执行场景。</string>
+    <string name="recent_run_rounds">完成 %1$d 轮场景</string>
+    <string name="scene_scan_continue">继续检查规则</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_debug_sequence_round">顺序调试 · 第 %1$d 轮</string>
+    <string name="rule_debug_single">单条规则调试</string>
+    <string name="rule_debug_sequence_restart">从头顺序调试</string>
+    <string name="rule_debug_rule_progress">规则 %1$d/%2$d · %3$s</string>
+    <string name="rule_debug_next_rule">下一条规则</string>
+    <string name="rule_debug_finish_round">结束本轮</string>
+    <string name="rule_debug_next_round">下一轮</string>
+    <string name="rule_debug_round_completed">本轮结束 · 已暂停</string>
+    <string name="rule_debug_rule_completed">本规则完成 · 已暂停</string>
+    <string name="rule_debug_all_completed">所有规则已结束 · 结果已保留</string>
+    <string name="rule_debug_skip_disabled">已跳过 · 规则未启用</string>
+    <string name="rule_debug_skip_cooldown">已跳过 · 冷却中</string>
+    <string name="rule_debug_skip_limit">已跳过 · 已达到执行次数</string>
+</resources>

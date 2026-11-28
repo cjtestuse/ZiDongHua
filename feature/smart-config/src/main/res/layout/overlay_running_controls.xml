@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView style="@style/AppTheme.Overlay.FloatingMenu.CardView">
+        <LinearLayout android:id="@+id/menu_items" style="@style/AppTheme.Overlay.FloatingMenu.LayoutButtons">
+            <ImageButton android:id="@+id/btn_play" style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+                android:src="@drawable/ic_pause" android:contentDescription="@string/menu_help_pause_name" />
+            <ImageButton android:id="@+id/btn_move" style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+                android:src="@drawable/ic_move" android:contentDescription="@string/content_desc_move_menu" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

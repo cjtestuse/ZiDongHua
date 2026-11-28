@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">@string/message_permission_desc_accessibility</string>
+    <string name="dialog_title_add_scenario">Kịch bản mới</string>
+    <string name="menu_item_title_select_all">Chọn tất cả</string>
+    <string name="menu_item_title_cancel">Hủy bỏ</string>
+    <string name="menu_item_title_search">Tìm kiếm</string>
+    <string name="menu_item_title_settings">Cài đặt</string>
+    <string name="item_scenario_filter_by_recent">Gần đây</string>
+<string name="item_title_smart_scenario">Thông thường</string>
+    <string name="message_empty_scenario_list">Tạo kịch bản đầu tiên của bạn và bắt đầu tự động hóa các tác vụ trên điện thoại của bạn</string>
+    <string name="message_delete_scenario">Thao tác này sẽ xóa %1$s. Bạn có chắc không?</string>
+    <string name="toast_denied_foreground_permission">Không mở được cấu hình. Kiểm tra trợ năng và quyền hiển thị đè, hoặc xuất nhật ký chẩn đoán.</string>
+    <string name="button_text_create_scenario">Tạo một kịch bản</string>
+    <string name="content_desc_add_scenario">Tạo một kịch bản mới</string>
+    <string name="default_scenario_name">Chưa đặt tên</string>
+    <string name="activity_settings_title">Cài đặt</string>
+    <string name="field_force_entire_screen_title">Buộc toàn bộ màn hình</string>
+    <string name="field_force_entire_screen_desc">Buộc bộ chọn chụp màn hình thành \"Toàn bộ màn hình\". Có thể không hoạt động tùy thuộc vào thiết bị của bạn</string>
+    <string name="field_input_block_workaround_title">Bỏ chặn màn hình cảm ứng</string>
+    <string name="field_input_block_workaround_desc">Trên thiết bị Pixel chạy Android 15, việc sử dụng trình nhấp chuột tự động có thể chặn màn hình cảm ứng.\nĐể bỏ chặn, bạn cần chạm vào màn hình bằng nhiều ngón tay cùng lúc. Cài đặt này cố gắng mô phỏng điều này cứ sau 10 giây.</string>
+
+</resources>

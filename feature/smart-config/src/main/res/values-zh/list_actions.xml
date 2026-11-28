@@ -1,0 +1,21 @@
+<resources>
+    <string name="create_rule">新建规则</string>
+    <string name="copy_rule">复制规则</string>
+    <string name="create_action">新增动作</string>
+    <string name="copy_action">复制动作</string>
+    <string name="create_condition">新增条件</string>
+    <string name="copy_condition">复制条件</string>
+    <string name="insert_before">在前面新增</string>
+    <string name="insert_after">在后面新增</string>
+    <string name="record_before">在前面录制</string>
+    <string name="record_after">在后面录制</string>
+    <string name="delete_list_item">删除</string>
+    <string name="ordered_list_name">%1$d. %2$s</string>
+    <string name="delete_rule_title">删除这条规则？</string>
+    <string name="delete_rule_message">将删除此规则的条件、动作，并清理关联引用。保存场景后生效。</string>
+    <string name="delete_action_title">删除这个动作？</string>
+    <string name="delete_action_message">将从当前列表移除此动作。保存上级配置后生效。</string>
+    <string name="clear_actions_title">清空全部动作？</string>
+    <string name="clear_actions_message">将清空当前列表的全部 %1$d 个动作，保留条件和其他配置。保存上级配置后生效。</string>
+    <string name="actions_empty_list_desc">点击右下角按钮新增或录制动作，也可通过顶部按钮复制动作。</string>
+</resources>

@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+  <string name="recording_touch_add_contact">Add contact</string>
+  <string name="recording_touch_add_point">Insert sample</string>
+  <string name="recording_touch_advanced">Adjust trajectory</string>
+  <string name="recording_touch_apply_point">Apply sample</string>
+  <string name="recording_touch_contact">Contact %1$d · %2$d–%3$d ms</string>
+  <string name="recording_touch_contact_label">Contact trajectory</string>
+  <string name="recording_touch_delete_contact">Delete contact</string>
+  <string name="recording_touch_delete_point">Delete sample</string>
+  <string name="recording_touch_editor_hint">Select a contact and sample to edit position and time, or move and retime the whole gesture. Times are relative to this action.</string>
+  <string name="recording_touch_invalid">Invalid gesture: check time order, screen coordinates and simultaneous contacts (up to 10).</string>
+  <string name="recording_touch_offset_x">Move X (px)</string>
+  <string name="recording_touch_offset_y">Move Y (px)</string>
+  <string name="recording_touch_point">Sample %1$d · %2$d ms</string>
+  <string name="recording_touch_point_label">Sample point</string>
+  <string name="recording_touch_preview_hint">Trajectory illustration only; no touches are sent. Gestures over 10 seconds are previewed faster.</string>
+  <string name="recording_touch_preview_play">Preview trajectory</string>
+  <string name="recording_touch_preview_progress">Trajectory preview progress</string>
+  <string name="recording_touch_rerecord">Record again</string>
+  <string name="recording_touch_speed">Playback speed (0.1–10×)</string>
+  <string name="recording_touch_summary">Up to %1$d fingers · %2$d contacts · %3$d ms</string>
+  <string name="recording_touch_time">Time (ms)</string>
+  <string name="recording_touch_transform">Apply adjustment</string>
+  <string name="recording_touch_x">X position</string>
+  <string name="recording_touch_y">Y position</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/startup_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="24dp" android:background="?attr/colorSurface">
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:layout_width="48dp" android:layout_height="48dp" android:indeterminate="true"/>
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+        android:text="@string/recovery_loading" android:textAppearance="?attr/textAppearanceTitleMedium"/>
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:text="@string/recovery_loading_description" android:gravity="center" android:textAppearance="?attr/textAppearanceBodyMedium"/>
+    <com.google.android.material.button.MaterialButton style="@style/Widget.Material3.Button.TextButton"
+        android:id="@+id/startup_recovery" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:minHeight="48dp" android:text="@string/recovery_shortcut"/>
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/AppTheme.Widget.Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset" android:layout_marginVertical="@dimen/editor_condition_row_margin">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/editor_rule_row_min_height">
+        <ImageView android:id="@+id/condition_type_icon" android:layout_width="@dimen/editor_row_icon_size" android:layout_height="@dimen/editor_row_icon_size" android:layout_marginStart="16dp"
+            android:contentDescription="@string/content_desc_action_icon" android:scaleType="fitCenter"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/condition_name" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:layout_marginTop="@dimen/editor_condition_content_padding" android:textSize="16sp" android:textStyle="normal" android:maxLines="2" android:ellipsize="end"
+            app:layout_constraintStart_toEndOf="@id/condition_type_icon" app:layout_constraintEnd_toStartOf="@id/button_more" app:layout_constraintTop_toTopOf="parent"
+            android:textAppearance="@style/AppTheme.Type.TitleMedium" android:includeFontPadding="false"/>
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/condition_details" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:layout_marginBottom="@dimen/editor_condition_content_padding" android:textSize="14sp" android:maxLines="3" android:ellipsize="end"
+            app:layout_constraintStart_toStartOf="@id/condition_name" app:layout_constraintEnd_toEndOf="@id/condition_name"
+            app:layout_constraintTop_toBottomOf="@id/condition_name" app:layout_constraintBottom_toBottomOf="parent"
+            android:textAppearance="@style/AppTheme.Type.BodyMedium" android:includeFontPadding="false"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_more"
+            style="@style/AppTheme.Widget.IconButton" android:layout_marginEnd="4dp"
+            app:icon="@drawable/ic_more"
+            android:contentDescription="@string/rule_more_condition_actions"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"
+            android:minWidth="@dimen/touch_target_min"
+            android:minHeight="@dimen/touch_target_min"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

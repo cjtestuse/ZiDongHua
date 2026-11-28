@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="journey_empty_smart_hint">点击卡片配置规则与动作，通过悬浮按钮开始运行。</string>
+</resources>

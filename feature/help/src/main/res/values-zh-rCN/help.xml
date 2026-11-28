@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+<string name="help_slideshow_image_condition_area_title">检测区域</string>
+
+<string name="help_slideshow_image_condition_area_step_2_text">自定义检测范围时，可以拖动、缩放选区。区域越小，识别通常越快；只包含目标可能出现的位置即可。</string>
+
+
+<string name="help_slideshow_image_condition_capture_step_3_text">图像检测在应用于具有大量边缘的目标时更为准确。
+        图像越小速度也越快，但如果图像太小且缺乏细节，则会降低置信度。创建新图像条件时请牢记这一点。\n\n如果您尝试检测非常小的物体，
+        可以考虑改用一个或多个颜色条件，它们在此类情况下更加可靠，而且速度更快。</string>
+
+
+
+
+<string name="help_slideshow_text_condition_area_step_2_text">文字可能出现在不同位置时，请尽量缩小检测区域。区域越大，识别耗时通常越长。\n\n如果可能出现的位置已知，可以分别配置较小的文字条件，并用按步调试检查条件结果。</string>
+
+
+
+
+<string name="button_text_help_next">下一步</string>
+
+
+
+
+
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_2_text">请注意含有透明区域的图像。
+        如果透明表面后面的背景发生变化，检测算法将检测到颜色或形状的变化，
+        并不会将其视为已检测到。\n\n尽量避免在条件中出现透明部分，同时保留足够的静态细节用于检测。
+        您也可以更改检测容差，以补偿小型透明区域中可能发生的变化。\n\n如果您想匹配的目标内包含文字，
+        可以考虑使用文字条件，因为文字条件受背景变化噪声的影响较小。</string>
+
+
+<string name="help_slideshow_number_condition_area_title">数字检测区域</string>
+
+<string name="help_slideshow_image_condition_area_step_3_text">全屏检测会在整幅画面中寻找目标，耗时通常高于固定位置或小区域检测。目标位置不确定时再使用。</string>
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_1_text">在为图像条件进行捕获时，
+        需要避免背景等会发生变化的部分。捕获内容需要尽可能接近检测时所显示的内容。\n\n尽量在尽可能靠近您想要匹配的目标位置进行捕获，
+        同时保留足够的细节以供检测。\n\n注意：您可以通过捏合手势缩放捕获区域，以更精确地控制范围。</string>
+
+
+<string name="dialog_title_stop_hint">停止运行提示</string>
+
+<string name="help_slideshow_text_condition_area_step_1_text">框选完整文字，四周留少量空白，避免文字贴边或被裁切。\n\n文字始终按原始屏幕像素识别，场景的图像搜索精度不会改变文字识别的输入。小字识别不稳定时，可在目标应用放大文字、缩小无关区域，再用“测试识别”核对结果。</string>
+
+
+<string name="help_slideshow_number_condition_area_step_1_text">框选完整数值及必要的正负号、分隔符，四周留少量空白，避开附近无关文字。\n\n数字始终按原始屏幕像素识别，不受场景图像搜索精度影响。数字过小时，可在目标应用放大显示，并用“测试识别”核对数字格式与完整识别值。</string>
+
+
+
+<string name="help_slideshow_image_condition_capture_title">图像捕获</string>
+
+<string name="help_slideshow_text_condition_area_title">文字检测区域</string>
+
+<string name="button_text_help_close">关闭</string>
+
+
+
+<string name="help_slideshow_image_condition_area_step_1_text">创建图像条件时，您可以通过更改检测类型来定义
+        检测将在屏幕上的哪个位置进行。\n\n默认情况下，新的图像条件始终会在与捕获相同的位置进行检测。
+        这是检测图像最快的方式。\n\n如果您需要检测的图像可能在多个位置显示，则需要使用其他选项之一。</string>
+
+
+</resources>

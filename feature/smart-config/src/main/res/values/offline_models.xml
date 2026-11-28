@@ -1,0 +1,4 @@
+<resources>
+    <string name="offline_models_manage" translatable="false">管理模型</string>
+    <string name="offline_model_missing" translatable="false">尚未安装，点此本地导入</string>
+</resources>

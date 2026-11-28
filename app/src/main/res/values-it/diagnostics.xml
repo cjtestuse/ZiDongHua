@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">Diagnostica e registri</string>
+    <string name="diagnostics_export">Esporta registri diagnostici</string>
+    <string name="diagnostics_export_description">Esporta stati, tipi di errore e informazioni sul dispositivo, senza scenari, testo inserito o schermate.</string>
+    <string name="diagnostics_clear">Cancella registri diagnostici</string>
+    <string name="diagnostics_clear_description">Elimina la diagnostica salvata sul dispositivo.</string>
+    <string name="diagnostics_retention">I registri restano sul dispositivo, fino a 1 MB. Le voci più vecchie di 7 giorni vengono eliminate durante la registrazione o esportazione.</string>
+    <string name="diagnostics_clear_confirmation">Cancellare la diagnostica del dispositivo? I file già esportati vanno eliminati separatamente.</string>
+    <string name="diagnostics_clear_button">Cancella</string>
+    <string name="diagnostics_exported">Registri diagnostici esportati</string>
+    <string name="diagnostics_cleared">Registri diagnostici cancellati</string>
+    <string name="diagnostics_export_failed">Esportazione non riuscita. Verifica la posizione e riprova.</string>
+    <string name="diagnostics_clear_failed">Impossibile cancellare i registri. Riprova.</string>
+</resources>

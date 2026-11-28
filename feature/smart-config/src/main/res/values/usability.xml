@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="usability_select_counter">Choose counter</string>
+    <string name="usability_discard_title">Discard unsaved changes?</string>
+    <string name="usability_discard">Discard changes</string>
+    <string name="usability_keep_editing">Keep editing</string>
+</resources>

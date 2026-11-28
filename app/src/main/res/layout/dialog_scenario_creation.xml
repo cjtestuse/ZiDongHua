@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/AppTheme.Dialog.BackgroundLayout" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical">
+    <include android:id="@+id/layout_top_bar" layout="@layout/include_dialog_navigation_top_bar"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:clipToPadding="false" android:paddingHorizontal="16dp" android:paddingTop="16dp" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <include android:id="@+id/scenario_name_input_layout" layout="@layout/include_field_text_input"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <include android:id="@+id/scenario_group_input_layout" layout="@layout/include_input_field_dropdown"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

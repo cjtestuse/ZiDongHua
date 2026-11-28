@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scenario_randomization_default">Desplazamiento aleatorio predeterminado</string>
+    <string name="scenario_randomization_default_off">Las reglas usan los valores exactos, salvo que se configuren por separado.</string>
+    <string name="scenario_randomization_default_on">Las reglas usan pequeños desplazamientos aleatorios, salvo que se configuren por separado. Las trayectorias táctiles grabadas no cambian.</string>
+    <string name="rule_randomization_inherit_on">Seguir la escena (activado)</string>
+    <string name="rule_randomization_inherit_off">Seguir la escena (desactivado)</string>
+    <string name="rule_randomization_on">Activar</string>
+    <string name="rule_randomization_off">Desactivar</string>
+    <string name="rule_randomization_summary_on">Desplazamiento aleatorio activado</string>
+    <string name="rule_randomization_summary_off">Desplazamiento aleatorio desactivado</string>
+    <string name="rule_randomization_effect">%1$s. Se aplica a pulsaciones, deslizamientos y esperas; las trayectorias táctiles grabadas no cambian.</string>
+</resources>

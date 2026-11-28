@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="toolbar_more">More options</string>
+    <string name="toolbar_delete">Delete</string>
+    <string name="quick_action_record">Record</string>
+    <string name="copy_selected">Copy</string>
+    <string name="copy_selected_count">Copy (%1$d)</string>
+    <string name="toolbar_debug_rule">Debug this rule</string>
+</resources>

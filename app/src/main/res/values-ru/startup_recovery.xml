@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- English fallback for this new recovery screen. -->
+    <string name="recovery_title">Recovery and diagnostics</string>
+    <string name="recovery_error_title">The app encountered a problem</string>
+    <string name="recovery_loading">Checking startup status</string>
+    <string name="recovery_loading_description">Checking that local data can be read. Your data will not be cleared automatically.</string>
+    <string name="recovery_no_failure">No failure record is available. You can still export local diagnostics or reset the app.</string>
+    <string name="recovery_preserved">Your data has been kept. Export diagnostics first. Retrying preserves data; resetting requires separate confirmation.</string>
+    <string name="recovery_data_format">The local data format does not match this version and cannot be read. No data migration or deletion has been performed.</string>
+    <string name="recovery_data_corrupt">The database could not be read and may be damaged. Export diagnostics, then retry or reset local data.</string>
+    <string name="recovery_storage">Local storage could not be opened or has insufficient space. Check available storage and try again.</string>
+    <string name="recovery_configuration">An error occurred while reading local configuration. Export diagnostics before retrying or resetting.</string>
+    <string name="recovery_native">Android recorded a crash in a native app component. Export diagnostics before retrying.</string>
+    <string name="recovery_anr">Android recorded that the app stopped responding. Export diagnostics before retrying.</string>
+    <string name="recovery_interrupted">Startup checking has not completed. You can export diagnostics here, then try opening the app again.</string>
+    <string name="recovery_unknown">An unexpected error occurred. Its exact cause is not yet known. Export diagnostics and retry; reset local data if the app still cannot open.</string>
+    <string name="recovery_error_code">Error code: %1$s</string>
+    <string name="recovery_retry">Try opening again</string>
+    <string name="recovery_retry_failed">Could not retry, or a newer error was recorded. Reopen recovery and try again after checking available storage.</string>
+    <string name="recovery_shortcut">Recovery and diagnostics</string>
+    <string name="recovery_reset_title">Clear local data</string>
+    <string name="recovery_reset_confirmation">This permanently deletes all scenes, settings, downloaded models and local logs for this app. Export diagnostics first; exported files are kept. The app will close. Open it again and follow the permission prompts. Continue?</string>
+    <string name="recovery_reset_confirm">Clear data</string>
+    <string name="recovery_reset_failed">Data could not be cleared. You can export diagnostics, or open Android app settings to clear this app data manually.</string>
+</resources>

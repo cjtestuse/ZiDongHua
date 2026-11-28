@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">Interação com a tela</string>
+    <string name="config_actions_wait">Espera e sincronização</string>
+    <string name="config_actions_apps">Aplicativos e sistema</string>
+    <string name="config_actions_flow">Lógica e organização</string>
+    <string name="config_wait_duration_title">Esperar um intervalo</string>
+    <string name="config_wait_preset">%1$s s</string>
+    <string name="config_wait_hint">Use espera fixa para animações. Se o carregamento variar, espere uma condição.</string>
+    <string name="config_gap_then">Ramo verdadeiro</string>
+    <string name="config_gap_else">Ramo alternativo</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<string name="shizuku_self_test_pinch">Place two fingers on the middle targets, spread them outward, then lift both.</string>
+    <string name="shizuku_self_test_hold">Keep one finger on the left target, tap the right target twice with another finger, then lift both.</string>
+    <string name="shizuku_self_test_progress_pinch">Step 3 / 4: pinch</string>
+    <string name="shizuku_self_test_progress_hold">Step 4 / 4: hold and overlapping taps</string>
+    <string name="recording_touch_stop_key">Touch crosses the controls. Press Volume Down to stop.</string>
+</resources>

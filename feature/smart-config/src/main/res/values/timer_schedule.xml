@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="timer_schedule_mode_label">Timing mode</string>
+    <string name="timer_mode_delay">Elapsed delay</string>
+    <string name="timer_mode_daily">Every day</string>
+    <string name="timer_mode_weekly">Every week</string>
+    <string name="timer_mode_monthly">Every month</string>
+    <string name="timer_mode_cron">Cron expression</string>
+    <string name="timer_schedule_time">Trigger time: %1$s</string>
+    <string name="timer_schedule_time_title">Choose trigger time</string>
+    <string name="timer_schedule_weekdays">Choose weekdays</string>
+    <string name="timer_schedule_month_day">Day of month</string>
+    <string name="timer_schedule_month_date">Day of month: %1$d</string>
+    <string name="timer_schedule_day_item">Day %1$d</string>
+    <string name="timer_schedule_month_hint">Months without this date are skipped; a plan for day 31 does not run in April.</string>
+    <string name="timer_schedule_cron_label">Cron expression</string>
+    <string name="timer_schedule_cron_hint">Five fields: minute hour day month weekday. Supports *, /, -, and lists. Weekday 0 or 7 is Sunday.</string>
+    <string name="timer_schedule_examples">Examples: 0 8 * * * (daily at 08:00)\n*/15 * * * * (minutes 0, 15, 30, 45 each hour)\n0 8 * * 1-5 (weekdays at 08:00)</string>
+    <string name="timer_schedule_scope">Applies only while the scenario is running and the rule is enabled. It does not wake the phone or start a scenario. Each scheduled minute can match once until a successful execution; missed past times are skipped.</string>
+    <string name="timer_schedule_limit">Repeating schedules still follow this rule’s trigger limit and interval. For an ongoing schedule, set this rule’s trigger limit to unlimited.</string>
+    <string name="timer_schedule_limit_finite">This rule can trigger at most %1$d times. For an ongoing schedule, set its trigger limit to unlimited.</string>
+    <string name="timer_schedule_next_title">Upcoming trigger times</string>
+    <string name="timer_schedule_zone">Uses phone time zone: %1$s</string>
+    <string name="timer_schedule_rule_or">If both day and weekday are restricted, either may match. Nonexistent daylight-saving times are skipped; repeated local times run once.</string>
+    <string name="timer_schedule_daily_summary">Every day at %1$s</string>
+    <string name="timer_schedule_weekly_summary">Every %1$s at %2$s</string>
+    <string name="timer_schedule_monthly_summary">Day %1$d of each month at %2$s</string>
+    <string name="timer_schedule_cron_summary">Cron plan: %1$s</string>
+    <string name="timer_schedule_choose_weekday">Choose at least one weekday.</string>
+    <string name="timer_schedule_error_count">Enter five fields: minute hour day month weekday, without seconds or year.</string>
+    <string name="timer_schedule_error_syntax">Invalid expression. Use numbers, *, /, -, lists, and month or weekday abbreviations.</string>
+    <string name="timer_schedule_error_range">Invalid value or range. Minute 0–59, hour 0–23, day 1–31, month 1–12, weekday 0–7.</string>
+    <string name="timer_schedule_error_step">A step must be a positive integer within the field range.</string>
+    <string name="timer_schedule_error_date">This plan has no valid date; February has no day 30.</string>
+    <string name="timer_schedule_error_length">The expression must not exceed 256 characters.</string>
+    <string name="timer_schedule_debug_wait">The scheduled time has not arrived. Next: %1$s. Matches only within that minute; past missed times are not replayed.</string>
+    <string name="timer_schedule_debug_pass">The scheduled minute is active. A successful action sequence consumes this occurrence and waits for the next one.</string>
+    <string-array name="timer_schedule_weekdays">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+    <string-array name="timer_schedule_weekday_chips">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+</resources>

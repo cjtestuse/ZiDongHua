@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="80dp" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingHorizontal="16dp" android:paddingVertical="12dp"
+    android:background="?attr/selectableItemBackground">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/alphabet_name"
+            style="@style/AppTheme.TextAppearance.ListItemTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false"/>
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/alphabet_desc"
+            style="@style/AppTheme.TextAppearance.ListItemSubText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:includeFontPadding="false"/>
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/text_availability"
+            style="@style/AppTheme.Type.BodySmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/offline_model_missing" android:textColor="?attr/colorError" android:layout_marginTop="4dp" android:visibility="gone"/>
+    </LinearLayout>
+    <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/button_enabled_state"
+        style="@style/AppTheme.Widget.RadioButton" android:layout_width="48dp" android:layout_height="48dp" android:visibility="gone" android:contentDescription="@string/field_text_detection_alphabet_title"/>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/image_installed"
+        android:layout_width="24dp" android:layout_height="24dp" android:layout_margin="12dp" android:src="@drawable/ic_confirm" android:visibility="gone" android:importantForAccessibility="no"/>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_section_execution">运行设置</string>
+    <string name="config_section_repetition">重复执行</string>
+    <string name="config_add_conditions">新增条件</string>
+    <string name="config_add_actions">新增动作</string>
+</resources>

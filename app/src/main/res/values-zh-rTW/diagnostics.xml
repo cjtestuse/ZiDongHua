@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">診斷與日誌</string>
+    <string name="diagnostics_export">匯出診斷日誌</string>
+    <string name="diagnostics_export_description">匯出執行、錯誤與裝置資訊以排查問題，不含輸入文字或截圖。</string>
+    <string name="diagnostics_clear">清除診斷日誌</string>
+    <string name="diagnostics_clear_description">刪除本機儲存的診斷記錄。</string>
+    <string name="diagnostics_retention">日誌僅儲存在本機，總量不超過1MB；記錄或匯出時清理7天前的記錄。</string>
+    <string name="diagnostics_clear_confirmation">清除本機儲存的診斷記錄？已匯出的檔案仍需單獨刪除。</string>
+    <string name="diagnostics_clear_button">清除</string>
+    <string name="diagnostics_exported">診斷日誌已匯出</string>
+    <string name="diagnostics_cleared">診斷日誌已清除</string>
+    <string name="diagnostics_export_failed">匯出失敗，請檢查儲存位置後重試。</string>
+    <string name="diagnostics_clear_failed">清除失敗，請重試。</string>
+</resources>

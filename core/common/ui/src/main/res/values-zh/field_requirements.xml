@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="field_requirement_required">必填</string>
+    <string name="field_requirement_optional">可选</string>
+</resources>

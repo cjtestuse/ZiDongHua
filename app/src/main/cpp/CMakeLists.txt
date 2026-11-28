@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(recording_input C)
+include("${CMAKE_CURRENT_LIST_DIR}/../../../../cmake/BuildPrivacy.cmake")
+add_library(recording_input SHARED input-state.c)
+target_compile_options(recording_input PRIVATE -Wall -Wextra -Werror)
+target_link_options(recording_input PRIVATE "-Wl,-z,max-page-size=16384")

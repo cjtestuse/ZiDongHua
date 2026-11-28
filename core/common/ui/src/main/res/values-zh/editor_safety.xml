@@ -1,0 +1,4 @@
+<resources>
+<string name="editor_saving">保存中…</string>
+    <string name="editor_save_failed">保存失败，修改已保留，请重试。</string>
+</resources>

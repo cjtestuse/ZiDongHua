@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_scenario_channel_group_name">ZiDongHua シナリオ</string>
+    <string name="notification_scenario_channel_low_name">サイレント通知</string>
+    <string name="notification_scenario_channel_default_name">音で通知</string>
+    <string name="notification_scenario_channel_high_name">音とバナー通知</string>
+</resources>

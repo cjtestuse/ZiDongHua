@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="recording_recorder_pause">暂停录制</string>
+    <string name="recording_recorder_resume">继续录制</string>
+    <string name="recording_recorder_paused_hint">已暂停录制。可自由操作手机或编辑步骤，准备好后点击继续录制。</string>
+    <string name="recording_recorder_steps">录制步骤</string>
+</resources>

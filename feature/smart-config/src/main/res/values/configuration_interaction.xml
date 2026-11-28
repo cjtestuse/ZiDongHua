@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_conditions_required_title">Add a condition</string>
+    <string name="config_conditions_required_hint">Use + to add a condition. Tap a condition to edit it.</string>
+    <string name="config_field_required">Enter a name</string>
+    <string name="config_duration_range">Allowed duration: %1$s–%2$s</string>
+    <string name="config_integer_range">Enter a whole number from %1$s to %2$s</string>
+    <string name="config_wait_limit">Maximum wait</string>
+    <string name="config_check_interval">Check interval</string>
+    <string name="config_gesture_repeat_delay">Wait after each action</string>
+    <string name="config_finish">Done</string>
+    <string name="config_copy_edit">Copy and edit</string>
+    <string name="config_finish_draft">Done; return changes to the parent draft</string>
+    <string name="config_unsaved">Unsaved · changes are in this draft</string>
+    <string name="config_branch_actions_required">Add at least one action to execute when the conditions match.</string>
+    <string name="config_conditions_title">Conditions</string>
+    <string name="config_conditions_all_desc">All conditions must match.</string>
+    <string name="config_conditions_any_desc">At least one condition must match.</string>
+    <string name="config_after_action_delay_hint">Wait after every execution, including the last one.</string>
+</resources>

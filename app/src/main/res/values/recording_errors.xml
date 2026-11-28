@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="recording_execution_failed" tools:ignore="MissingTranslation">The recorded operation could not be replayed. It remains in the draft. Check accessibility and screen state, then retry, edit or delete this step.</string>
+    <string name="recording_recording_display_changed" tools:ignore="MissingTranslation">Recording stopped: the display size changed. Keep the recording orientation.</string>
+</resources>

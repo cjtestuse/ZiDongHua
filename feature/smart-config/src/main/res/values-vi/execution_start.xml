@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">Chưa cập nhật xong các nút điều khiển. Không có hành động nào được thực hiện. Vui lòng thử lại.</string>
+</resources>

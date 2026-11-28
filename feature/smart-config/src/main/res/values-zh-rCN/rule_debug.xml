@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rule_debug_title">按步调试</string>
+    <string name="rule_debug_hint">每次确认检查一条规则，或执行一个动作、一次手势重复。顺序调试保留规则间的运行状态，每轮结束暂停；可在调试选项中切换单条规则。退出时可保存或放弃配置修改，音量减退出。人工停顿会影响计时结果。</string>
+    <string name="rule_debug_failed">执行失败：%1$s</string>
+    <string name="rule_debug_initializing">正在准备调试…</string>
+    <string name="rule_debug_running">执行中</string>
+    <string name="rule_debug_stopped">调试已停止，请退出后重新进入。</string>
+    <string name="rule_debug_completed">本组已完成 · 结果已保留</string>
+    <string name="rule_debug_unmet">已暂停 · 条件未满足</string>
+    <string name="rule_debug_no_conditions">没有开始条件，确认后准备执行这组动作。</string>
+    <string name="rule_debug_all_conditions">开始条件：需要全部满足。</string>
+    <string name="rule_debug_any_condition">开始条件：满足任意一项即可。</string>
+    <string name="rule_debug_repetition">本动作第 %1$s / %2$s 次</string>
+    <string name="rule_debug_scene">这一步会完整执行所选场景。</string>
+    <string name="rule_debug_check">检查条件</string>
+    <string name="rule_debug_conditions">条件检查结果</string>
+    <string name="rule_debug_results">调试结果</string>
+    <string name="rule_debug_select">选择要调试的规则</string>
+    <string name="rule_debug_empty">请先配置一条包含动作的完整规则。</string>
+    <string name="rule_debug_help">使用说明</string>
+    <string name="rule_debug_save_title">保存调试修改？</string>
+    <string name="rule_debug_save_message">是否保存本次调试中的配置修改？已执行的手机操作不会撤销。</string>
+    <string name="rule_debug_discard">放弃修改</string>
+    <string name="rule_debug_no_results">暂无执行结果。</string>
+    <string name="rule_debug_save">保存</string>
+    <string name="rule_debug_exit">退出按步调试</string>
+    <string name="rule_debug_waiting">等待确认</string>
+    <string name="rule_debug_failed_status">执行失败</string>
+</resources>

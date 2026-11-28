@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="support_section">支持与致谢</string>
+    <string name="support_entry">支持作者</string>
+    <string name="support_toolbar">一份心意</string>
+    <string name="support_welcome_title">支持作者，让好用继续</string>
+    <string name="support_welcome_body">如果它曾帮到你，请支持作者继续开发。\n\n你的支持，是我持续打磨功能、改善体验的动力。</string>
+    <string name="support_continue">我愿意支持</string>
+    <string name="support_confirm_title">确认这份心意</string>
+    <string name="support_confirm_message">愿意支持 ZiDongHua，陪它一起变得更好吗？</string>
+    <string name="support_confirm">确认支持</string>
+    <string name="support_confirm_cancel">再想想</string>
+    <string name="support_return">返回</string>
+    <string name="support_thanks_title">这份心意，我已经收到了</string>
+    <string name="support_thanks_body">愿意支持，本身就是一份鼓励。你已经不需要再付出什么，也无需额外付费或完成其他操作。\n\n想送你一份回礼，让日常操作更轻松。</string>
+    <string name="support_reveal">看看这份回礼</string>
+    <string name="support_back">上一步</string>
+    <string name="support_gift_title">一份回礼，让操作更轻松</string>
+    <string name="support_gift_body">把重复的屏幕操作录下来，直接生成规则或动作。\n\n少一些逐项配置，多一点留给自己的时间。</string>
+    <string name="support_gift_detail">录制规则 · 录制动作 · 重录手势</string>
+    <string name="support_activate">开启录制</string>
+    <string name="support_activating">正在收好这份礼物…</string>
+    <string name="support_retry">重新开启</string>
+    <string name="support_activation_failed">暂时无法保存开启状态，请重试。录制功能尚未开启。</string>
+    <string name="support_received_title">这份礼物，属于你了</string>
+    <string name="support_received_body">录制功能，已经为你开启。\n现在可以在规则和动作编辑页中使用。\n\n谢谢你的心意，愿它为你省下更多时间。</string>
+    <string name="support_finish">收下这份心意</string>
+</resources>

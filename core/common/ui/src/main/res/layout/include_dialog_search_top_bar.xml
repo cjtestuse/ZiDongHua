@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_top_bar"
+    style="@style/AppTheme.Dialog.TopBar">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_dismiss"
+        style="@style/AppTheme.Widget.ToolbarAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:layout_marginVertical="0dp"
+        android:contentDescription="@string/content_desc_dialog_dismiss"
+        app:icon="@drawable/ic_cancel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/dialog_title"
+        style="@style/AppTheme.Dialog.TopBarTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button_search_cancel"
+        app:layout_constraintStart_toEndOf="@id/button_dismiss"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Dialog title"
+        tools:visibility="visible" android:includeFontPadding="false"/>
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/search_edit"
+        android:visibility="gone"
+        style="@style/Widget.Material3.TextInputEditText.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button_search_cancel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:singleLine="true"
+        android:inputType="text"
+        android:imeOptions="actionSearch"
+        android:drawableStart="@drawable/abc_ic_search_api_material"
+        android:drawablePadding="@dimen/margin_horizontal_default"
+        tools:hint="Search by event name"
+        tools:visibility="gone"
+        android:minHeight="@dimen/form_field_height"
+        android:textAppearance="@style/AppTheme.Type.BodyLarge" android:includeFontPadding="false"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_search_cancel"
+        style="@style/AppTheme.Widget.EditorAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:layout_marginVertical="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button_copy"
+        app:layout_constraintTop_toTopOf="parent"
+        app:icon="@drawable/abc_ic_search_api_material"
+        tools:visibility="visible"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_copy"
+        style="@style/AppTheme.Widget.EditorAction.Primary"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp"
+        android:layout_marginVertical="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:minWidth="48dp"
+        android:contentDescription="@string/copy_selected" android:text="@string/editor_action_copy"
+        app:icon="@drawable/ic_copy"
+        tools:visibility="visible"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

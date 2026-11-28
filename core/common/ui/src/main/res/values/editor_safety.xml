@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<string name="editor_saving">Saving…</string>
+    <string name="editor_save_failed">Save failed. Your changes are still here. Please try again.</string>
+</resources>

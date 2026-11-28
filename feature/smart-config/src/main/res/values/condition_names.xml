@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="default_condition_color">Color condition</string>
+    <string name="default_condition_number">Number condition</string>
+    <string name="default_condition_text">Text condition</string>
+    <string name="default_condition_image">Image condition</string>
+    <string name="default_condition_broadcast">Broadcast condition</string>
+    <string name="default_condition_counter">Counter condition</string>
+    <string name="default_condition_timer">Time condition</string>
+</resources>

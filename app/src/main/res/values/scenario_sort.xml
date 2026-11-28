@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="scenario_sort_title">Sort</string>
+    <string name="scenario_sort_current">Sort: %1$s</string>
+    <string name="scenario_sort_selected">%1$s, selected</string>
+    <string name="scenario_sort_created">Creation time</string>
+</resources>

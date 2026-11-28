@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">Chẩn đoán và nhật ký</string>
+    <string name="diagnostics_export">Xuất nhật ký chẩn đoán</string>
+    <string name="diagnostics_export_description">Xuất trạng thái, loại lỗi và thông tin thiết bị, không gồm nội dung kịch bản, văn bản nhập hay ảnh chụp màn hình.</string>
+    <string name="diagnostics_clear">Xóa nhật ký chẩn đoán</string>
+    <string name="diagnostics_clear_description">Xóa bản ghi chẩn đoán đã lưu trên thiết bị này.</string>
+    <string name="diagnostics_retention">Nhật ký chỉ lưu trên thiết bị, tối đa 1 MB. Bản ghi quá 7 ngày được xóa khi ghi hoặc xuất.</string>
+    <string name="diagnostics_clear_confirmation">Xóa bản ghi chẩn đoán trên thiết bị này? Tệp đã xuất cần được xóa riêng.</string>
+    <string name="diagnostics_clear_button">Xóa</string>
+    <string name="diagnostics_exported">Đã xuất nhật ký chẩn đoán</string>
+    <string name="diagnostics_cleared">Đã xóa nhật ký chẩn đoán</string>
+    <string name="diagnostics_export_failed">Xuất thất bại. Kiểm tra nơi lưu rồi thử lại.</string>
+    <string name="diagnostics_clear_failed">Không thể xóa nhật ký. Hãy thử lại.</string>
+</resources>

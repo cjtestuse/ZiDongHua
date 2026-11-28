@@ -1,0 +1,5 @@
+<resources>
+    <string name="configuration_clear">清空</string>
+    <string name="configuration_clear_rules_title">清空全部规则？</string>
+    <string name="configuration_clear_rules_message">将清空当前场景的全部 %1$d 条规则，保留名称、场景设置和计数器。保存后生效。</string>
+</resources>

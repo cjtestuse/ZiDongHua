@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_debug_title">Step debugging</string>
+    <string name="rule_debug_hint">Confirm one condition check, action or gesture repetition at a time. Sequential debugging preserves state between rules and pauses after each round. Use Debug options to switch to a single rule. On exit, save or discard configuration changes; Volume Down exits. Manual pauses affect timer results.</string>
+    <string name="rule_debug_failed">Failed: %1$s</string>
+    <string name="rule_debug_initializing">Preparing…</string>
+    <string name="rule_debug_running">Executing</string>
+    <string name="rule_debug_stopped">Debugging stopped. Exit and reopen to continue.</string>
+    <string name="rule_debug_completed">Completed · results retained</string>
+    <string name="rule_debug_unmet">Paused · conditions not met</string>
+    <string name="rule_debug_no_conditions">No start conditions. Confirm to prepare this action group.</string>
+    <string name="rule_debug_all_conditions">Start conditions: all must be met.</string>
+    <string name="rule_debug_any_condition">Start conditions: at least one must be met.</string>
+    <string name="rule_debug_repetition">Repetition %1$s / %2$s</string>
+    <string name="rule_debug_scene">This action runs the selected scene in full.</string>
+    <string name="rule_debug_check">Check conditions</string>
+    <string name="rule_debug_conditions">Condition results</string>
+    <string name="rule_debug_results">Debug results</string>
+    <string name="rule_debug_select">Select a rule to debug</string>
+    <string name="rule_debug_empty">Configure a complete rule with actions first.</string>
+    <string name="rule_debug_help">Instructions</string>
+    <string name="rule_debug_save_title">Save debug edits?</string>
+    <string name="rule_debug_save_message">Save the configuration changes made during debugging? Actions already performed on the phone cannot be undone.</string>
+    <string name="rule_debug_discard">Discard</string>
+    <string name="rule_debug_no_results">No results yet.</string>
+    <string name="rule_debug_save">Save</string>
+    <string name="rule_debug_exit">Exit step debugging</string>
+    <string name="rule_debug_waiting">Waiting for confirmation</string>
+    <string name="rule_debug_failed_status">Step failed</string>
+</resources>

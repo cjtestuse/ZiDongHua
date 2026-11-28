@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">@string/message_permission_desc_accessibility</string>
+
+    <string name="dialog_title_add_scenario">新建场景</string>
+
+    <string name="menu_item_title_select_all">全选</string>
+    <string name="menu_item_title_cancel">取消</string>
+    <string name="menu_item_title_search">搜索</string>
+    <string name="menu_item_title_settings">设置</string>
+    <string name="item_scenario_filter_by_recent">最近使用</string>
+<string name="item_title_smart_scenario">普通</string>
+
+    <string name="message_empty_scenario_list">请先创建一个场景，然后开始体验自动化任务</string>
+
+    <string name="message_delete_scenario">将删除「%1$s」。是否确认？</string>
+
+    <string name="toast_denied_foreground_permission">配置打开失败，请检查无障碍与悬浮窗权限；仍失败可导出诊断日志。</string>
+
+    <string name="button_text_create_scenario">创建场景</string>
+
+    <string name="content_desc_add_scenario">新建场景</string>
+
+    <string name="default_scenario_name">默认名称</string>
+
+    <string name="activity_settings_title">设置</string>
+
+    <string name="field_force_entire_screen_title">强制捕获整个屏幕</string>
+    <string name="field_force_entire_screen_desc">将屏幕捕获选择器固定为「整个屏幕」。视设备而定，可能无法生效。</string>
+
+    <string name="field_input_block_workaround_title">解除触控阻塞</string>
+    <string name="field_input_block_workaround_desc">在运行 Android 15 的部分 Pixel 设备上，使用自动点击器可能导致触控暂时无响应。\n可同时以多指触摸屏幕以恢复。本设置将尝试每 10 秒模拟该操作。</string>
+
+</resources>

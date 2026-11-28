@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_label_start_scenario">開啟懸浮選單</string>
+    <string name="tile_label_stop_scenario">關閉懸浮選單</string>
+    <string name="tile_subtext_unavailable">尚未定義情境</string>
+</resources>

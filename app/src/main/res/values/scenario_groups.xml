@@ -1,0 +1,66 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="dialog_title_manage_groups" ns0:ignore="MissingTranslation">Manage groups</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="dialog_title_create_group" ns0:ignore="MissingTranslation">Create group</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="dialog_title_delete_group" ns0:ignore="MissingTranslation">Delete group</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="dialog_group_name_hint" ns0:ignore="MissingTranslation">Group name</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="default_group_name" ns0:ignore="MissingTranslation">Default</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="item_scenario_filter_by_favorite" ns0:ignore="MissingTranslation">Most used</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="group_action_create_short" ns0:ignore="MissingTranslation">New</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="group_action_delete_short" ns0:ignore="MissingTranslation">Delete</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="content_desc_recording_back_to_editor" ns0:ignore="MissingTranslation">Go back</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="content_desc_recording_finish_recording" ns0:ignore="MissingTranslation">Finish recording</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="content_desc_recording_open_add_step" ns0:ignore="MissingTranslation">Open add step menu</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_instruction" ns0:ignore="MissingTranslation">Record screen gestures. Pause to manually add or edit rules and actions.</string>
+<string name="message_recording_recorder_navigation_instruction" tools:ignore="MissingTranslation">Record taps and swipes. Swipe inward from an edge to go back; swipe up from the bottom to go home, or hold at the end for recent apps.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_preview_click" ns0:ignore="MissingTranslation">Tap detected at (%1$d, %2$d). Release to add it.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_preview_swipe" ns0:ignore="MissingTranslation">Swipe detected from (%1$d, %2$d) to (%3$d, %4$d). Release to add it.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_replaying" ns0:ignore="MissingTranslation">Replaying the recorded action (%1$s). Press Volume Down to cancel this preview.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_added_click" ns0:ignore="MissingTranslation">Added tap at (%1$d, %2$d).</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_added_swipe" ns0:ignore="MissingTranslation">Added swipe from (%1$d, %2$d) to (%3$d, %4$d).</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_added_back" ns0:ignore="MissingTranslation">Added a back step.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_added_home" ns0:ignore="MissingTranslation">Added a home step.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_recording_recorder_added_recents" ns0:ignore="MissingTranslation">Added a recent apps step.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_empty_search_scenario_list" ns0:ignore="MissingTranslation">No scenarios match your search</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_empty_group_scenario_list" ns0:ignore="MissingTranslation">There are no scenarios in the current group</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_empty_filtered_scenario_list" ns0:ignore="MissingTranslation">No scenarios are visible with the current filters</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_delete_group" ns0:ignore="MissingTranslation">Delete %1$s? Scenarios inside this group will move to %2$s.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_group_name_empty" ns0:ignore="MissingTranslation">Enter a group name.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_group_name_duplicate" ns0:ignore="MissingTranslation">A group with this name already exists.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="message_group_name_too_long" ns0:ignore="MissingTranslation">Keep the group name within 24 characters.</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="toast_denied_screen_sharing_permission" ns0:ignore="MissingTranslation">User denied screen sharing permission</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="button_text_clear_search" ns0:ignore="MissingTranslation">Clear search</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="button_text_clear_filters" ns0:ignore="MissingTranslation">Clear filters</string>
+
+<string xmlns:ns0="http://schemas.android.com/tools" name="input_field_label_scenario_group" ns0:ignore="MissingTranslation">Group</string>
+
+</resources>

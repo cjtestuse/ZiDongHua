@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_debug_sequence_round">Sequential · Round %1$d</string>
+    <string name="rule_debug_single">Single-rule debugging</string>
+    <string name="rule_debug_sequence_restart">Sequential debugging from the first rule</string>
+    <string name="rule_debug_rule_progress">Rule %1$d/%2$d · %3$s</string>
+    <string name="rule_debug_next_rule">Next rule</string>
+    <string name="rule_debug_finish_round">Finish round</string>
+    <string name="rule_debug_next_round">Next round</string>
+    <string name="rule_debug_round_completed">Round complete · Paused</string>
+    <string name="rule_debug_rule_completed">Rule complete · Paused</string>
+    <string name="rule_debug_all_completed">All rules finished · Results retained</string>
+    <string name="rule_debug_skip_disabled">Skipped · Rule disabled</string>
+    <string name="rule_debug_skip_cooldown">Skipped · Cooling down</string>
+    <string name="rule_debug_skip_limit">Skipped · Execution limit reached</string>
+</resources>

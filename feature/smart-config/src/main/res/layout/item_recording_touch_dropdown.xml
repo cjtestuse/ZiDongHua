@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/AppTheme.Widget.InputDropdown"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+        android:id="@+id/touch_choice"
+        style="@style/AppTheme.Widget.InputDropdownText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/form_field_height"
+        android:inputType="none"
+        android:singleLine="true"
+        android:textAppearance="@style/AppTheme.Type.BodyLarge" android:includeFontPadding="false"/>
+</com.google.android.material.textfield.TextInputLayout>

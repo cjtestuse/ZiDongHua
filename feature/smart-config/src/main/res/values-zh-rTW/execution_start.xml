@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">操作選單未完成更新，本次未執行任何動作。請重試。</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rules_title">Rules</string>
+    <string name="rule_title">Rule</string>
+    <string name="rule_conditions_title">Conditions</string>
+    <string name="rule_condition_type_title">Add condition</string>
+    <string name="rule_move_up">Move up</string>
+    <string name="rule_move_down">Move down</string>
+    <string name="rule_test_condition">Test recognition</string>
+    <string name="rule_default_name">New rule</string>
+    <string name="rule_operator_all">All</string>
+    <string name="rule_operator_any">Any</string>
+    <string name="rule_enabled_on_start">Enable this rule when the scenario starts</string>
+    <string name="rule_continue_title">Continue checking other rules</string>
+    <string name="rule_continue_off">After actions, capture a fresh frame and continue with the remaining rules in this round.</string>
+    <string name="rule_continue_on">Use the current frame to check the remaining rules. Each rule runs at most once per round.</string>
+    <string name="rule_cooldown_title">Repeat interval</string>
+    <string name="rule_cooldown_desc">After the whole action group completes, wait before this rule may run again. Other rules continue during this interval.</string>
+    <string name="rule_more_condition_actions">More condition actions</string>
+    <string name="rule_fixed_position_required">This condition combination may execute without a recognized target. Select a fixed click position.</string>
+    <string name="rules_empty_title">No rules yet</string>
+    <string name="rules_empty_desc">Add or record rules using the bottom-right buttons, or copy them using the top button. Add actions to run directly, or add trigger conditions.</string>
+    <string name="rule_enabled_on_start_desc">This rule participates when the scenario starts.</string>
+    <string name="rule_disabled_on_start_desc">This rule starts disabled. An action must enable it before it can participate.</string>
+</resources>

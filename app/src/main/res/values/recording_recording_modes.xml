@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="settings_section_recording_recording">Recording</string>
+    <string name="field_shizuku_authorization">Shizuku authorization (ADB)</string>
+    <string name="field_shizuku_recording">Record without intercepting touches</string>
+    <string name="shizuku_not_installed">Shizuku is not installed. Tap to view setup.</string>
+    <string name="shizuku_not_running">Start Shizuku using wireless debugging or ADB.</string>
+    <string name="shizuku_need_permission">Not authorized. Tap to request authorization yourself.</string>
+    <string name="shizuku_adb_required">Only Shizuku started with ADB shell is supported.</string>
+    <string name="shizuku_authorized">ADB authorization is ready.</string>
+    <string name="shizuku_checking">Checking whether touch input can be read…</string>
+    <string name="shizuku_available">ADB authorized; touch input is available.</string>
+    <string name="shizuku_input_unavailable">Touch input check failed. Tap authorization to view the reason.</string>
+    <string name="shizuku_enable_failed">Could not enable passive recording</string>
+    <string name="shizuku_failure_input_permission">Shizuku is authorized, but the system denies ADB access to touch devices or their state. Ordinary recording remains available; authorizing again may not resolve this restriction.</string>
+    <string name="shizuku_failure_no_touch_device">No supported multitouch device was found. The touch driver format needs checking.</string>
+    <string name="shizuku_failure_native_library">Could not load the input library. Install the complete updated APK for your phone architecture, then restart Shizuku and retry.</string>
+    <string name="shizuku_failure_input_state">Could not read multitouch state. The current driver interface did not pass the check.</string>
+    <string name="shizuku_failure_probe_timeout">Touch device check timed out. Restart Shizuku and retry.</string>
+    <string name="shizuku_failure_service_error">Input capture service failed. Retry, or copy diagnostics if it fails again.</string>
+    <string name="shizuku_failure_help">Copy the failure reason and device information for troubleshooting. Diagnostics contain no touch paths, screen images or configuration content.</string>
+    <string name="shizuku_retry">Retry</string>
+    <string name="shizuku_copy_diagnostics">Copy diagnostics</string>
+    <string name="shizuku_diagnostics_copied">Diagnostics copied</string>
+    <string name="shizuku_failed">Could not connect to the input service. Check Shizuku and try again.</string>
+    <string name="shizuku_setup_message">Start Shizuku using wireless debugging or ADB, authorize this app, then enable seamless recording here. Wireless debugging is available on Android 11 or later. Restart Shizuku after rebooting the phone. Touch capture is used only for recording and self-tests you start.</string>
+    <string name="shizuku_request_authorization">Request authorization</string>
+    <string name="shizuku_open_manager">Open Shizuku</string>
+    <string name="shizuku_download_manager">Open download page</string>
+    <string name="recording_shizuku_starting">Starting touch observation…</string>
+    <string name="recording_shizuku_recording">Recording without intercepting touches</string>
+    <string name="recording_shizuku_fallback">Shizuku input is unavailable. Switched to ordinary recording.</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="rule_row_actions">Actions : %1$s</string>
+    <string name="rule_row_incomplete">Configuration incomplète · %1$s</string>
+</resources>

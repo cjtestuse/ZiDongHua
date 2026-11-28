@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_top_bar" style="@style/AppTheme.Dialog.TopBar">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_dismiss" style="@style/AppTheme.Widget.ToolbarAction"
+            android:layout_marginHorizontal="4dp" app:icon="@drawable/ic_cancel" android:contentDescription="@string/content_desc_dialog_dismiss"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.textview.MaterialTextView android:id="@+id/dialog_title" style="@style/AppTheme.Dialog.TopBarTitle"
+            app:layout_constraintStart_toEndOf="@id/button_dismiss" app:layout_constraintEnd_toStartOf="@id/button_debug"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_delete" style="@style/AppTheme.Widget.ToolbarAction.Destructive"
+            android:contentDescription="@string/toolbar_delete" android:tooltipText="@string/toolbar_delete"
+            app:icon="@drawable/ic_delete" android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@id/button_save"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_debug" style="@style/AppTheme.Widget.ToolbarAction"
+            android:contentDescription="@string/toolbar_debug_rule" android:tooltipText="@string/toolbar_debug_rule"
+            app:icon="@drawable/ic_wait" android:enabled="false" android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@id/button_copy"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_copy" style="@style/AppTheme.Widget.ToolbarAction"
+            android:contentDescription="@string/copy_selected" android:tooltipText="@string/copy_selected"
+            app:icon="@drawable/ic_copy" android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@id/button_delete"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_save" style="@style/AppTheme.Widget.EditorAction.Primary"
+            android:layout_marginHorizontal="8dp" android:text="@string/editor_action_save" android:contentDescription="@string/content_desc_dialog_save"
+            app:icon="@drawable/ic_confirm" android:visibility="gone" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@+id/save_progress" android:layout_width="20dp" android:layout_height="20dp"
+            android:visibility="gone" android:indeterminate="true" android:importantForAccessibility="no" app:indicatorSize="20dp" app:trackThickness="2dp"
+            app:indicatorColor="?attr/colorOnPrimary" app:layout_constraintStart_toStartOf="@id/button_save" app:layout_constraintTop_toTopOf="@id/button_save"
+            app:layout_constraintBottom_toBottomOf="@id/button_save" android:layout_marginStart="12dp"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/completion_guide" style="@style/AppTheme.Widget.Requirements"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12dp" android:minHeight="48dp"
+        android:gravity="start|center_vertical" android:singleLine="false" android:maxLines="2" android:ellipsize="end" android:visibility="gone"
+        app:icon="@drawable/ic_warning" app:iconGravity="textStart"/>
+</LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

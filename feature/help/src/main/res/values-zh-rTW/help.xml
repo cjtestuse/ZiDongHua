@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+<string name="help_slideshow_image_condition_area_title">偵測區域</string>
+
+<string name="help_slideshow_image_condition_area_step_2_text">自訂偵測範圍時，可以拖曳、縮放選區。區域越小，辨識通常越快；只包含目標可能出現的位置即可。</string>
+
+
+<string name="help_slideshow_image_condition_capture_step_3_text">圖像偵測在應用於具有大量邊緣的目標時更為準確。
+        圖像越小速度也越快，但如果圖像太小且缺乏細節，則會降低信心度。建立新圖像條件時請牢記這一點。\n\n如果您嘗試偵測非常小的物體，
+        可以考慮改用一個或多個顏色條件，它們在此類情況下更加可靠，而且速度更快。</string>
+
+
+
+
+<string name="help_slideshow_text_condition_area_step_2_text">文字可能出現在不同位置時，請盡量縮小偵測區域。區域越大，辨識通常越慢。\n\n若可能出現的位置已知，可以分別設定較小的文字條件，並使用逐步偵錯檢查條件結果。</string>
+
+
+
+
+<string name="button_text_help_next">下一步</string>
+
+
+
+
+
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_2_text">請注意含有透明區域的圖像。
+        如果透明表面後面的背景發生變化，偵測演算法將偵測到顏色或形狀的變化，
+        並不會將其視為已偵測到。\n\n盡量避免在條件中出現透明部分，同時保留足夠的靜態細節用於偵測。
+        您也可以更改偵測容差，以補償小型透明區域中可能發生的變化。\n\n如果您想比對的目標內包含文字，
+        可以考慮使用文字條件，因為文字條件受背景變化雜訊的影響較小。</string>
+
+
+<string name="help_slideshow_number_condition_area_title">數字偵測區域</string>
+
+<string name="help_slideshow_image_condition_area_step_3_text">全螢幕偵測會在整幅畫面中尋找目標，通常比固定位置或小區域偵測耗時。目標位置不確定時再使用。</string>
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_1_text">在為圖像條件進行擷取時，
+        需要避免背景等會發生變化的部分。擷取內容需要盡可能接近偵測時所顯示的內容。\n\n盡量在盡可能靠近您想要比對的目標位置進行擷取，
+        同時保留足夠的細節以供偵測。\n\n注意：您可以透過捏合手勢縮放擷取區域，以更精確地控制範圍。</string>
+
+
+<string name="dialog_title_stop_hint">停止執行提示</string>
+
+<string name="help_slideshow_text_condition_area_step_1_text">框選完整文字，四周保留少量空白，避免文字貼邊或被裁切。\n\n文字一律以原始畫面像素識別，情境的影像搜尋精度不會改變文字識別的輸入。小字識別不穩定時，可在目標應用放大文字、排除無關區域，再測試識別結果。</string>
+
+
+<string name="help_slideshow_number_condition_area_step_1_text">框選完整數值及必要的正負號、分隔符，四周保留少量空白，避開無關文字。\n\n數字一律以原始畫面像素識別，不受情境的影像搜尋精度影響。數字過小時，可在目標應用放大顯示，並測試數字格式與完整識別值。</string>
+
+
+
+<string name="help_slideshow_image_condition_capture_title">圖像擷取</string>
+
+<string name="help_slideshow_text_condition_area_title">文字偵測區域</string>
+
+<string name="button_text_help_close">關閉</string>
+
+
+
+<string name="help_slideshow_image_condition_area_step_1_text">建立圖像條件時，您可以透過更改偵測類型來定義
+        偵測將在螢幕上的哪個位置進行。\n\n預設情況下，新的圖像條件始終會在與擷取相同的位置進行偵測。
+        這是偵測圖像最快的方式。\n\n如果您需要偵測的圖像可能在多個位置顯示，則需要使用其他選項之一。</string>
+
+
+</resources>

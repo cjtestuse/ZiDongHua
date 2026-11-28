@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+<string name="help_slideshow_image_condition_area_title">Área de detección</string>
+
+<string name="help_slideshow_image_condition_area_step_2_text">Al seleccionar \"En área\", el campo de selección de área
+        se habilitará; permitiéndote definir un área de detección.\n\nPor defecto, el área será la misma que el área de captura
+        pero puedes moverla y expandirla. Cuanto mayor sea el área, más lenta será la detección, así que intenta incluir solo
+        las partes interesantes de la pantalla.</string>
+
+
+<string name="help_slideshow_image_condition_capture_step_3_text">La detección de imágenes es más precisa cuando se aplica
+        a cosas a detectar que tienen muchos bordes. También es más rápida si la imagen es más pequeña, pero perderá
+        confianza si la imagen es demasiado pequeña y carece de detalles. Intenta tener eso en cuenta al crear nuevas condiciones
+        de imagen.\n\nSi intentas detectar cosas muy pequeñas, puede que quieras usar una o varias Condiciones de Color
+        en su lugar, son más fiables para esos casos y mucho más rápidas.</string>
+
+
+
+
+<string name="help_slideshow_text_condition_area_step_2_text">Al detectar un texto que puede aparecer en múltiples
+        posiciones, usa el área de detección más pequeña posible. Cuanto mayor sea el área de detección, más lenta será la detección.
+        \n\nSi las diferentes posiciones son conocidas y no aleatorias, puede ser más rápido usar condiciones de texto separadas
+        para cada posición que una con un área muy grande. Puedes probar tus tiempos usando el informe de depuración
+        si estás interesado en la optimización profunda de los tiempos de tu escenario.</string>
+
+
+
+
+<string name="button_text_help_next">Siguiente</string>
+
+
+
+
+
+
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_2_text">Ten cuidado con las imágenes que contienen áreas transparentes.
+        Si el fondo detrás de la superficie transparente cambia, el algoritmo de detección detectará los cambios
+        en color o forma y no lo considerará como detectado. \n\nIntenta evitar partes transparentes en tu condición
+        manteniendo suficientes detalles estáticos para la detección. También puedes cambiar la tolerancia de detección para
+        compensar los posibles cambios en pequeñas áreas transparentes. \n\nSi hay un texto dentro del objetivo que
+        quieres comparar, puede que quieras considerar usar una Condición de Texto, ya que son menos afectadas por los cambios
+        de ruido de fondo.</string>
+
+
+<string name="help_slideshow_number_condition_area_title">Área de detección de números</string>
+
+<string name="help_slideshow_image_condition_area_step_3_text">La última opción, \"Pantalla completa\" cambiará el
+        área de detección a toda la pantalla. \n\nEste es con diferencia el tipo de detección más lento y deberías usarlo solo
+        como último recurso.</string>
+
+
+
+
+<string name="help_slideshow_image_condition_capture_step_1_text">Al capturar para una condición de imagen,
+        debes evitar partes cambiantes como el fondo. La captura debe parecerse lo más posible a lo que
+        se mostrará durante la detección.\n\nIntenta siempre capturar lo más cerca posible del objetivo que quieres comparar
+        manteniendo suficientes detalles para la detección.\n\nNota: Puedes pellizcar para hacer zoom en la captura y controlar con más
+        precisión el área.</string>
+
+
+<string name="help_slideshow_text_condition_area_step_1_text">Selecciona el texto completo con un margen pequeño, sin recortar caracteres.\n\nEl reconocimiento de texto siempre usa los píxeles originales. La calidad de búsqueda de imágenes no cambia la entrada de OCR. Para texto pequeño, amplíalo en la aplicación de destino si es posible, excluye zonas innecesarias y prueba la condición.</string>
+
+
+<string name="help_slideshow_number_condition_area_step_1_text">Selecciona el número completo, con su signo y separadores, y un margen pequeño. Excluye texto ajeno.\n\nSe usan siempre los píxeles originales, sin depender de la calidad de búsqueda de imágenes. Si los dígitos son pequeños, amplíalos en la aplicación de destino cuando sea posible y comprueba el formato y el valor detectado.</string>
+
+
+
+<string name="help_slideshow_image_condition_capture_title">Captura de imagen</string>
+
+<string name="help_slideshow_text_condition_area_title">Área de detección de texto</string>
+
+<string name="button_text_help_close">Cerrar</string>
+
+
+
+<string name="help_slideshow_image_condition_area_step_1_text">Al crear una Condición de Imagen, puedes definir
+        dónde ocurrirá la detección en la pantalla cambiando el tipo de detección.\n\nPor defecto, una nueva Condición de Imagen
+        siempre detectará en el mismo lugar que la captura. Esta es la forma más rápida de detectar una imagen.
+        \n\nSi la imagen que necesitas detectar puede mostrarse en varios lugares, entonces necesitas usar una de las otras
+        opciones.</string>
+
+
+<string name="dialog_title_stop_hint">Cómo detener</string>
+</resources>

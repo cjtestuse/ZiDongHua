@@ -1,0 +1,47 @@
+{
+  "source_project": "https://github.com/Nain57/Smart-AutoClicker",
+  "source_model_release": "https://github.com/Nain57/Smart-AutoClicker/releases/tag/recognition-models-1.0.0",
+  "original_models": "https://github.com/PaddlePaddle/PaddleOCR/tree/release/2.7",
+  "files": [
+    {
+      "path": "models/text/detect/det.ncnn.bin",
+      "bytes": 1161768,
+      "sha256": "452abbb5e5cb3ba0f8f098652d93ccc494cac7a5188e31b2060cfc64f22cf061"
+    },
+    {
+      "path": "models/text/detect/det.ncnn.param",
+      "bytes": 16962,
+      "sha256": "ffcc69f93dd2a069704d53ed317f6e20cac437680d1e69560dd6a6d630e4bee3"
+    },
+    {
+      "path": "models/text/recognize/chinese_simplified/dict.txt",
+      "bytes": 26249,
+      "sha256": "28b2362ad4ab2dc38769aa72feb535e3a9ddb3fd2a7585a05920e6393b1dc7f7"
+    },
+    {
+      "path": "models/text/recognize/chinese_simplified/rec.ncnn.bin",
+      "bytes": 5396356,
+      "sha256": "24c23fdf7986dce3bef7c5c5999bcc283bd91640cd6d69c36845a3a4260510c2"
+    },
+    {
+      "path": "models/text/recognize/chinese_simplified/rec.ncnn.param",
+      "bytes": 19607,
+      "sha256": "dda6bf6abd7ced1edd9eec93aa19799353abda29bb402b12d43e3367bae96707"
+    },
+    {
+      "path": "models/text/recognize/latin/dict.txt",
+      "bytes": 468,
+      "sha256": "8e6d4e3629788c35c31f7e530287d6147b549bb7a265bd6708bb281134429e2c"
+    },
+    {
+      "path": "models/text/recognize/latin/rec.ncnn.bin",
+      "bytes": 4448848,
+      "sha256": "7f26893bd2276397610b2837f7756bd247ee539c648c6d232f66fabc4861f8a9"
+    },
+    {
+      "path": "models/text/recognize/latin/rec.ncnn.param",
+      "bytes": 9863,
+      "sha256": "2feda1ed1c5f083bb62aea6aff7c3bf0c12aada191dae148fc49757917ccdbff"
+    }
+  ]
+}

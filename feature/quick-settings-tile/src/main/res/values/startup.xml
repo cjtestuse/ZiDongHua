@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="toast_accessibility_not_ready" tools:ignore="MissingTranslation">Accessibility service did not connect. Check its settings and try again.</string>
+    <string name="toast_qstile_start_failed" tools:ignore="MissingTranslation">Could not start the scenario. Check that it still exists and that accessibility is connected.</string>
+</resources>

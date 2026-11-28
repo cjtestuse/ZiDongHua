@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rules_empty_manual_desc">Add rules using the bottom-right button, or copy them using the top button. Add actions to run, and start conditions if needed.</string>
+    <string name="actions_empty_manual_desc">Add actions using the bottom-right button, or copy them using the top button.</string>
+</resources>

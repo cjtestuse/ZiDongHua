@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scenario_randomization_default">Випадкове зміщення дій за замовчуванням</string>
+    <string name="scenario_randomization_default_off">Правила використовують точні значення, якщо їх не налаштовано окремо.</string>
+    <string name="scenario_randomization_default_on">Правила використовують невеликі випадкові зміщення, якщо їх не налаштовано окремо. Записані траєкторії дотиків не змінюються.</string>
+    <string name="rule_randomization_inherit_on">Як у сцені (увімкнено)</string>
+    <string name="rule_randomization_inherit_off">Як у сцені (вимкнено)</string>
+    <string name="rule_randomization_on">Увімкнути</string>
+    <string name="rule_randomization_off">Вимкнути</string>
+    <string name="rule_randomization_summary_on">Випадкові зміщення увімкнено</string>
+    <string name="rule_randomization_summary_off">Випадкові зміщення вимкнено</string>
+    <string name="rule_randomization_effect">%1$s. Застосовується до натискань, проведень і очікувань; записані траєкторії дотиків не змінюються.</string>
+</resources>

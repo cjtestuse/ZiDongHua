@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_decrease_image_search_quality">降低图像搜索精度</string>
+    <string name="config_increase_image_search_quality">提高图像搜索精度</string>
+    <string name="config_native_ocr_quality">使用原始像素检测</string>
+    <string name="config_image_search_quality">图像搜索精度</string>
+    <string name="config_source_pixels_description">取屏和最终确认保留原始像素。大范围图像搜索先按所选精度预筛选，未找到时用原始像素复查。颜色、文字和数字始终使用原始像素。</string>
+    <string name="config_native_pixels_description">当前条件直接使用原始像素，无需调整图像搜索精度。</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <style name="AppTheme.Widget.CompactRail" parent="Widget.Material3.NavigationRailView">
+        <item name="android:minWidth">0dp</item>
+        <item name="itemMinHeight">64dp</item>
+        <item name="itemPaddingTop">4dp</item>
+        <item name="itemPaddingBottom">4dp</item>
+        <item name="itemIconSize">24dp</item>
+        <item name="itemTextAppearanceActive">@style/AppTheme.Type.LabelSmall</item>
+        <item name="itemTextAppearanceInactive">@style/AppTheme.Type.LabelSmall</item>
+    </style>
+</resources>

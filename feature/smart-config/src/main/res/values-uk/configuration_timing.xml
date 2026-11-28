@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">Дії на екрані</string>
+    <string name="config_actions_wait">Очікування та синхронізація</string>
+    <string name="config_actions_apps">Програми та система</string>
+    <string name="config_actions_flow">Логіка й керування</string>
+    <string name="config_wait_duration_title">Чекати певний час</string>
+    <string name="config_wait_preset">%1$s с</string>
+    <string name="config_wait_hint">Фіксоване очікування підходить для анімацій. Якщо час завантаження змінюється, чекайте виконання умови.</string>
+    <string name="config_gap_then">Гілка «так»</string>
+    <string name="config_gap_else">Гілка «інакше»</string>
+</resources>

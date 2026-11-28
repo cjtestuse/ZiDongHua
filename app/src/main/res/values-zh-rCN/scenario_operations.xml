@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="scenario_sort_name" tools:ignore="MissingTranslation">名称</string>
+    <string name="group_action_rename" tools:ignore="MissingTranslation">编辑</string>
+    <string name="dialog_title_rename_group" tools:ignore="MissingTranslation">编辑分组</string>
+    <string name="scenario_operation_save_failed" tools:ignore="MissingTranslation">保存失败，请重试。</string>
+    <string name="scenario_operation_copy_failed" tools:ignore="MissingTranslation">无法复制此场景。</string>
+    <string name="scenario_export_select" tools:ignore="MissingTranslation">选择要导出的场景</string>
+    <string name="scenario_copy_title" tools:ignore="MissingTranslation">复制场景</string>
+</resources>

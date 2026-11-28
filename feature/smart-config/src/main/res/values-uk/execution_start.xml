@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">Оновлення елементів керування не завершено. Дії не виконувалися. Спробуйте ще раз.</string>
+</resources>

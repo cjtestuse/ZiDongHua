@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="interface_display_section">Display</string>
+    <string name="interface_text_title">Interface text size</string>
+    <string name="interface_text_description">Set portrait and landscape text sizes separately. Your system font setting still applies.</string>
+    <string name="interface_text_portrait">Portrait</string>
+    <string name="interface_text_landscape">Landscape</string>
+    <string name="interface_text_small">Smaller</string>
+    <string name="interface_text_standard">Standard</string>
+    <string name="interface_text_large">Larger</string>
+    <string name="interface_text_summary">Portrait: %1$s · Landscape: %2$s</string>
+    <string name="interface_text_restore">Reset</string>
+    <string name="interface_text_apply">Apply</string>
+    <string name="interface_text_preview_title">Scenario settings</string>
+    <string name="interface_text_preview_body">Click · Wait · Conditions</string>
+    <string name="interface_text_preview_detail">Text size does not change action coordinates.</string>
+</resources>

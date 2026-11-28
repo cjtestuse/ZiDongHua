@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="product_ui_save">Save</string>
+    <string name="product_ui_back">Back to previous page</string>
+    <string name="product_ui_manage">Manage</string>
+    <string name="product_ui_execution">Execution settings</string>
+    <string name="product_ui_expand">Expand</string>
+    <string name="product_ui_collapse">Collapse</string>
+    <string name="product_ui_editor_context">%1$s: %2$s</string>
+</resources>

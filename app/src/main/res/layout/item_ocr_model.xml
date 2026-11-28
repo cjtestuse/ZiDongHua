@@ -1,0 +1,17 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/AppTheme.Config.Group"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/model_name"
+                style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/model_details"
+                style="@style/AppTheme.Type.BodyMedium" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="?attr/colorOnSurfaceVariant"/>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/model_more"
+            style="@style/AppTheme.Widget.IconButton" android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_marginStart="8dp" android:contentDescription="@string/ocr_model_actions" app:icon="@drawable/ic_more"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<string name="recording_touch_record_prepare">准备录制本步</string>
+    <string name="recording_touch_record_prepare_hint">先打开目标页面，再点击录制按钮。完成一次手势，全部手指抬起后自动返回编辑。</string>
+    <string name="recording_touch_record_start">开始录制本步</string>
+    <string name="recording_touch_record_cancel">取消本次录制</string>
+    <string name="recording_touch_record_cancel_help">取消并返回编辑，不修改原手势。录制中也可按音量下键取消。</string>
+    <string name="recording_touch_record_active">正在录制本步 · 全部抬起后结束</string>
+    <string name="recording_touch_record_replaying">正在响应手势…</string>
+    <string name="recording_touch_record_unavailable">无感录制中断，本次结果未保存。请重试，或在设置中关闭无感录制后使用普通录制。</string>
+    <string name="recording_touch_record_replay_failed">手势未成功执行，本次结果未保存，请重新录制。</string>
+    <string name="recording_touch_rotation_retry">屏幕方向已改变，本次录制未保存，请重新开始。</string>
+    <string name="recording_touch_record_start_failed">录制未能开始，原手势未修改。请检查无障碍服务后重试。</string>
+</resources>

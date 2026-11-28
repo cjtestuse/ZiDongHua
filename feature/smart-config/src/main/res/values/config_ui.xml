@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_section_execution">Running options</string>
+    <string name="config_section_repetition">Repetition</string>
+    <string name="config_add_conditions">Add condition</string>
+    <string name="config_add_actions">Add action</string>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">操作パネルの更新が完了しませんでした。動作は実行していません。もう一度お試しください。</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">診断とログ</string>
+    <string name="diagnostics_export">診断ログをエクスポート</string>
+    <string name="diagnostics_export_description">動作状態、エラーの種類、端末情報を出力します。シナリオの内容、入力文字、画面画像は含みません。</string>
+    <string name="diagnostics_clear">診断ログを消去</string>
+    <string name="diagnostics_clear_description">この端末に保存された診断記録を削除します。</string>
+    <string name="diagnostics_retention">ログは端末内のみに最大1MB保存されます。記録時または出力時に7日より前の記録を削除します。</string>
+    <string name="diagnostics_clear_confirmation">この端末の診断記録を消去しますか？出力済みのファイルは別途削除してください。</string>
+    <string name="diagnostics_clear_button">消去</string>
+    <string name="diagnostics_exported">診断ログをエクスポートしました</string>
+    <string name="diagnostics_cleared">診断ログを消去しました</string>
+    <string name="diagnostics_export_failed">出力に失敗しました。保存先を確認して再試行してください。</string>
+    <string name="diagnostics_clear_failed">消去できませんでした。再試行してください。</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="rule_row_actions">Hành động: %1$s</string>
+    <string name="rule_row_incomplete">Chưa hoàn tất · %1$s</string>
+</resources>

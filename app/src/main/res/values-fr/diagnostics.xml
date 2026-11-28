@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">Diagnostic et journaux</string>
+    <string name="diagnostics_export">Exporter les journaux de diagnostic</string>
+    <string name="diagnostics_export_description">Exporter les états, les types d’erreurs et les informations sur l’appareil, sans scénarios, texte saisi ni captures d’écran.</string>
+    <string name="diagnostics_clear">Effacer les journaux de diagnostic</string>
+    <string name="diagnostics_clear_description">Supprimer les diagnostics enregistrés sur cet appareil.</string>
+    <string name="diagnostics_retention">Les journaux restent sur cet appareil (1 Mo maximum). Les données de plus de 7 jours sont supprimées à l’enregistrement ou à l’exportation.</string>
+    <string name="diagnostics_clear_confirmation">Effacer les diagnostics de cet appareil ? Les fichiers déjà exportés doivent être supprimés séparément.</string>
+    <string name="diagnostics_clear_button">Effacer</string>
+    <string name="diagnostics_exported">Journaux de diagnostic exportés</string>
+    <string name="diagnostics_cleared">Journaux de diagnostic effacés</string>
+    <string name="diagnostics_export_failed">Échec de l’exportation. Vérifiez l’emplacement et réessayez.</string>
+    <string name="diagnostics_clear_failed">Impossible d’effacer les journaux. Réessayez.</string>
+</resources>

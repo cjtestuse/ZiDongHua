@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="product_rule_conditions">触发条件</string>
+    <string name="product_rule_actions">执行动作</string>
+    <string name="product_manage_count">管理（%1$d）</string>
+    <string name="product_execution_summary">最多 %1$s 次 · %2$s · %3$s</string>
+    <string name="product_execution_disabled">已停用</string>
+<string name="product_execution_no_cooldown">无冷却</string>
+    <string name="product_execution_continue">沿用当前画面</string>
+</resources>

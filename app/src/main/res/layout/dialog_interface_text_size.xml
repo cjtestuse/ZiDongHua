@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:clipToPadding="false" android:paddingHorizontal="24dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <com.google.android.material.textview.MaterialTextView
+            style="@style/AppTheme.Type.BodyMedium" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/interface_text_description" android:textColor="?attr/colorOnSurfaceVariant"/>
+        <com.xm.zidonghua.core.ui.views.AdaptiveFormRow android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <include android:id="@+id/portrait" layout="@layout/include_interface_text_size_section"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <include android:id="@+id/landscape" layout="@layout/include_interface_text_size_section"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </com.xm.zidonghua.core.ui.views.AdaptiveFormRow>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

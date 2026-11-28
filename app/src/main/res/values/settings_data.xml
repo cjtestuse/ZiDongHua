@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="settings_section_runtime" tools:ignore="MissingTranslation">Runtime &amp; Compatibility</string>
+    <string name="runtime_compatibility_summary" tools:ignore="MissingTranslation">Check accessibility, background restrictions and screen capture.</string>
+    <string name="settings_section_data_backup" tools:ignore="MissingTranslation">Data &amp; Backup</string>
+    <string name="field_import_backup_title" tools:ignore="MissingTranslation">Import backup</string>
+    <string name="field_import_backup_desc" tools:ignore="MissingTranslation">Restore scenes, condition images and groups from a compatible ZIP backup.</string>
+    <string name="field_export_backup_title" tools:ignore="MissingTranslation">Export backup</string>
+    <string name="field_export_backup_desc" tools:ignore="MissingTranslation">Save all or selected scenes, condition images and groups as a ZIP file.</string>
+    <string name="field_export_all_backup_title" tools:ignore="MissingTranslation">Export all scenarios</string>
+    <string name="accessibility_recovery_title" tools:ignore="MissingTranslation">Accessibility service is not connected</string>
+    <string name="accessibility_recovery_message" tools:ignore="MissingTranslation">The accessibility service has not connected, so scenario configuration cannot open yet. This does not necessarily mean permission was disabled. Try Retry to wait for the connection.\n\nIf this happens whenever you dismiss the recent task, cancel and export logs from Settings → Diagnostics &amp; Logs before changing the service switch. Check accessibility and background restrictions. If it still cannot reconnect, turn the ZiDongHua service off and on in system settings, then return to continue.</string>
+    <string name="accessibility_recovery_settings" tools:ignore="MissingTranslation">Open settings</string>
+    <string name="accessibility_recovery_retry" tools:ignore="MissingTranslation">Retry</string>
+    <string name="accessibility_settings_unavailable" tools:ignore="MissingTranslation">System settings could not open. Open Accessibility in your phone settings and re-enable the ZiDongHua service.</string>
+</resources>

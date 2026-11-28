@@ -1,0 +1,4 @@
+<resources>
+    <string name="unified_recording_active">%1$s · 已录 %2$d 次</string>
+    <string name="unified_recording_paused">%1$s · 暂停 · %2$d 次 · 位置 %3$d</string>
+</resources>

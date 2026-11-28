@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dialog_title_permission_accessibility">无障碍服务</string>
+    <string name="dialog_title_permission_notification">通知</string>
+    <string name="dialog_title_permission_mandatory_denied">权限已拒绝</string>
+    <string name="dialog_title_permission_overlay">悬浮窗</string>
+
+    <string name="message_permission_desc_overlay">需要悬浮窗权限，方可在您要自动化的应用之上显示 ZiDongHua 界面，以便在不退出其他应用的情况下配置场景。</string>
+    <string name="message_permission_desc_accessibility">ZiDongHua 使用无障碍服务执行你配置的手势、文字输入和系统导航，并读取必要的窗口信息确认应用打开状态。配置、识别与诊断记录均在本机处理；本版本不申请互联网权限。</string>
+    <string name="message_permission_desc_notification">用于在通知栏显示运行状态和任务控制入口。你可以在系统设置中管理通知权限。</string>
+    <string name="message_permission_mandatory_denied">此权限为 ZiDongHua 所必需。未授予则无法正常工作。</string>
+
+    <string name="button_request_permission">请求权限</string>
+    <string name="button_deny">拒绝</string>
+</resources>

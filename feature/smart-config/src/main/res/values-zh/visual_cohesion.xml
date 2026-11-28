@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_row_actions">%1$s 个动作</string>
+    <string name="rule_row_incomplete">配置不完整 · %1$s</string>
+    <string name="rule_row_trigger_limit">最多触发 %1$d 次</string>
+    <string name="rule_row_trigger_unlimited">不限触发次数</string>
+</resources>

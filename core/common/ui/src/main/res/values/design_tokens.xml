@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 phone grid. Touch targets are independent of glyph size. -->
+<dimen name="space_2">8dp</dimen>
+<dimen name="space_6">24dp</dimen>
+<dimen name="icon_size">24dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="form_field_height">56dp</dimen>
+<dimen name="elevation_level_0">0dp</dimen>
+</resources>

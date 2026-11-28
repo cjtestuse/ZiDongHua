@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="content_desc_dialog_dismiss">Close without saving</string>
+    <string name="content_desc_dialog_save">Save changes</string>
+    <string name="content_desc_dialog_delete">Delete</string>
+</resources>

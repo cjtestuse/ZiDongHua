@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recovery_title">恢復與診斷</string>
+    <string name="recovery_error_title">應用遇到問題</string>
+    <string name="recovery_loading">正在檢查啟動状态</string>
+    <string name="recovery_loading_description">檢查本地資料能否讀取，不會自动清除資料。</string>
+    <string name="recovery_no_failure">目前没有可用的异常記錄。仍可匯出本機診斷日誌，或手动清除資料重新开始。</string>
+    <string name="recovery_preserved">現有資料已保留。建議先匯出診斷日誌；重試不會清除資料，清除操作需要再次確認。</string>
+    <string name="recovery_data_format">本地資料格式與目前版本不一致，暂時无法讀取。應用没有自动遷移或刪除資料。</string>
+    <string name="recovery_data_corrupt">本地資料库讀取异常，可能已損壞。请先匯出診斷日誌，再重試或清除本地資料。</string>
+    <string name="recovery_storage">无法開啟本地儲存或儲存空間不足。请檢查可用空間，再重試開啟應用。</string>
+    <string name="recovery_configuration">讀取本地配置時发生類型或格式錯誤。请先匯出診斷日誌，再重試或清除本地資料。</string>
+    <string name="recovery_native">系统記錄到應用底层组件异常退出。请先匯出診斷日誌，再重試開啟應用。</string>
+    <string name="recovery_anr">系统記錄到應用无回應。请先匯出診斷日誌，再重試開啟應用。</string>
+    <string name="recovery_interrupted">啟動檢查尚未完成，已进入恢復模式。可以先匯出日誌，再重試開啟應用。</string>
+    <string name="recovery_unknown">應用发生异常，具体原因尚未確認。请匯出診斷日誌後重試；仍无法開啟時，可选择清除本地資料重新开始。</string>
+    <string name="recovery_error_code">錯誤代碼：%1$s</string>
+    <string name="recovery_retry">重試開啟應用</string>
+    <string name="recovery_retry_failed">未能重試，或已記錄新的錯誤。请檢查可用儲存空間，重新開啟恢復页面後再试。</string>
+    <string name="recovery_shortcut">恢復與診斷</string>
+    <string name="recovery_reset_title">清除本地資料</string>
+    <string name="recovery_reset_confirmation">將永久刪除本應用的全部場景、設定、本機匯入的模型及本機記錄。安裝包內建資源和已匯出的檔案會保留。建議先匯出診斷記錄；清除後應用會關閉，重新開啟後請依提示設定權限。是否繼續？</string>
+    <string name="recovery_reset_confirm">確認清除</string>
+    <string name="recovery_reset_failed">未能清除資料。可以先匯出診斷日誌，或前往系统的應用設定手动清除本應用資料。</string>
+</resources>

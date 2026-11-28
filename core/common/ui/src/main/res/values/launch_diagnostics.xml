@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="activity_launch_unconfirmed">Launch request sent, but the target window could not be confirmed. Export diagnostics from Settings if it did not open.</string>
+    <string name="activity_launch_rejected">Unable to send the launch request. The reason was recorded. Export diagnostics from Settings.</string>
+</resources>

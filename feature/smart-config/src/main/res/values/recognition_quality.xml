@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_decrease_image_search_quality">Decrease image search precision</string>
+    <string name="config_increase_image_search_quality">Increase image search precision</string>
+    <string name="config_native_ocr_quality">Detection uses source pixels</string>
+    <string name="config_image_search_quality">Image search precision</string>
+    <string name="config_source_pixels_description">Capture and final verification preserve source pixels. Large image searches use the selected precision for preselection, falling back to source pixels when needed. Color, text and numbers always use source pixels.</string>
+    <string name="config_native_pixels_description">These conditions use source pixels directly; image search precision does not apply.</string>
+</resources>

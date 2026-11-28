@@ -1,0 +1,160 @@
+{
+  "description": "Reviewed runtime resources, upstream/synthetic test fixtures and the official Gradle wrapper; no private device screenshots or private configuration.",
+  "files": [
+    {
+      "path": "app/src/main/res/drawable-nodpi/ic_launcher_foreground.png",
+      "bytes": 47955,
+      "sha256": "0d4c70695705e3519e57795099351c1abc9cfe0ffb93a342e1ca47b22949e826"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/ic_launcher_monochrome.png",
+      "bytes": 14947,
+      "sha256": "7986c7b4d51a5a6ec4f3904c0daac093a499bc9e8c86f884337f467c6a8dfd2f"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "bytes": 8212,
+      "sha256": "a619ec69b8c7c062d0f0f2d61d061c40ef3216c6ff9e7d628994bdd790064d7b"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "bytes": 8071,
+      "sha256": "04f6c6827c0523b6f7e432e1263c4f616e1e4249db2731b3b639d350ec45869c"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "bytes": 4210,
+      "sha256": "21c5dc50a9f2383ff162e0c43f732a4b3963b926166ca5956f03d527f25ae48d"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "bytes": 4226,
+      "sha256": "d8bb705e8e727160e526b425c0d64db7931ac52f2de472b1a3c805467f465d2c"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "bytes": 13572,
+      "sha256": "33ad9acf6186db5e329f2c85326366d3940dd77c535e12d8c30fde047af53fb4"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "bytes": 13131,
+      "sha256": "8ad5c9cebda058124e3762f3c9542482c7f8030890266f5feab9aad21a7762a2"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "bytes": 29011,
+      "sha256": "53edf944c5810a79456363ab5b4123c15cdeb8b1eb44c0099c07d483e29d02a7"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "bytes": 26996,
+      "sha256": "9960f1df4cae8c6f6e01c6e210435ef52adba92f50fcb6957a320478d54b0c25"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "bytes": 49356,
+      "sha256": "4d6dfdb99d5358bcfd12a501d8577e4acfcd66cab375c1add02255a9c05b0c25"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "bytes": 45096,
+      "sha256": "e6da38198a943c0f6440eed13adddad6d53ead2c493c9eb5e4d5ed13cb148cef"
+    },
+    {
+      "path": "core/common/ui/src/main/res/font/noto_sans_sc_medium.ttf",
+      "bytes": 10589132,
+      "sha256": "12edbacdda3784c47f5d4b3c6514686527e71c8b957cd6a1fe0f284ebf9ede5d"
+    },
+    {
+      "path": "core/common/ui/src/main/res/font/noto_sans_sc_regular.ttf",
+      "bytes": 10595948,
+      "sha256": "c0b6da81df960f08c99467e79f4eeed57c18cfe57e0fa16425dae024c340023f"
+    },
+    {
+      "path": "core/common/ui/src/main/res/font/roboto_medium.ttf",
+      "bytes": 157712,
+      "sha256": "c913fceedd238b89aef7eb75c79c5a6c7dc45cdbc7800204b8d10902dbb4f6eb"
+    },
+    {
+      "path": "core/common/ui/src/main/res/font/roboto_regular.ttf",
+      "bytes": 157584,
+      "sha256": "f62b391178d95b11f4b9222df532ef7fe02afa6c6fc0f89966c9eea577df1abf"
+    },
+    {
+      "path": "core/smart/detection-models/src/main/assets/models/text/detect/det.ncnn.bin",
+      "bytes": 1161768,
+      "sha256": "452abbb5e5cb3ba0f8f098652d93ccc494cac7a5188e31b2060cfc64f22cf061"
+    },
+    {
+      "path": "core/smart/detection-models/src/main/assets/models/text/recognize/chinese_simplified/rec.ncnn.bin",
+      "bytes": 5396356,
+      "sha256": "24c23fdf7986dce3bef7c5c5999bcc283bd91640cd6d69c36845a3a4260510c2"
+    },
+    {
+      "path": "core/smart/detection-models/src/main/assets/models/text/recognize/latin/rec.ncnn.bin",
+      "bytes": 4448848,
+      "sha256": "7f26893bd2276397610b2837f7756bd247ee539c648c6d232f66fabc4861f8a9"
+    },
+    {
+      "path": "core/smart/detection/src/androidTest/res/raw/condition_1.png",
+      "bytes": 10598,
+      "sha256": "69fac73b7e64da92b173f311773c0dacc104642a98aad0977ca742007b39aece"
+    },
+    {
+      "path": "core/smart/detection/src/androidTest/res/raw/condition_1_grayscale.png",
+      "bytes": 7891,
+      "sha256": "f21223f99e6d2386ea806be5f4886940f990018ae89c396fc01be8739460e9c8"
+    },
+    {
+      "path": "core/smart/detection/src/androidTest/res/raw/screen_1.png",
+      "bytes": 98697,
+      "sha256": "ab2bb4751329f0d3d3872cdcca6cd9d91016596e674cab7b9def4a3d64acbac5"
+    },
+    {
+      "path": "core/smart/detection/src/androidTest/res/raw/screen_text_conditions.png",
+      "bytes": 22363,
+      "sha256": "b6ba1890eb16f075ca60f8982625a647dfca12d186cecdb9e1ccb515e93f1172"
+    },
+    {
+      "path": "feature/backup/src/test/resources/scene-rounds.zip",
+      "bytes": 3665,
+      "sha256": "26a8fad00f9056a51abe90b29f20a5771811b9dc6fc10e65feec40c8583f2300"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_capture_sizing.webp",
+      "bytes": 11140,
+      "sha256": "84821b56cf4c10b3c59edd153c3bfb3e03e7724d1e5cc6b0de8106f2a111b5f6"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_capture_sizing_small.webp",
+      "bytes": 31080,
+      "sha256": "bf9f7a89387684356c817fbccc6f0951fc9bc6dfd3b0c99dce9530b4ed6d8232"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_capture_transparency.webp",
+      "bytes": 12344,
+      "sha256": "24ddf1f5eecd5d264037049c5ee3b2b3f58ecd934cc24c385b9c41db8d02d448"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_number_capture_sizing.webp",
+      "bytes": 5134,
+      "sha256": "1eccf578e7aad6adce52cb6c7d142591436efb3ee321bb0eb7944336bff9f157"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_text_capture_sizing.webp",
+      "bytes": 5426,
+      "sha256": "ebca37b3bc413d71da5818f680e040894113af882ca8ddf97a6011c98c136c46"
+    },
+    {
+      "path": "feature/help/src/main/res/drawable/help_instructions_text_capture_sizing_four.webp",
+      "bytes": 17314,
+      "sha256": "f61e8b1ca400c28bb2f7d56da798b0878ee554376723548ae85d1333d38aa5b4"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 48462,
+      "sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7"
+    }
+  ]
+}

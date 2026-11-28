@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">Screen interaction</string>
+    <string name="config_actions_wait">Wait and synchronization</string>
+    <string name="config_actions_apps">Apps and system</string>
+    <string name="config_actions_flow">Logic and organization</string>
+    <string name="config_wait_duration_title">Wait for a duration</string>
+    <string name="config_wait_preset">%1$s s</string>
+    <string name="config_wait_hint">Use a fixed wait for animations. For variable loading times, wait for a condition.</string>
+    <string name="config_gap_then">Then branch</string>
+    <string name="config_gap_else">Else branch</string>
+</resources>

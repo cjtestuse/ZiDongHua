@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shizuku_self_test_setting_desc">开启前需完成四项触摸自检，支持多指与交错操作。</string>
+    <string name="shizuku_self_test_authorized">已获得 ADB 授权，开启无感录制前需完成录制自检。</string>
+    <string name="shizuku_self_test_title">录制自检</string>
+    <string name="shizuku_self_test_intro">请按提示完成单击、滑动、双指缩放，以及一指按住、另一指点击。四项采集准确后才会开启。你可以随时取消，继续使用普通录制。</string>
+    <string name="shizuku_self_test_start">前往自检</string>
+    <string name="shizuku_self_test_begin">开始测试</string>
+    <string name="shizuku_self_test_ready">测试仅在本页面进行。准备好后点击“开始测试”，再按目标提示操作。</string>
+    <string name="shizuku_self_test_preparing">正在准备触摸测试…</string>
+    <string name="shizuku_self_test_tap">第 1 步：用单指点击圆形目标，然后抬手。</string>
+    <string name="shizuku_self_test_swipe">第 2 步：用单指从起点连续滑到终点，然后抬手。</string>
+    <string name="shizuku_self_test_matching">正在核对采集到的动作…</string>
+    <string name="shizuku_self_test_gesture_retry">请按当前步骤的提示重试。先抬起所有手指，再重新开始。</string>
+    <string name="shizuku_self_test_passed">四项触摸采集测试通过，无感录制已开启。</string>
+    <string name="shizuku_self_test_done">完成</string>
+    <string name="shizuku_self_test_tap_target">点这里</string>
+    <string name="shizuku_self_test_begin_target">起点</string>
+    <string name="shizuku_self_test_end">终点</string>
+    <string name="shizuku_self_test_progress_ready">点击、滑动、双指与交错操作测试</string>
+    <string name="shizuku_self_test_progress_tap">1 / 4 · 点击</string>
+    <string name="shizuku_self_test_progress_swipe">2 / 4 · 滑动</string>
+    <string name="shizuku_self_test_progress_done">4 / 4 · 通过</string>
+    <string name="shizuku_self_test_no_capture">页面收到了触摸，但没有收到对应的录制动作。无感录制仍未开启，可重试或使用普通录制。</string>
+    <string name="shizuku_self_test_coordinates">采集的位置或轨迹与实际触摸不一致。无感录制仍未开启，可重试或使用普通录制。</string>
+    <string name="shizuku_self_test_timing">采集动作的时间与实际触摸不一致。无感录制仍未开启，可重试或使用普通录制。</string>
+    <string name="shizuku_self_test_incomplete">触摸动作没有完整采集。无感录制仍未开启，可重试或使用普通录制。</string>
+    <string name="shizuku_self_test_timeout">测试已超时，触摸采集已停止。无感录制仍未开启，准备好后点击“重试”。</string>
+    <string name="shizuku_self_test_unavailable">无法开始或完成触摸测试。请确认 Shizuku 正在运行且已授权，并暂停正在进行的录制后重试。无感录制仍未开启。</string>
+    <string name="shizuku_self_test_full_screen">请退出分屏，并在全屏下重新测试。无感录制仍未开启。</string>
+</resources>

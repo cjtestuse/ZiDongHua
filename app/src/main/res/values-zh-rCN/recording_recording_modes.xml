@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_recording_recording">操作录制</string>
+    <string name="field_shizuku_authorization">Shizuku 授权（ADB）</string>
+    <string name="field_shizuku_recording">无感录制</string>
+    <string name="shizuku_not_installed">未安装 Shizuku，点击查看启用方法。</string>
+    <string name="shizuku_not_running">请通过无线调试或 ADB 启动 Shizuku。</string>
+    <string name="shizuku_need_permission">尚未授权，点击后由你确认授权。</string>
+    <string name="shizuku_adb_required">仅支持通过无线调试或 ADB 启动的 Shizuku。</string>
+    <string name="shizuku_authorized">ADB 授权已就绪。</string>
+    <string name="shizuku_checking">正在检查设备能否读取触摸输入…</string>
+    <string name="shizuku_available">已获得 ADB 授权，触摸输入采集可用。</string>
+    <string name="shizuku_input_unavailable">触摸输入检测未通过，点击授权项查看原因。</string>
+    <string name="shizuku_enable_failed">无法开启无感录制</string>
+    <string name="shizuku_failure_input_permission">Shizuku 已授权，但系统拒绝 ADB 读取触摸设备或其状态。普通录制仍可用；重新授权不一定能解决此限制。</string>
+    <string name="shizuku_failure_no_touch_device">未识别到支持的多点触摸设备，需要检查本机的触摸驱动格式。</string>
+    <string name="shizuku_failure_native_library">无法加载输入采集库。请确认安装了本次更新中适合手机架构的完整安装包，再重启 Shizuku 后重试。</string>
+    <string name="shizuku_failure_input_state">无法读取触摸设备的多点状态，当前驱动接口未通过检查。</string>
+    <string name="shizuku_failure_probe_timeout">检查触摸设备超时，请重启 Shizuku 后重试。</string>
+    <string name="shizuku_failure_service_error">输入采集服务异常，点击重试；仍失败时可复制诊断信息排查。</string>
+    <string name="shizuku_failure_help">可复制失败原因和设备信息用于排查。诊断不包含触摸轨迹、画面或配置正文。</string>
+    <string name="shizuku_retry">重试</string>
+    <string name="shizuku_copy_diagnostics">复制诊断</string>
+    <string name="shizuku_diagnostics_copied">诊断信息已复制</string>
+    <string name="shizuku_failed">输入服务连接失败，请检查 Shizuku 后重试。</string>
+    <string name="shizuku_setup_message">先通过无线调试或 ADB 启动 Shizuku，再授权本应用，并在这里开启无感录制。Android 11 及以上可使用无线调试；手机重启后需重新启动 Shizuku。触摸输入采集仅用于录制和你主动开启的自检。</string>
+    <string name="shizuku_request_authorization">请求授权</string>
+    <string name="shizuku_open_manager">打开 Shizuku</string>
+    <string name="shizuku_download_manager">打开下载页</string>
+    <string name="recording_shizuku_starting">正在启动无感录制，请稍候…</string>
+    <string name="recording_shizuku_recording">无感录制中，可正常操作手机</string>
+    <string name="recording_shizuku_fallback">Shizuku 输入采集不可用，已切回普通录制。</string>
+</resources>

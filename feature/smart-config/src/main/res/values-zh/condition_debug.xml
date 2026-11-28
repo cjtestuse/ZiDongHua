@@ -1,0 +1,33 @@
+<resources>
+    <string name="condition_debug_invalid_area">检测区域不可用。请重新框选区域，并检查屏幕方向。</string>
+    <string name="condition_debug_missing_image">条件图片无法加载，请重新截取条件图片。</string>
+    <string name="condition_debug_detector_unavailable">屏幕识别暂不可用。请检查屏幕共享与识别模型是否就绪，再重试。</string>
+    <string name="condition_debug_number_missing">未识别到有效数字。要求：%1$s。</string>
+    <string name="condition_debug_number_area_hint">请只框完整数字，避开周围文字；01:08 这样的时间不能直接与数值 8 比较。</string>
+    <string name="condition_debug_number_uncertain">候选数字：%1$s，识别可信度不足。</string>
+    <string name="condition_debug_number_pass">识别值 %1$s，符合要求：%2$s。</string>
+    <string name="condition_debug_number_mismatch">识别值 %1$s，不符合要求：%2$s。</string>
+    <string name="condition_debug_confidence">识别可信度：%1$s%%；要求：至少 %2$d%%。</string>
+    <string name="condition_debug_number_hint">比较的是完整数值，不是其中的某一个字符。</string>
+    <string name="condition_debug_recognition_hint">请核对区域、字体大小和清晰度，再评估可信度设置。</string>
+    <string name="condition_debug_expected_absent">目标仍被检测到，但当前条件要求目标消失。</string>
+    <string name="condition_debug_absent_pass">未检测到目标，符合目标消失的要求。</string>
+    <string name="condition_debug_present_pass">已检测到目标，符合要求。</string>
+    <string name="condition_debug_not_found">未找到达到匹配要求的目标。</string>
+    <string name="condition_debug_match_score">匹配度：%1$s%%；要求：至少 %2$d%%。</string>
+    <string name="condition_debug_absent_hint">请等待目标消失，或核对条件是否应设置为目标出现。</string>
+    <string name="condition_debug_visual_hint">请检查当前画面、检测区域、目标外观和匹配要求。</string>
+    <string name="condition_debug_counter_missing">计数器“%1$s”不存在，请检查本场景的计数器配置。</string>
+    <string name="condition_debug_counter_pass">计数器“%1$s”当前为 %2$s，符合要求：%3$s。</string>
+    <string name="condition_debug_counter_mismatch">计数器“%1$s”当前为 %2$s，不符合要求：%3$s。请检查初始值及前面的动作。</string>
+    <string name="condition_debug_reference_counter_missing">引用的计数器“%1$s”不存在，本次按 0 比较，请修正引用。</string>
+    <string name="condition_debug_timer_pass">定时器已达到设定时长。</string>
+    <string name="condition_debug_timer_missing">定时器尚未运行。请检查规则是否启用，再重新开始调试。</string>
+    <string name="condition_debug_timer_remaining">尚未达到设定时长，约剩 %1$d 秒。等待后再次检查。</string>
+    <string name="condition_debug_broadcast_pass">已收到广播：%1$s。</string>
+    <string name="condition_debug_broadcast_missing">尚未收到广播：%1$s。请在开始调试后发送；之前的广播不计入本次检查。</string>
+    <string name="condition_debug_value_unknown">未知</string>
+    <string name="condition_debug_details_missing">本次未提供详细数值，请重新检查条件。</string>
+    <string name="condition_debug_tap_details">点按查看检查详情</string>
+    <string name="condition_debug_action_results">动作执行结果</string>
+</resources>

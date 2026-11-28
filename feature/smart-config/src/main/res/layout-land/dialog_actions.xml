@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent">
+ <LinearLayout style="@style/AppTheme.Dialog.BackgroundLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+  <include layout="@layout/include_dialog_navigation_top_bar" android:id="@+id/layout_top_bar"/>
+  <com.xm.zidonghua.core.ui.views.EditorListContent android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+   <com.xm.zidonghua.core.ui.views.EditorListHeader android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <include android:id="@+id/batch_editor" layout="@layout/include_batch_editor"/>
+        <include android:id="@+id/action_timing_hint" layout="@layout/include_action_timing_hint"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_horizontal_default"/>
+
+    </LinearLayout>
+   </com.xm.zidonghua.core.ui.views.EditorListHeader>
+        <include layout="@layout/include_loadable_list"
+            android:id="@+id/layout_loadable_list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="@dimen/margin_vertical_default"
+            android:background="@color/listBackground"/>
+
+  </com.xm.zidonghua.core.ui.views.EditorListContent>
+    <include android:id="@+id/creation_buttons" layout="@layout/include_floating_action_buttons"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+ </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

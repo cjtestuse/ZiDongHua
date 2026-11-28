@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xm.zidonghua.core.ui.views.EditorListContent xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="4dp" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_counters" style="@style/AppTheme.Widget.TextButtonQuiet"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="start|center_vertical"
+            android:singleLine="true" android:ellipsize="end" android:text="@string/field_counters_title" app:icon="@drawable/ic_chevron_right"
+            app:iconGravity="end" app:iconTint="?attr/colorOnSurfaceVariant" android:textColor="?attr/colorOnSurfaceVariant" app:cornerRadius="12dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_run_result" style="@style/AppTheme.Widget.TextButtonQuiet"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:gravity="start|center_vertical"
+            android:singleLine="true" android:ellipsize="end" android:text="@string/productivity_run_title" app:icon="@drawable/ic_chevron_right"
+            app:iconGravity="end" android:visibility="gone"/>
+    </LinearLayout>
+    <include android:id="@+id/batch_editor" layout="@layout/include_batch_editor"/>
+    <include android:id="@+id/action_timing_hint" layout="@layout/include_action_timing_hint"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp"/>
+    <include android:id="@+id/loadable_list" layout="@layout/include_loadable_list"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</com.xm.zidonghua.core.ui.views.EditorListContent>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/AppTheme.Dialog.BackgroundLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <include android:id="@+id/layout_top_bar" layout="@layout/include_dialog_navigation_top_bar"/>
+        <include android:id="@+id/layout_loadable_list" layout="@layout/include_loadable_list"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+        <include android:id="@+id/creation_buttons" layout="@layout/include_floating_action_buttons"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

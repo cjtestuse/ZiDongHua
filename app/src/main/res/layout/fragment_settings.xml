@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/settings_scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" tools:context=".settings.SettingsActivity" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingTop="16dp" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/interface_display_section" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_interface_text_size" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:visibility="gone" android:id="@+id/section_recording_recording" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_section_recording_recording" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/text_recording_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_product_icon" android:padding="12dp" android:text="@string/product_recording_standard" android:textAppearance="@style/AppTheme.Type.BodyMedium" android:textColor="?attr/colorOnPrimaryContainer"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_shizuku_authorization" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_shizuku_recording" layout="@layout/include_field_switch" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/section_ocr_models" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="24dp">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ocr_models_section" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_ocr_models" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/section_backup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_section_data_backup" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_import_backup" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_export_backup" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/section_runtime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_section_runtime" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_force_entire_screen" layout="@layout/include_field_switch" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider android:id="@+id/divider_force_entire_screen" style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_input_block_workaround" layout="@layout/include_field_switch" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider android:id="@+id/divider_input_block_workaround" style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_runtime_compatibility" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/section_diagnostics" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="24dp">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/diagnostics_section" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_export_diagnostics" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_clear_diagnostics" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/diagnostics_progress" style="@style/Widget.Material3.LinearProgressIndicator" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="8dp" android:indeterminate="true" android:visibility="gone"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.BodySmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/diagnostics_retention" android:textColor="?attr/colorOnSurfaceVariant" android:includeFontPadding="false"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/support_section" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_support" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_section_legal" android:textColor="?attr/colorPrimary" android:includeFontPadding="false"/>
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_vertical_default">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingVertical="@dimen/margin_vertical_default">
+                    <include android:id="@+id/field_user_agreement" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_privacy_policy" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.divider.MaterialDivider style="@style/AppTheme.Widget.Divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="0dp"/>
+                    <include android:id="@+id/field_open_source" layout="@layout/include_field_selector" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,40 @@
+/*
+ * Copyright (C) 2025 Kevin Buzeau
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+
+#ifndef ZIDONGHUA_SCREEN_IMAGE_HPP
+#define ZIDONGHUA_SCREEN_IMAGE_HPP
+
+#include "detection_image.hpp"
+
+namespace zidonghua {
+
+    class ScreenImage : public DetectionImage {
+
+    private:
+        static cv::Mat cropMat(const cv::Mat& mat, const cv::Rect& roi);
+
+    public:
+        void processNewData(std::unique_ptr<cv::Mat> newData);
+
+        [[nodiscard]] cv::Mat cropColor(const cv::Rect& roi) const;
+        [[nodiscard]] cv::Mat cropGray(const cv::Rect& roi) const;
+        [[nodiscard]] cv::Mat cropHsv(const cv::Rect& roi) const;
+    };
+}
+
+#endif //ZIDONGHUA_SCREEN_IMAGE_HPP

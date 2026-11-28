@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scenario_randomization_default">Scostamento casuale predefinito</string>
+    <string name="scenario_randomization_default_off">Le regole usano i valori esatti, salvo impostazioni individuali.</string>
+    <string name="scenario_randomization_default_on">Le regole usano piccoli scostamenti casuali, salvo impostazioni individuali. I percorsi tattili registrati rimangono invariati.</string>
+    <string name="rule_randomization_inherit_on">Segui la scena (attivo)</string>
+    <string name="rule_randomization_inherit_off">Segui la scena (disattivato)</string>
+    <string name="rule_randomization_on">Attiva</string>
+    <string name="rule_randomization_off">Disattiva</string>
+    <string name="rule_randomization_summary_on">Scostamenti casuali attivati</string>
+    <string name="rule_randomization_summary_off">Scostamenti casuali disattivati</string>
+    <string name="rule_randomization_effect">%1$s. Si applica a tocchi, scorrimenti e attese; i percorsi tattili registrati rimangono invariati.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_duration_hint">支持小数，切换单位不换算。</string>
+    <string name="config_duration_error">请输入大于 0 的有效时长，并确认单位。</string>
+    <string name="config_rate_error">大于 0，最多 %1$s</string>
+    <string name="config_cooldown_summary">间隔 %1$s %2$s</string>
+    <string name="config_scope_position">原位置</string>
+    <string name="config_scope_screen">全屏</string>
+    <string name="config_scope_area">选定区域</string>
+    <string name="config_position_fixed">固定位置</string>
+    <string name="config_position_detected">识别位置</string>
+    <string name="config_enable">启用</string>
+    <string name="config_invert">切换</string>
+    <string name="config_disable">禁用</string>
+    <string name="config_static_value">固定数值</string>
+    <string name="config_counter_value">计数器</string>
+    <string name="config_threshold_hint">数值越小，匹配越严格；识别不到目标时可适当调大。</string>
+    <string name="config_rule_count_hint">每次满足条件记为触发一次，达到上限后停用本规则。每次触发内的动作组重复次数单独配置。</string>
+    <string name="config_number_error">请输入有效数值。</string>
+    <string name="config_text_threshold_title">最低文字相似度</string>
+    <string name="config_number_threshold_title">最低识别可信度</string>
+    <string name="config_text_threshold_hint">数值越大，文字匹配越严格；100% 要求包含完整目标文字，忽略英文字母大小写和空白。</string>
+    <string name="config_number_threshold_hint">数值越大，越容易排除不确定的识别结果；不改变数值比较条件。</string>
+    <string name="config_text_threshold_summary">相似度 ≥ %1$d%%</string>
+    <string name="config_number_threshold_summary">可信度 ≥ %1$d%%</string>
+    <string name="config_interval_incomplete">间隔未填完整</string>
+</resources>

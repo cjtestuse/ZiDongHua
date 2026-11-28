@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scenario_randomization_default">Độ lệch ngẫu nhiên mặc định</string>
+    <string name="scenario_randomization_default_off">Các quy tắc dùng giá trị chính xác, trừ khi được thiết lập riêng.</string>
+    <string name="scenario_randomization_default_on">Các quy tắc dùng độ lệch ngẫu nhiên nhỏ, trừ khi được thiết lập riêng. Quỹ đạo chạm đã ghi không thay đổi.</string>
+    <string name="rule_randomization_inherit_on">Theo cảnh (đang bật)</string>
+    <string name="rule_randomization_inherit_off">Theo cảnh (đang tắt)</string>
+    <string name="rule_randomization_on">Bật</string>
+    <string name="rule_randomization_off">Tắt</string>
+    <string name="rule_randomization_summary_on">Đã bật độ lệch ngẫu nhiên</string>
+    <string name="rule_randomization_summary_off">Đã tắt độ lệch ngẫu nhiên</string>
+    <string name="rule_randomization_effect">%1$s. Áp dụng cho thao tác chạm, vuốt và chờ; quỹ đạo chạm đã ghi không thay đổi.</string>
+</resources>

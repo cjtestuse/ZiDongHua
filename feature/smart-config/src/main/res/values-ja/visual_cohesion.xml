@@ -1,0 +1,4 @@
+<resources>
+    <string name="rule_row_actions">アクション: %1$s</string>
+    <string name="rule_row_incomplete">未完了 · %1$s</string>
+</resources>

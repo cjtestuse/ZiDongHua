@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:padding="12dp">
+    <com.google.android.material.textview.MaterialTextView android:id="@+id/preview_title"
+        style="@style/AppTheme.Type.TitleLarge" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/interface_text_preview_title"/>
+    <com.google.android.material.textview.MaterialTextView android:id="@+id/preview_body"
+        style="@style/AppTheme.Type.BodyLarge" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:text="@string/interface_text_preview_body"/>
+    <com.google.android.material.textview.MaterialTextView
+        style="@style/AppTheme.Type.BodyMedium" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="?attr/colorOnSurfaceVariant"
+        android:text="@string/interface_text_preview_detail"/>
+</LinearLayout>

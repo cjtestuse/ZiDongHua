@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="product_rule_conditions">When</string>
+    <string name="product_rule_actions">Then</string>
+    <string name="product_manage_count">Manage (%1$d)</string>
+    <string name="product_execution_summary">Repeat %1$s · %2$s · %3$s</string>
+    <string name="product_execution_disabled">Disabled</string>
+<string name="product_execution_no_cooldown">No cooldown</string>
+    <string name="product_execution_continue">Continue checking</string>
+</resources>

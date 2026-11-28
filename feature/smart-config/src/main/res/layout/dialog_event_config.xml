@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/AppTheme.Dialog.BackgroundLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/include_dialog_navigation_top_bar"
+        android:id="@+id/layout_top_bar"/>
+    <androidx.core.widget.NestedScrollView android:id="@+id/configuration_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        android:clipToPadding="false"
+        android:paddingTop="@dimen/configuration_form_padding_top"
+        android:paddingBottom="@dimen/configuration_form_padding_bottom">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical">
+            <include
+                layout="@layout/include_field_text_input"
+                android:id="@+id/field_event_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/configuration_form_spacing"/>
+            <include android:id="@+id/conditions_card" layout="@layout/include_condition_set_card"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/configuration_form_spacing" />
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_actions"
+                style="@style/AppTheme.Config.Group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/item_height"
+                app:strokeColor="?attr/colorOutlineVariant"
+
+                android:layout_marginBottom="@dimen/configuration_form_spacing">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="@dimen/margin_vertical_default">
+                    <include android:id="@+id/actions_header" layout="@layout/include_rule_actions_header"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <FrameLayout
+                        android:id="@+id/layout_actions_selector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset">
+                        <include
+                            layout="@layout/include_field_event_children"
+                            android:id="@+id/field_actions_selector"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/margin_vertical_default"/>
+                        <include
+                            layout="@layout/include_field_selector"
+                            android:id="@+id/field_empty_actions_selector"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/margin_vertical_default"
+                            android:visibility="gone"/>
+                    </FrameLayout>
+                    <include android:id="@+id/action_timing_hint" layout="@layout/include_action_timing_hint"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@+id/rule_execution" layout="@layout/include_rule_execution"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/configuration_form_spacing"/>
+            <com.google.android.material.card.MaterialCardView android:id="@+id/execution_preview_card"
+                style="@style/AppTheme.Config.Summary" android:visibility="gone"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/configuration_form_spacing">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="@dimen/configuration_card_padding">
+                    <com.google.android.material.textview.MaterialTextView
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="@string/ux_preview_title" style="@style/AppTheme.Config.SectionTitle"/>
+                    <com.google.android.material.textview.MaterialTextView android:id="@+id/execution_preview"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                        android:textAppearance="@style/AppTheme.Type.BodyMedium" android:accessibilityLiveRegion="polite"/>
+                    <com.google.android.material.textview.MaterialTextView
+                        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                        android:text="@string/ux_scene_completion" android:textAppearance="@style/AppTheme.Type.BodySmall"
+                        android:textColor="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_event_config"
+                style="@style/AppTheme.Config.Group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/item_height"
+                app:strokeColor="?attr/colorOutlineVariant"
+
+                android:layout_marginBottom="@dimen/configuration_form_spacing">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginBottom="@dimen/margin_vertical_default"
+                    android:orientation="vertical">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/button_execution_options"
+                        style="@style/AppTheme.Widget.TextButtonQuiet"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center_vertical"
+                        android:text="@string/ux_more_settings"
+                        android:paddingHorizontal="16dp"
+                        app:icon="@drawable/ic_chevron_down"
+                        app:iconGravity="textEnd"/>
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/execution_summary"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginBottom="12dp"
+                        android:textAppearance="@style/AppTheme.Type.BodyMedium"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:includeFontPadding="false"/>
+                    <LinearLayout
+                        android:id="@+id/execution_options_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+                        <LinearLayout android:id="@+id/group_interval_settings" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone"
+                            android:layout_marginHorizontal="16dp" android:paddingBottom="12dp"/>
+                        <include
+                            layout="@layout/include_field_text_input_with_checkbox"
+                            android:id="@+id/field_repeat_count"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"
+                            android:layout_marginBottom="@dimen/margin_vertical_default"/>
+                        <include
+                            layout="@layout/include_field_switch"
+                            android:id="@+id/field_is_enabled"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                        <include
+                            layout="@layout/include_input_field_dropdown"
+                            android:id="@+id/field_randomization"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"
+                            android:layout_marginVertical="12dp"/>
+                        <com.google.android.material.divider.MaterialDivider
+                            android:id="@+id/divider_cooldown"
+                            style="@style/AppTheme.Widget.Divider.Horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/cooldown_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset">
+                            <include
+                                layout="@layout/include_field_switch"
+                                android:id="@+id/field_cooldown_checkbox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toTopOf="@id/edit_cooldown_value"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"/>
+                            <include
+                                layout="@layout/include_field_text_input"
+                                android:id="@+id/edit_cooldown_value"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/margin_horizontal_small"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintEnd_toStartOf="@id/dropdown_cooldown_time_unit"
+                                app:layout_constraintTop_toBottomOf="@id/field_cooldown_checkbox"/>
+                            <include
+                                layout="@layout/include_input_field_dropdown"
+                                android:id="@+id/dropdown_cooldown_time_unit"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_horizontal_default"
+                                app:layout_constraintStart_toEndOf="@id/edit_cooldown_value"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="@id/edit_cooldown_value"
+                                app:layout_constraintWidth_percent="0.45"/>
+                            <androidx.constraintlayout.widget.Barrier android:id="@+id/cooldown_bottom"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                app:barrierDirection="bottom" app:constraint_referenced_ids="edit_cooldown_value,dropdown_cooldown_time_unit"/>
+                            <com.google.android.material.textview.MaterialTextView android:id="@+id/cooldown_hint"
+                                style="@style/AppTheme.Field.SupportingText" android:layout_width="0dp"
+                                android:text="@string/config_duration_hint" android:visibility="gone"
+                                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/cooldown_bottom"/>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <com.google.android.material.divider.MaterialDivider
+                            android:id="@+id/divider_keep_detecting"
+                            style="@style/AppTheme.Widget.Divider.Horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                        <include
+                            layout="@layout/include_field_switch"
+                            android:id="@+id/field_keep_detecting"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

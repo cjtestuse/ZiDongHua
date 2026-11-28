@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="launch_diagnostic_dispatched_status">Request sent · target not confirmed</string>
+    <string name="launch_diagnostic_pending_notice">The request was sent, but the target window was not confirmed when this step ended. It may have opened a sign-in or permission page. The final observation is in Settings → Export diagnostics.</string>
+</resources>

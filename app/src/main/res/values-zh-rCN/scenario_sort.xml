@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="scenario_sort_title">排序</string>
+    <string name="scenario_sort_current">排序：%1$s</string>
+    <string name="scenario_sort_selected">%1$s，已选中</string>
+    <string name="scenario_sort_created">创建时间</string>
+</resources>

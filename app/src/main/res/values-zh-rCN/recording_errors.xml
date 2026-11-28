@@ -1,0 +1,4 @@
+<resources>
+    <string name="recording_execution_failed">刚录制的操作未能成功响应，步骤仍保留在草稿中。请检查无障碍服务与屏幕状态，再重试、编辑或删除本步。</string>
+    <string name="recording_recording_display_changed">录制已停止：屏幕尺寸改变，请保持录制时的屏幕方向。</string>
+</resources>

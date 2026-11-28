@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rule_row_actions">Actions: %1$s</string>
+    <string name="rule_row_incomplete">Incomplete · %1$s</string>
+    <string name="rule_row_trigger_limit">Trigger limit: %1$d</string>
+    <string name="rule_row_trigger_unlimited">Unlimited triggers</string>
+</resources>

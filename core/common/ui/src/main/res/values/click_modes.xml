@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="click_mode_title">Click mode</string>
+    <string name="click_mode_single">Single click</string>
+    <string name="click_mode_double">Double click</string>
+    <string name="click_mode_triple">Triple click</string>
+    <string name="click_mode_long_press">Long press</string>
+    <string name="click_mode_custom">Custom click</string>
+    <string name="click_mode_single_desc">One tap. Repeat count and wait can be adjusted below.</string>
+    <string name="click_mode_double_desc">Two taps on the same target; preset wait is 100 ms.</string>
+    <string name="click_mode_triple_desc">Three taps on the same target; preset wait is 100 ms.</string>
+    <string name="click_mode_long_press_desc">One press lasting 500 ms. Duration can be adjusted.</string>
+    <string name="click_mode_custom_desc">Use the configured count, wait and duration.</string>
+</resources>

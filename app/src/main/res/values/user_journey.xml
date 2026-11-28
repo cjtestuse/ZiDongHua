@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="journey_empty_smart_hint">Tap the card to configure rules and actions; use the floating controls to start.</string>
+</resources>

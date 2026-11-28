@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?attr/colorSurface">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/top_app_bar"
+        style="@style/AppTheme.Widget.Toolbar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:title="@string/support_toolbar" app:navigationIcon="@drawable/ic_back"
+        app:navigationContentDescription="@string/support_return"/>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/support_content"
+            android:layout_width="0dp" android:layout_height="0dp" android:layout_marginHorizontal="32dp"
+            app:layout_constraintWidth_max="400dp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+            <androidx.core.widget.NestedScrollView android:id="@+id/support_scroll"
+                android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true" android:clipToPadding="false"
+                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/support_actions">
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:id="@+id/support_story" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_marginVertical="24dp" android:orientation="vertical" android:gravity="start"
+                        app:layout_constraintVertical_bias="0.35"
+                        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+                        <FrameLayout android:layout_width="64dp" android:layout_height="64dp" android:layout_marginBottom="24dp"
+                            android:background="@drawable/bg_support_seal" android:importantForAccessibility="noHideDescendants">
+                            <ImageView android:id="@+id/support_icon" android:layout_width="32dp" android:layout_height="32dp"
+                                android:layout_gravity="center" android:contentDescription="@null"/>
+                        </FrameLayout>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="vertical">
+                            <com.google.android.material.textview.MaterialTextView android:id="@+id/support_title"
+                                android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:gravity="start" android:textAppearance="@style/AppTheme.Type.HeadlineSmall"
+                                android:textColor="?attr/colorOnSurface" android:accessibilityHeading="true"/>
+                            <com.google.android.material.textview.MaterialTextView android:id="@+id/support_body"
+                                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                                android:gravity="start" android:textAppearance="@style/AppTheme.Type.BodyLarge" android:textColor="?attr/colorOnSurfaceVariant"/>
+                            <com.google.android.material.textview.MaterialTextView android:id="@+id/support_detail"
+                                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                                android:text="@string/support_gift_detail" android:visibility="gone"
+                                android:textAppearance="@style/AppTheme.Type.LabelLarge" android:textColor="?attr/colorPrimary"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.core.widget.NestedScrollView>
+            <LinearLayout android:id="@+id/support_actions" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_marginStart="0dp" android:paddingTop="12dp" android:paddingBottom="12dp"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+                <com.google.android.material.textview.MaterialTextView android:id="@+id/support_error"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                    android:visibility="gone" android:accessibilityLiveRegion="polite"
+                    android:text="@string/support_activation_failed" android:textAppearance="@style/AppTheme.Type.BodyMedium" android:textColor="?attr/colorError"/>
+                <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/support_progress"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                    android:indeterminate="true" android:visibility="gone"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/support_primary"
+                    style="@style/AppTheme.Widget.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:text="@string/support_continue"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/support_secondary"
+                    style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:layout_marginTop="4dp" android:text="@string/support_return"/>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

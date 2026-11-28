@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xm.zidonghua.core.ui.views.EditorListContent xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+ <com.xm.zidonghua.core.ui.views.EditorListHeader android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToPadding="false">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/landscape_rule_tools"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset">
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_counters" style="@style/AppTheme.Widget.TextButtonQuiet"
+            android:layout_width="wrap_content" android:layout_height="48dp" android:singleLine="true"
+            android:text="@string/field_counters_title" app:icon="@drawable/ic_chevron_right"
+            app:iconGravity="end" app:iconTint="?attr/colorOnSurfaceVariant" android:textColor="?attr/colorOnSurfaceVariant"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_run_result" style="@style/AppTheme.Widget.ToolbarAction"
+            android:layout_width="48dp" android:layout_height="48dp" android:visibility="gone"
+            android:contentDescription="@string/productivity_run_title" android:tooltipText="@string/productivity_run_title"
+            app:icon="@drawable/ic_recent_run"/>
+        <androidx.constraintlayout.helper.widget.Flow android:layout_width="0dp" android:layout_height="wrap_content"
+            app:constraint_referenced_ids="button_counters,button_run_result,batch_normal"
+            app:flow_wrapMode="chain" app:flow_horizontalStyle="packed" app:flow_horizontalBias="0"
+            app:flow_horizontalGap="4dp" app:flow_verticalGap="0dp"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:id="@+id/batch_editor" layout="@layout/include_batch_editor"/>
+    <include android:id="@+id/action_timing_hint" layout="@layout/include_action_timing_hint"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp"/>
+  </LinearLayout>
+ </com.xm.zidonghua.core.ui.views.EditorListHeader>
+    <include android:id="@+id/loadable_list" layout="@layout/include_loadable_list"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</com.xm.zidonghua.core.ui.views.EditorListContent>

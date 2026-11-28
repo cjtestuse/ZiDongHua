@@ -1,0 +1,12 @@
+<resources>
+    <string name="scenario_randomization_default">默认动作随机偏移</string>
+    <string name="scenario_randomization_default_off">未单独设置的规则严格按照设定值执行。</string>
+    <string name="scenario_randomization_default_on">未单独设置的规则使用微小随机偏移；录制触摸轨迹保持原样。</string>
+    <string name="rule_randomization_inherit_on">跟随场景（当前开启）</string>
+    <string name="rule_randomization_inherit_off">跟随场景（当前关闭）</string>
+    <string name="rule_randomization_on">开启</string>
+    <string name="rule_randomization_off">关闭</string>
+    <string name="rule_randomization_summary_on">随机偏移已开启</string>
+    <string name="rule_randomization_summary_off">随机偏移已关闭</string>
+    <string name="rule_randomization_effect">%1$s。影响点击、滑动和等待；录制触摸轨迹保持原样。</string>
+</resources>

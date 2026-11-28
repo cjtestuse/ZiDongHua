@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.radiobutton.MaterialRadioButton
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/bg_group_option"
+    android:gravity="center_vertical"
+    android:includeFontPadding="false"
+    android:minHeight="56dp"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="12dp"
+    android:textAppearance="@style/AppTheme.Type.BodyLarge"
+    android:textColor="?attr/colorOnSurface" />

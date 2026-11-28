@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">Thao tác màn hình</string>
+    <string name="config_actions_wait">Chờ và đồng bộ</string>
+    <string name="config_actions_apps">Ứng dụng và hệ thống</string>
+    <string name="config_actions_flow">Lô-gic và quản lý</string>
+    <string name="config_wait_duration_title">Chờ một khoảng thời gian</string>
+    <string name="config_wait_preset">%1$s giây</string>
+    <string name="config_wait_hint">Dùng thời gian chờ cố định cho hiệu ứng. Nếu thời gian tải thay đổi, hãy chờ điều kiện.</string>
+    <string name="config_gap_then">Nhánh đúng</string>
+    <string name="config_gap_else">Nhánh ngược lại</string>
+</resources>

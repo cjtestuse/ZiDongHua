@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_scenario_settings">Scenario settings</string>
+    <string name="config_advanced_runtime">Advanced runtime settings</string>
+    <string name="config_advanced_defaults">Random offsets off by default; no check rate limit</string>
+    <string name="config_counter_count">Counters (%1$d)</string>
+    <string name="config_resolution_requires_visual">Search precision applies to full-screen or selected-area image searches.</string>
+    <string name="config_rate_summary">Check rate: %1$s / %2$s</string>
+    <string name="config_number_recognition">Number recognition</string>
+    <string name="config_number_comparison">Number comparison</string>
+</resources>

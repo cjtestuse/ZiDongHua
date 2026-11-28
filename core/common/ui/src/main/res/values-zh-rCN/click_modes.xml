@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="click_mode_title">点击方式</string>
+    <string name="click_mode_single">单击</string>
+    <string name="click_mode_double">双击</string>
+    <string name="click_mode_triple">三击</string>
+    <string name="click_mode_long_press">长按</string>
+    <string name="click_mode_custom">自定义点击</string>
+    <string name="click_mode_single_desc">点击一次，可在下方调整次数与等待。</string>
+    <string name="click_mode_double_desc">在同一位置点击两次，预设等待为100毫秒。</string>
+    <string name="click_mode_triple_desc">在同一位置点击三次，预设等待为100毫秒。</string>
+    <string name="click_mode_long_press_desc">按住一次，预设时长为500毫秒，可继续调整。</string>
+    <string name="click_mode_custom_desc">按照下方设置的次数、等待和时长执行。</string>
+</resources>

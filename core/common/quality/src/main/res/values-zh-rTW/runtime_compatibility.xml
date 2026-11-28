@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="runtime_compatibility_title">執行穩定性說明</string>
+    <string name="runtime_compatibility_body">自動化意外停止、浮動選單消失或手勢無回應時，可依下列順序排查。僅憑服務中斷，無法確定具體原因。\n\n1. 檢查無障礙服務\n在系統設定中確認 ZiDongHua 無障礙服務已啟用。若已啟用但仍無法執行手勢，可關閉後重新啟用，再返回應用程式重試。\n\n2. 檢查背景執行限制\n若工作在切換應用程式或關閉螢幕後中斷，請檢查系統的電池管理與應用程式啟動管理，視需要允許背景執行或自動啟動。不同裝置的選項與設定路徑可能不同。正常劃掉最近工作不應要求再次授權；「強制停止」會使無障礙服務停用，部分裝置的背景清理也可能影響服務。榮耀裝置可檢查「應用程式啟動管理」，視需要允許自動啟動與背景活動。\n\n3. 檢查螢幕擷取\n螢幕辨識需要有效的螢幕共用授權。請重新啟動情境並確認共用範圍。若設定中提供「強制擷取整個螢幕」，可返回「設定 → 執行與相容性」啟用後重試。\n\n4. 保留診斷資訊\n問題再次發生後，可透過「設定 → 診斷與日誌 → 匯出診斷日誌」保留執行資訊，供後續排查。\n\n「裝置設定參考」將開啟外部網站，提供部分裝置的背景管理設定說明。</string>
+    <string name="runtime_device_reference">裝置設定參考</string>
+</resources>

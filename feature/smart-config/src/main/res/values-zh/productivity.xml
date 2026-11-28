@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="productivity_repeat_count">执行%1$s次</string>
+    <string name="productivity_after_each">每次后等待 %1$s</string>
+    <string name="productivity_coordinate_offset">坐标偏移 (%1$d, %2$d)</string>
+    <string name="productivity_incomplete">还需完善%1$d项：%2$s</string>
+    <string name="productivity_check_configuration">请检查必填项或引用的配置</string>
+    <string name="productivity_requirements">完善配置</string>
+    <string name="productivity_batch">批量编辑</string>
+    <string name="productivity_exit_selection">结束选择</string>
+    <string name="productivity_batch_copy">复制所选</string>
+    <string name="productivity_batch_move">移动所选</string>
+    <string name="productivity_batch_delete">删除所选</string>
+    <string name="productivity_delete_count">删除选中的 %1$d 项？保存后生效。</string>
+    <string name="productivity_move_before">移至 %1$d. %2$s 之前</string>
+    <string name="productivity_move_end">移至末尾</string>
+    <string name="productivity_undo">撤销草稿修改</string>
+    <string name="productivity_undone">已撤销草稿修改</string>
+    <string name="productivity_draft_only">撤销仅恢复配置草稿，无法撤销已经执行的手机操作。</string>
+    <string name="productivity_run_title">最近运行</string>
+    <string name="productivity_run_empty">此场景还没有普通运行记录。按步调试的结果在调试菜单中查看。</string>
+    <string name="productivity_run_summary">%1$s\n%2$s · 规则执行 %3$d 次 · %4$s</string>
+    <string name="productivity_run_footer">点击条目可编辑对应配置。执行记录仅保存在本机，不代表目标应用已完成操作。</string>
+    <string name="productivity_run_processed">执行器已处理</string>
+    <string name="productivity_run_finished">规则处理结束</string>
+    <string name="productivity_run_stopped">用户或调用方已停止</string>
+    <string name="productivity_run_unmet">最后检查时条件未满足</string>
+    <string name="productivity_run_disabled">规则未启用</string>
+    <string name="productivity_run_cooldown">等待规则冷却结束</string>
+    <string name="productivity_run_limited">已达到执行次数上限</string>
+    <string name="productivity_run_time_limit">已达到运行时长上限</string>
+    <string name="productivity_run_timeout_continue">等待超时；已按配置继续</string>
+    <string name="productivity_run_interrupted">动作已中断</string>
+    <string name="productivity_run_permission">授权或服务不可用，请检查设置中的运行与兼容性</string>
+    <string name="productivity_run_missing">相关规则或动作已经变更或删除，无法定位原配置。</string>
+    <string name="productivity_run_no_position">已跳过：没有可用点击位置</string>
+    <string name="productivity_run_invalid">配置不完整或引用已失效</string>
+    <string name="productivity_run_rule">规则 %1$d · %2$s</string>
+    <string name="productivity_run_action">动作 %1$d · %2$s</string>
+    <string name="productivity_run_removed">已删除的项目</string>
+    <string name="productivity_run_clear">清除本次记录</string>
+    <string name="productivity_run_else">条件未满足，已执行否则分支</string>
+    <string name="productivity_batch_move_short">移动</string>
+    <string name="productivity_copied">已复制 %1$d 项，尚未保存。</string>
+    <string name="productivity_moved">已移动 %1$d 项，尚未保存。</string>
+    <string name="productivity_deleted">已删除 %1$d 项，可撤销。</string>
+</resources>

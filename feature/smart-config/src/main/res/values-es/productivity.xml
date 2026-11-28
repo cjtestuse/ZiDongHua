@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="productivity_repeat_count">%1$s repeticiones</string>
+    <string name="productivity_after_each">Esperar %1$s después de cada una</string>
+    <string name="productivity_coordinate_offset">Desplazamiento (%1$d, %2$d)</string>
+    <string name="productivity_incomplete">Completa %1$d campos: %2$s</string>
+    <string name="productivity_check_configuration">Revisa los campos obligatorios y las referencias</string>
+    <string name="productivity_requirements">Completar configuración</string>
+    <string name="productivity_batch">Batch edit</string>
+    <string name="productivity_exit_selection">Finish selection</string>
+    <string name="productivity_batch_copy">Copy selected</string>
+    <string name="productivity_batch_move">Move selected</string>
+    <string name="productivity_batch_delete">Delete selected</string>
+    <string name="productivity_delete_count">Delete the selection (%1$d)? This changes the draft only.</string>
+    <string name="productivity_move_before">Before %1$d. %2$s</string>
+    <string name="productivity_move_end">Move to end</string>
+    <string name="productivity_undo">Undo draft change</string>
+    <string name="productivity_undone">Draft change undone</string>
+    <string name="productivity_draft_only">Undo restores configuration drafts only; it cannot undo actions already performed on the phone.</string>
+    <string name="productivity_run_title">Recent run</string>
+    <string name="productivity_run_empty">This scene has no recent run result. Step debugging uses its own result view.</string>
+    <string name="productivity_run_summary">%1$s\n%2$s · Rule executions: %3$d · %4$s</string>
+    <string name="productivity_run_footer">Tap an entry to edit its configuration. Results stay on this device and describe executor handling, not completion in the target app.</string>
+    <string name="productivity_run_processed">Processed by executor</string>
+    <string name="productivity_run_finished">Rule processing finished</string>
+    <string name="productivity_run_stopped">Stopped by user or caller</string>
+    <string name="productivity_run_unmet">Conditions were not met at the last check</string>
+    <string name="productivity_run_disabled">Rule disabled</string>
+    <string name="productivity_run_cooldown">Waiting for rule cooldown</string>
+    <string name="productivity_run_limited">Execution limit reached</string>
+    <string name="productivity_run_time_limit">Execution time limit reached</string>
+    <string name="productivity_run_timeout_continue">Wait timed out; continued as configured</string>
+    <string name="productivity_run_interrupted">Action interrupted</string>
+    <string name="productivity_run_permission">Permission or service unavailable; check Run &amp; compatibility in Settings</string>
+    <string name="productivity_run_missing">This rule or action was changed or removed. The result cannot locate its current configuration.</string>
+    <string name="productivity_run_no_position">Skipped: no available click position</string>
+    <string name="productivity_run_invalid">Configuration is incomplete or its reference is unavailable</string>
+    <string name="productivity_run_rule">Rule %1$d · %2$s</string>
+    <string name="productivity_run_action">Action %1$d · %2$s</string>
+    <string name="productivity_run_removed">Removed item</string>
+    <string name="productivity_run_clear">Clear this result</string>
+    <string name="productivity_run_else">Condition unmet; otherwise branch processed</string>
+    <string name="productivity_batch_move_short">Move</string>
+    <string name="productivity_copied">Copied %1$d; changes are in this draft.</string>
+    <string name="productivity_moved">Moved %1$d; changes are in this draft.</string>
+    <string name="productivity_deleted">Deleted %1$d; Undo can restore the draft.</string>
+</resources>

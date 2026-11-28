@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2022 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" style="@style/AppTheme.Dialog.BackgroundLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/include_dialog_navigation_top_bar" android:id="@+id/layout_top_bar" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scrollbars="vertical" android:clipToPadding="false" android:paddingTop="@dimen/configuration_form_padding_top" android:paddingBottom="@dimen/configuration_form_padding_bottom">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/margin_horizontal_default" android:orientation="vertical" tools:layout_gravity="center">
+            <include layout="@layout/include_field_text_input" android:id="@+id/field_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/configuration_form_spacing" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/configuration_form_spacing" style="@style/AppTheme.Config.Group">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingVertical="8dp">
+                    <include layout="@layout/include_field_selector" android:id="@+id/field_selection_swipe_position" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include layout="@layout/include_field_text_input" android:id="@+id/field_swipe_duration" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/configuration_form_spacing" />
+            <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/configuration_form_spacing">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <com.google.android.material.button.MaterialButton android:id="@+id/button_more_options" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ux_more_settings" android:gravity="start|center_vertical" style="@style/AppTheme.Widget.TextButtonQuiet" app:icon="@drawable/ic_chevron_down" app:iconGravity="end" />
+                    <com.google.android.material.textview.MaterialTextView android:id="@+id/options_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp" android:textAppearance="@style/AppTheme.Type.BodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
+                    <LinearLayout android:id="@+id/advanced_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" android:paddingHorizontal="16dp">
+                        <include layout="@layout/include_field_text_input_with_checkbox" android:id="@+id/field_repeat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_vertical_small" />
+                        <include layout="@layout/include_field_text_input" android:id="@+id/field_repeat_delay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_vertical_small" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

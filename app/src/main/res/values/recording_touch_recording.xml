@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<string name="recording_touch_record_prepare">Prepare to record this step</string>
+    <string name="recording_touch_record_prepare_hint">Open the target screen, then tap Record. Perform one gesture; recording ends when all fingers are lifted.</string>
+    <string name="recording_touch_record_start">Record this step</string>
+    <string name="recording_touch_record_cancel">Cancel this recording</string>
+    <string name="recording_touch_record_cancel_help">Return without changing the original gesture. You can also press Volume Down to cancel.</string>
+    <string name="recording_touch_record_active">Recording one gesture · lift all fingers to finish</string>
+    <string name="recording_touch_record_replaying">Applying gesture…</string>
+    <string name="recording_touch_record_unavailable">Passive capture stopped; nothing was saved. Retry, or disable passive recording in Settings to use ordinary recording.</string>
+    <string name="recording_touch_record_replay_failed">Gesture execution failed. Nothing was saved; please record again.</string>
+    <string name="recording_touch_rotation_retry">Screen orientation changed. Nothing was saved; please start again.</string>
+    <string name="recording_touch_record_start_failed">Recording could not start. The original gesture was kept; check accessibility permission and try again.</string>
+</resources>

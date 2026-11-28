@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">@string/message_permission_desc_accessibility</string>
+
+    <!--
+      - Titles for the dialogs displayed from the activity.
+      - Regular Android dialog title characters size.
+      -->
+    <string name="dialog_title_add_scenario">Новий сценарій</string>
+
+    <!--
+      - Text for menu items.
+      - Should be short and concise.
+      -->
+    <string name="menu_item_title_select_all">Вибрати все</string>
+    <string name="menu_item_title_cancel">Скасувати</string>
+    <string name="menu_item_title_search">Пошук</string>
+    <string name="menu_item_title_settings">Налаштування</string>
+    <string name="item_scenario_filter_by_recent">Останні</string>
+
+    <!--
+      - Text for items in a list or vertical layout.
+      -  * Title should be short and concise.
+      -  * Desc can have more space to describe the title
+      -  * Error have the same space as desc
+      -->
+<string name="item_title_smart_scenario">Звичайний</string>
+
+    <!--
+      - Empty list messages.
+      - Views handles any length here, but try to be concise.
+      -->
+    <string name="message_empty_scenario_list">Створіть свій перший сценарій і почніть автоматизувати завдання на своєму телефоні</string>
+
+    <!--
+      - Messages.
+      - Views handles any length here, so no limitations.
+      -->
+    <string name="message_delete_scenario">Це видалить %1$s. Ви впевнені?</string>
+
+    <!--
+      - Section titles.
+      - Should be short and concise.
+      -->
+    <!--
+      - Toast messages.
+      - Can be pretty long (2 lines).
+      -->
+    <string name="toast_denied_foreground_permission">Не вдалося відкрити налаштування. Перевірте спеціальні можливості й накладання вікон або експортуйте діагностику.</string>
+
+    <!--
+      - TextButton content.
+      - Should be short and concise.
+      -->
+    <string name="button_text_create_scenario">Створити сценарій</string>
+
+    <!--
+      - Content description texts.
+      - They are use as accessibility texts for visually impaired people. They will not be displayed but spoken.
+      -->
+    <string name="content_desc_add_scenario">Створити новий сценарій</string>
+
+    <!-- Default name when creating a new scenario -->
+    <string name="default_scenario_name">Назва за замовчуванням</string>
+
+    <!-- Settings Activity  ======================================================================================== -->
+
+    <string name="activity_settings_title">Налаштування</string>
+
+    <string name="field_force_entire_screen_title">Примусово весь екран</string>
+    <string name="field_force_entire_screen_desc">Примусити селектор захоплення екрана до \"Весь екран\". Може не працювати в залежності від вашого пристрою</string>
+
+    <string name="field_input_block_workaround_title">Розблокувати сенсорний екран</string>
+    <string name="field_input_block_workaround_desc">На пристроях Pixel з Android 15 використання автоклікера може заблокувати сенсорний екран.\nЩоб розблокувати його, потрібно доторкнутися до екрана кількома пальцями одночасно. Це налаштування намагається імітувати це кожні 10 секунд.</string>
+
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView android:id="@+id/menu_background"
+        style="@style/AppTheme.Overlay.FloatingMenu.CardView">
+        <LinearLayout android:id="@+id/menu_items" style="@style/AppTheme.Overlay.FloatingMenu.LayoutButtons">
+            <com.xm.zidonghua.core.ui.views.LabeledMenuButton android:id="@+id/btn_touch_start" style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+                android:src="@drawable/ic_recording" android:contentDescription="@string/recording_touch_record_start" app:menuActionLabel="@string/editor_menu_record"/>
+            <com.xm.zidonghua.core.ui.views.LabeledMenuButton android:id="@+id/btn_back" style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+                android:src="@drawable/ic_cancel" android:contentDescription="@string/recording_touch_record_cancel" app:menuActionLabel="@string/editor_menu_back"/>
+            <com.xm.zidonghua.core.ui.views.LabeledMenuButton android:id="@+id/btn_move" style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+                android:src="@drawable/ic_move" android:contentDescription="@string/content_desc_move_menu" app:menuActionLabel="@string/editor_menu_move"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rule_delete_condition">删除</string>
+    <string name="rule_delete_condition_title">删除条件？</string>
+    <string name="rule_delete_condition_message">确定从当前规则中删除“%1$s”？</string>
+</resources>

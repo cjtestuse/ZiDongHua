@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="item_run_scene_title" tools:ignore="MissingTranslation">Call scene</string>
+    <string name="item_run_scene_desc" tools:ignore="MissingTranslation">Run a saved scene, then continue with the following action</string>
+    <string name="item_run_scene_details_text" tools:ignore="MissingTranslation">%1$s</string>
+    <string name="dialog_title_run_scene" tools:ignore="MissingTranslation">Call scene</string>
+    <string name="field_run_scene_scenario_title" tools:ignore="MissingTranslation">Scene</string>
+    <string name="message_empty_scene_list_title" tools:ignore="MissingTranslation">No available scenes</string>
+    <string name="message_empty_scene_list_desc" tools:ignore="MissingTranslation">Create and save a scene containing rules first.</string>
+</resources>

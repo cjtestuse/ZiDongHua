@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="recording_recorder_pause">Pause recording</string>
+    <string name="recording_recorder_resume">Continue recording</string>
+    <string name="recording_recorder_paused_hint">Recording paused. Operate the phone freely or edit steps, then explicitly continue recording.</string>
+    <string name="recording_recorder_steps">Recorded steps</string>
+</resources>

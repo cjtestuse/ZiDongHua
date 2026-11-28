@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">التفاعل مع الشاشة</string>
+    <string name="config_actions_wait">الانتظار والمزامنة</string>
+    <string name="config_actions_apps">التطبيقات والنظام</string>
+    <string name="config_actions_flow">المنطق والإدارة</string>
+    <string name="config_wait_duration_title">انتظار مدة محددة</string>
+    <string name="config_wait_preset">%1$s ث</string>
+    <string name="config_wait_hint">استخدم انتظارًا ثابتًا للرسوم المتحركة. إذا اختلف وقت التحميل، انتظر تحقق شرط.</string>
+    <string name="config_gap_then">فرع تحقق الشرط</string>
+    <string name="config_gap_else">الفرع البديل</string>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">@string/message_permission_desc_accessibility</string>
+
+    <string name="dialog_title_add_scenario">新增情境</string>
+
+    <string name="menu_item_title_select_all">全選</string>
+    <string name="menu_item_title_cancel">取消</string>
+    <string name="menu_item_title_search">搜尋</string>
+    <string name="menu_item_title_settings">設定</string>
+    <string name="item_scenario_filter_by_recent">最近使用</string>
+<string name="item_title_smart_scenario">普通</string>
+
+    <string name="message_empty_scenario_list">請建立第一個情境，開始於手機上自動化工作</string>
+
+    <string name="message_delete_scenario">將刪除「%1$s」。是否確認？</string>
+
+    <string name="toast_denied_foreground_permission">無法開啟設定，請檢查無障礙與懸浮視窗權限；若仍失敗，可匯出診斷記錄。</string>
+
+    <string name="button_text_create_scenario">建立情境</string>
+
+    <string name="content_desc_add_scenario">建立新情境</string>
+
+    <string name="default_scenario_name">預設名稱</string>
+
+    <string name="activity_settings_title">設定</string>
+
+    <string name="field_force_entire_screen_title">強制擷取整個螢幕</string>
+    <string name="field_force_entire_screen_desc">將螢幕擷取選擇器固定為「整個螢幕」。視裝置而定，可能無法生效。</string>
+
+    <string name="field_input_block_workaround_title">解除觸控阻塞</string>
+    <string name="field_input_block_workaround_desc">於部分搭載 Android 15 的 Pixel 裝置上，使用自動點擊器可能導致觸控暫時無回應。\n可同時以多指觸碰螢幕以恢復。本設定將嘗試每 10 秒模擬該操作。</string>
+
+</resources>

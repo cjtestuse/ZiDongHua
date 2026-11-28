@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="runtime_compatibility_title">运行稳定性说明</string>
+    <string name="runtime_compatibility_body">自动化意外停止、悬浮菜单消失或手势无响应时，可按以下顺序排查。仅凭服务断开，无法确定具体原因。\n\n1. 检查无障碍服务\n在系统设置中确认 ZiDongHua 无障碍服务已开启。若已开启但仍无法执行手势，可关闭后重新开启，再返回应用重试。\n\n2. 检查后台运行限制\n若任务在切换应用或熄屏后中断，请检查系统的电池管理与应用启动管理，按需允许后台运行或自启动。不同设备的选项和设置路径可能不同。正常划掉最近任务不应要求再次授权；“强行停止”会使无障碍服务停用，部分设备的后台清理也可能影响服务。荣耀设备可检查“应用启动管理”，按需允许自启动与后台活动。\n\n3. 检查屏幕捕获\n屏幕识别需要有效的屏幕共享授权。请重新启动场景并确认共享范围。如设置中提供“强制捕获整个屏幕”，可返回“设置 → 运行与兼容性”开启后重试。\n\n4. 保留诊断信息\n问题再次出现后，可通过“设置 → 诊断与日志 → 导出诊断日志”保留运行信息，供后续排查。\n\n“设备设置参考”将打开外部网站，提供部分设备的后台管理设置说明。</string>
+    <string name="runtime_device_reference">设备设置参考</string>
+</resources>

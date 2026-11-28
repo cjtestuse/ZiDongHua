@@ -1,0 +1,4 @@
+<resources>
+    <string name="rule_row_actions">الإجراءات: %1$s</string>
+    <string name="rule_row_incomplete">غير مكتمل · %1$s</string>
+</resources>

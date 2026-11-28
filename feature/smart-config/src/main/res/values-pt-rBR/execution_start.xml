@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">A atualização dos controles não foi concluída. Nenhuma ação foi executada. Tente novamente.</string>
+</resources>

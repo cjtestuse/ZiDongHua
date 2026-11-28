@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_section">Diagnostics</string>
+    <string name="diagnostics_export">Export diagnostic logs</string>
+    <string name="diagnostics_export_description">Export runtime, error and device information to diagnose issues. No input text or screenshots.</string>
+    <string name="diagnostics_clear">Clear diagnostic logs</string>
+    <string name="diagnostics_clear_description">Delete diagnostic records saved on this device.</string>
+    <string name="diagnostics_retention">Logs stay on this device, up to 1 MB. Records older than 7 days are cleaned when recording or exporting.</string>
+    <string name="diagnostics_clear_confirmation">Clear the diagnostic records saved on this device? Previously exported files must be deleted separately.</string>
+    <string name="diagnostics_clear_button">Clear</string>
+    <string name="diagnostics_exported">Diagnostic logs exported</string>
+    <string name="diagnostics_cleared">Diagnostic logs cleared</string>
+    <string name="diagnostics_export_failed">Export failed. Check the save location and try again.</string>
+    <string name="diagnostics_clear_failed">Could not clear diagnostic logs. Please try again.</string>
+</resources>

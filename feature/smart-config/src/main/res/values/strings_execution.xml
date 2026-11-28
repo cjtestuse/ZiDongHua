@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="execution_rule_count">Rule trigger limit</string>
+    <string name="execution_gesture_count">Gesture repetitions</string>
+    <string name="execution_gesture_delay">Wait after action (ms)</string>
+    <string name="execution_max_duration">Maximum scenario duration (minutes)</string>
+    <string name="execution_direct_title">Run directly</string>
+    <string name="execution_direct_desc">No conditions: actions run after starting this scenario. Tap to add optional conditions.</string>
+    <string name="execution_direct">Run directly</string>
+    <string name="execution_conditional">Run when conditions match</string>
+    <string name="execution_count">%1$d times</string>
+    <string name="execution_infinite">Continuously</string>
+</resources>

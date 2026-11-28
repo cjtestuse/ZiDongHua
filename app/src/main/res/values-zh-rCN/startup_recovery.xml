@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recovery_title">恢复与诊断</string>
+    <string name="recovery_error_title">应用遇到问题</string>
+    <string name="recovery_loading">正在检查启动状态</string>
+    <string name="recovery_loading_description">检查本地数据能否读取，不会自动清空数据。</string>
+    <string name="recovery_no_failure">当前没有可用的异常记录。仍可导出本机诊断日志，或手动清空数据重新开始。</string>
+    <string name="recovery_preserved">现有数据已保留。建议先导出诊断日志；重试不会清空数据，清空操作需要再次确认。</string>
+    <string name="recovery_data_format">本地数据格式与当前版本不一致，暂时无法读取。应用没有自动迁移或删除数据。</string>
+    <string name="recovery_data_corrupt">本地数据库读取异常，可能已损坏。请先导出诊断日志，再重试或清空本地数据。</string>
+    <string name="recovery_storage">无法打开本地存储或存储空间不足。请检查可用空间，再重试打开应用。</string>
+    <string name="recovery_configuration">读取本地配置时发生类型或格式错误。请先导出诊断日志，再重试或清空本地数据。</string>
+    <string name="recovery_native">系统记录到应用底层组件异常退出。请先导出诊断日志，再重试打开应用。</string>
+    <string name="recovery_anr">系统记录到应用无响应。请先导出诊断日志，再重试打开应用。</string>
+    <string name="recovery_interrupted">启动检查尚未完成，已进入恢复模式。可以先导出日志，再重试打开应用。</string>
+    <string name="recovery_unknown">应用发生异常，具体原因尚未确认。请导出诊断日志后重试；仍无法打开时，可选择清空本地数据重新开始。</string>
+    <string name="recovery_error_code">错误代码：%1$s</string>
+    <string name="recovery_retry">重试打开应用</string>
+    <string name="recovery_retry_failed">未能重试，或已记录新的错误。请检查可用存储空间，重新打开恢复页面后再试。</string>
+    <string name="recovery_shortcut">恢复与诊断</string>
+    <string name="recovery_reset_title">清空本地数据</string>
+    <string name="recovery_reset_confirmation">将永久删除本应用的全部场景、设置、本地导入的模型和本机日志。安装包内置资源和已导出的文件会保留。建议先导出诊断日志；清空后应用会关闭，重新打开后请按提示配置权限。是否继续？</string>
+    <string name="recovery_reset_confirm">确认清空</string>
+    <string name="recovery_reset_failed">未能清空数据。可以先导出诊断日志，或前往系统的应用设置手动清空本应用数据。</string>
+</resources>

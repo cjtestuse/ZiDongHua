@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="scenario_sort_name" tools:ignore="MissingTranslation">Name</string>
+    <string name="group_action_rename" tools:ignore="MissingTranslation">Edit</string>
+    <string name="dialog_title_rename_group" tools:ignore="MissingTranslation">Edit group</string>
+    <string name="scenario_operation_save_failed" tools:ignore="MissingTranslation">Unable to save. Please try again.</string>
+    <string name="scenario_operation_copy_failed" tools:ignore="MissingTranslation">The scene could not be copied.</string>
+    <string name="scenario_export_select" tools:ignore="MissingTranslation">Select scenes to export</string>
+    <string name="scenario_copy_title" tools:ignore="MissingTranslation">Copy scene</string>
+</resources>

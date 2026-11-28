@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="execution_unlimited">不限次数或时长</string>
+    <string name="config_number_range">请输入 %1$d 到 %2$d 之间的数值。</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="scenario_randomization_default">Default action randomization</string>
+    <string name="scenario_randomization_default_off">Rules follow precise values unless individually overridden.</string>
+    <string name="scenario_randomization_default_on">Rules follow small random offsets unless individually overridden. Recorded touch paths remain unchanged.</string>
+    <string name="rule_randomization_inherit_on">Follow scene (currently on)</string>
+    <string name="rule_randomization_inherit_off">Follow scene (currently off)</string>
+    <string name="rule_randomization_on">On</string>
+    <string name="rule_randomization_off">Off</string>
+    <string name="rule_randomization_summary_on">Random offsets on</string>
+    <string name="rule_randomization_summary_off">Random offsets off</string>
+    <string name="rule_randomization_effect">%1$s. Applies to clicks, swipes and waits; recorded touch paths remain unchanged.</string>
+</resources>

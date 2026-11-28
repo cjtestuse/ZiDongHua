@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_native_ocr_quality">Detection uses source pixels</string>
+</resources>

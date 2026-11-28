@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="shizuku_self_test_setting_desc">Pass the four touch checks before enabling. Supports multi-finger and overlapping gestures.</string>
+    <string name="shizuku_self_test_authorized">ADB authorization granted. Complete the recording self-test before enabling passive recording.</string>
+    <string name="shizuku_self_test_title">Recording self-test</string>
+    <string name="shizuku_self_test_intro">Follow the targets for a tap, a swipe, a pinch, and holding one finger while tapping with another. All four checks must pass before enabling. You can cancel and continue ordinary recording.</string>
+    <string name="shizuku_self_test_start">Go to self-test</string>
+    <string name="shizuku_self_test_begin">Start test</string>
+    <string name="shizuku_self_test_ready">The test runs only on this screen. Tap Start test, then follow the targets.</string>
+    <string name="shizuku_self_test_preparing">Preparing the touch test…</string>
+    <string name="shizuku_self_test_tap">Step 1: Tap the circular target with one finger, then lift it.</string>
+    <string name="shizuku_self_test_swipe">Step 2: Slide one finger continuously from Start to End, then lift it.</string>
+    <string name="shizuku_self_test_matching">Checking the captured gesture…</string>
+    <string name="shizuku_self_test_gesture_retry">Retry following the instructions for this step. Lift all fingers before starting again.</string>
+    <string name="shizuku_self_test_passed">All four touch capture tests passed. Passive recording is now enabled.</string>
+    <string name="shizuku_self_test_done">Done</string>
+    <string name="shizuku_self_test_tap_target">Tap here</string>
+    <string name="shizuku_self_test_begin_target">Start</string>
+    <string name="shizuku_self_test_end">End</string>
+    <string name="shizuku_self_test_progress_ready">Tap, swipe, pinch and hold test</string>
+    <string name="shizuku_self_test_progress_tap">1 / 4 · Tap</string>
+    <string name="shizuku_self_test_progress_swipe">2 / 4 · Swipe</string>
+    <string name="shizuku_self_test_progress_done">4 / 4 · Passed</string>
+    <string name="shizuku_self_test_no_capture">Your touch reached the screen, but its recording was not received. Passive recording remains off. Retry or use ordinary recording.</string>
+    <string name="shizuku_self_test_coordinates">The captured position or path does not match your touch. Passive recording remains off. Retry or use ordinary recording.</string>
+    <string name="shizuku_self_test_timing">The captured gesture timing does not match your touch. Passive recording remains off. Retry or use ordinary recording.</string>
+    <string name="shizuku_self_test_incomplete">The touch gesture was not captured completely. Passive recording remains off. Retry or use ordinary recording.</string>
+    <string name="shizuku_self_test_timeout">The test timed out and touch capture has stopped. Passive recording remains off. Tap Retry when you are ready.</string>
+    <string name="shizuku_self_test_unavailable">The touch test could not start or finish. Check that Shizuku is running and authorized, and pause any active recording before retrying. Passive recording remains off.</string>
+    <string name="shizuku_self_test_full_screen">Leave split-screen mode and retry this test in full screen. Passive recording remains off.</string>
+</resources>

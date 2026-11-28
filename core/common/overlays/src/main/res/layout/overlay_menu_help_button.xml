@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xm.zidonghua.core.ui.views.LabeledMenuButton xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/btn_menu_help"
+    style="@style/AppTheme.Overlay.FloatingMenu.Buttons"
+    android:src="@drawable/ic_help"
+    android:contentDescription="@string/overlay_menu_help_title"
+    android:minWidth="@dimen/touch_target_min"
+    android:minHeight="@dimen/touch_target_min"  app:menuActionLabel="@string/editor_menu_help"/>

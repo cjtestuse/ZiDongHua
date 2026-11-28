@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">Діагностика й журнали</string>
+    <string name="diagnostics_export">Експортувати журнал діагностики</string>
+    <string name="diagnostics_export_description">Стани, типи помилок та відомості про пристрій без вмісту сценаріїв, введеного тексту й знімків екрана.</string>
+    <string name="diagnostics_clear">Очистити журнал діагностики</string>
+    <string name="diagnostics_clear_description">Видалити діагностичні записи з цього пристрою.</string>
+    <string name="diagnostics_retention">Журнали зберігаються лише на пристрої, до 1 МБ. Записи старші за 7 днів видаляються під час запису або експорту.</string>
+    <string name="diagnostics_clear_confirmation">Очистити діагностичні записи? Уже експортовані файли потрібно видалити окремо.</string>
+    <string name="diagnostics_clear_button">Очистити</string>
+    <string name="diagnostics_exported">Журнал діагностики експортовано</string>
+    <string name="diagnostics_cleared">Журнал діагностики очищено</string>
+    <string name="diagnostics_export_failed">Не вдалося експортувати. Перевірте місце збереження й повторіть спробу.</string>
+    <string name="diagnostics_clear_failed">Не вдалося очистити журнал. Повторіть спробу.</string>
+</resources>

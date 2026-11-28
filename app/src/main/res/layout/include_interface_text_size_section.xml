@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.textview.MaterialTextView android:id="@+id/text_orientation"
+        style="@style/AppTheme.Type.TitleSmall" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="?attr/colorPrimary"/>
+    <RadioGroup android:id="@+id/choices" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="4dp" android:saveEnabled="false">
+        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/size_small"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/interface_text_small" android:textAppearance="@style/AppTheme.Type.LabelLarge" android:saveEnabled="false"/>
+        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/size_standard"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/interface_text_standard" android:textAppearance="@style/AppTheme.Type.LabelLarge" android:saveEnabled="false"/>
+        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/size_large"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/interface_text_large" android:textAppearance="@style/AppTheme.Type.LabelLarge" android:saveEnabled="false"/>
+    </RadioGroup>
+    <com.google.android.material.card.MaterialCardView style="@style/AppTheme.Config.Group"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp">
+        <FrameLayout android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:importantForAccessibility="noHideDescendants"/>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

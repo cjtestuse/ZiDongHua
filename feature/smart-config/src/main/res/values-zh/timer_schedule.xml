@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="timer_schedule_mode_label">定时方式</string>
+    <string name="timer_mode_delay">等待时长</string>
+    <string name="timer_mode_daily">每天</string>
+    <string name="timer_mode_weekly">每周</string>
+    <string name="timer_mode_monthly">每月</string>
+    <string name="timer_mode_cron">Cron 表达式</string>
+    <string name="timer_schedule_time">触发时间：%1$s</string>
+    <string name="timer_schedule_time_title">选择触发时间</string>
+    <string name="timer_schedule_weekdays">选择星期</string>
+    <string name="timer_schedule_month_day">每月日期</string>
+    <string name="timer_schedule_month_date">每月日期：%1$d 日</string>
+    <string name="timer_schedule_day_item">%1$d 日</string>
+    <string name="timer_schedule_month_hint">本月没有该日期时跳过，例如每月 31 日不会在四月触发。</string>
+    <string name="timer_schedule_cron_label">Cron 表达式</string>
+    <string name="timer_schedule_cron_hint">五段顺序：分 时 日 月 星期。支持 *、/、-、逗号；星期 0 或 7 为周日。</string>
+    <string name="timer_schedule_examples">例如：0 8 * * *（每天 8 点）\n*/15 * * * *（每小时的 0、15、30、45 分）\n0 8 * * 1-5（周一至周五 8 点）</string>
+    <string name="timer_schedule_scope">仅在场景运行、规则已启用时生效，不会唤醒手机或自动启动场景。每个计划分钟内满足一次，执行成功后不再重复；错过的时刻不补跑。</string>
+    <string name="timer_schedule_limit">重复计划仍遵循本规则的触发次数上限和再次触发间隔。需要持续按计划执行时，请将本规则的触发次数上限设为不限。</string>
+    <string name="timer_schedule_limit_finite">当前规则最多触发 %1$d 次。需要持续按计划执行时，请将本规则的触发次数上限设为不限。</string>
+    <string name="timer_schedule_next_title">接下来的触发时间</string>
+    <string name="timer_schedule_zone">跟随手机时区：%1$s</string>
+    <string name="timer_schedule_rule_or">“日”和“星期”都限定时，任意一个匹配即可。夏令时不存在的时刻跳过，重复的本地时刻只执行一次。</string>
+    <string name="timer_schedule_daily_summary">每天 %1$s</string>
+    <string name="timer_schedule_weekly_summary">每周%1$s %2$s</string>
+    <string name="timer_schedule_monthly_summary">每月 %1$d 日 %2$s</string>
+    <string name="timer_schedule_cron_summary">按 Cron 计划：%1$s</string>
+    <string name="timer_schedule_choose_weekday">请至少选择一个星期。</string>
+    <string name="timer_schedule_error_count">需要五段：分 时 日 月 星期，不包含秒或年份。</string>
+    <string name="timer_schedule_error_syntax">表达式格式有误。支持数字、*、/、-、逗号，以及月份和星期的英文缩写。</string>
+    <string name="timer_schedule_error_range">数值或范围无效。分钟 0–59，小时 0–23，日 1–31，月 1–12，星期 0–7。</string>
+    <string name="timer_schedule_error_step">步长必须是大于 0 且不超过该字段范围的整数。</string>
+    <string name="timer_schedule_error_date">该计划没有可执行的日期，例如二月没有 30 日。</string>
+    <string name="timer_schedule_error_length">表达式过长，最多支持 256 个字符。</string>
+    <string name="timer_schedule_debug_wait">尚未到达计划时刻。下次：%1$s。仅在对应分钟内满足，错过后不会补跑。</string>
+    <string name="timer_schedule_debug_pass">已到达计划时刻，本分钟内可以满足。动作成功执行后会等待下一个计划时刻。</string>
+    <string-array name="timer_schedule_weekdays">
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>日</item>
+    </string-array>
+    <string-array name="timer_schedule_weekday_chips">
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+        <item>周日</item>
+    </string-array>
+</resources>

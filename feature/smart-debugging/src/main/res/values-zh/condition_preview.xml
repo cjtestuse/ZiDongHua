@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="preview_allowed_difference">允许差异</string>
+    <string name="preview_minimum_confidence">最低可信度</string>
+    <string name="preview_minimum_similarity">最低相似度</string>
+</resources>

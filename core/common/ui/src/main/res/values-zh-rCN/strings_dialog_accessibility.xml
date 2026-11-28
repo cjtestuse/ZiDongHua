@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="content_desc_dialog_dismiss">关闭并放弃修改</string>
+    <string name="content_desc_dialog_save">保存修改</string>
+    <string name="content_desc_dialog_delete">删除</string>
+</resources>

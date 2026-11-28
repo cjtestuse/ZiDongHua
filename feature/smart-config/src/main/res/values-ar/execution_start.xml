@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unified_execution_ui_not_ready">لم يكتمل تحديث عناصر التحكم. لم يتم تنفيذ أي إجراء. يُرجى المحاولة مجددًا.</string>
+</resources>

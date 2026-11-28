@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/models_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/models_toolbar"
+        style="@style/AppTheme.Widget.Toolbar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:title="@string/ocr_models_title"/>
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/models_progress"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:visibility="gone"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margin_horizontal_default" android:paddingTop="16dp" android:paddingBottom="24dp">
+            <com.google.android.material.textview.MaterialTextView style="@style/AppTheme.Type.BodyMedium"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ocr_models_intro" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <LinearLayout android:id="@+id/models_list" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:orientation="vertical"/>
+            <com.google.android.material.textview.MaterialTextView android:id="@+id/models_status" style="@style/AppTheme.Type.BodySmall"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

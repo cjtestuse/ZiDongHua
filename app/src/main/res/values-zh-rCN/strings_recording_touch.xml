@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<string name="shizuku_self_test_pinch">双指放在中间两个圆点，向两侧拉开后全部抬起。</string>
+    <string name="shizuku_self_test_hold">按住左侧圆点不松开，用另一根手指点击右侧圆点两次，最后全部抬起。</string>
+    <string name="shizuku_self_test_progress_pinch">第 3 / 4 步：双指缩放</string>
+    <string name="shizuku_self_test_progress_hold">第 4 / 4 步：按住与交错点击</string>
+    <string name="recording_touch_stop_key">手势经过控制按钮区域，执行时可按音量下键停止。</string>
+</resources>

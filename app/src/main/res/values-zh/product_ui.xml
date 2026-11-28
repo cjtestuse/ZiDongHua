@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="product_more_actions">更多操作</string>
+    <string name="product_edit_info">编辑信息</string>
+    <string name="product_rules_summary">普通 · %1$d 条规则</string>
+    <string name="product_scenario_empty">%1$s · 尚未配置</string>
+    <string name="product_copy">复制</string>
+    <string name="product_delete">删除</string>
+<string name="product_recording_standard">当前使用普通录制 · 无障碍权限</string>
+    <string name="product_recording_enabled">已开启无感录制 · Shizuku ADB</string>
+    <string name="product_recording_checking">正在检查录制条件…</string>
+    <string name="product_recording_attention">录制状态需要处理</string>
+</resources>

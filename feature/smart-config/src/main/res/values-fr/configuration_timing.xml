@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">Interaction avec l’écran</string>
+    <string name="config_actions_wait">Attente et synchronisation</string>
+    <string name="config_actions_apps">Applications et système</string>
+    <string name="config_actions_flow">Logique et organisation</string>
+    <string name="config_wait_duration_title">Attendre une durée</string>
+    <string name="config_wait_preset">%1$s s</string>
+    <string name="config_wait_hint">Utilisez une attente fixe pour les animations. Si le chargement varie, attendez une condition.</string>
+    <string name="config_gap_then">Branche vraie</string>
+    <string name="config_gap_else">Branche sinon</string>
+</resources>

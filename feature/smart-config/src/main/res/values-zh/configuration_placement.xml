@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_scenario_settings">场景设置</string>
+    <string name="config_advanced_runtime">高级运行设置</string>
+    <string name="config_advanced_defaults">默认不偏移，未限制检查频率</string>
+    <string name="config_counter_count">计数器（%1$d）</string>
+    <string name="config_resolution_requires_visual">全屏或区域查找图像时可设置搜索精度。</string>
+    <string name="config_rate_summary">检查频率：%1$s / %2$s</string>
+    <string name="config_number_recognition">数字识别</string>
+    <string name="config_number_comparison">数值比较</string>
+</resources>

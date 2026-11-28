@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="diagnostics_section">Diagnóstico y registros</string>
+    <string name="diagnostics_export">Exportar registros de diagnóstico</string>
+    <string name="diagnostics_export_description">Exportar estados, tipos de error e información del dispositivo, sin escenarios, texto introducido ni capturas.</string>
+    <string name="diagnostics_clear">Borrar registros de diagnóstico</string>
+    <string name="diagnostics_clear_description">Eliminar los diagnósticos guardados en este dispositivo.</string>
+    <string name="diagnostics_retention">Los registros son locales, hasta 1 MB. Los de más de 7 días se eliminan al registrar o exportar.</string>
+    <string name="diagnostics_clear_confirmation">¿Borrar los diagnósticos de este dispositivo? Los archivos ya exportados deben eliminarse por separado.</string>
+    <string name="diagnostics_clear_button">Borrar</string>
+    <string name="diagnostics_exported">Registros de diagnóstico exportados</string>
+    <string name="diagnostics_cleared">Registros de diagnóstico borrados</string>
+    <string name="diagnostics_export_failed">Error al exportar. Comprueba la ubicación e inténtalo de nuevo.</string>
+    <string name="diagnostics_clear_failed">No se pudieron borrar los registros. Inténtalo de nuevo.</string>
+</resources>

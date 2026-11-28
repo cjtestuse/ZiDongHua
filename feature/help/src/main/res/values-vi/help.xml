@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+<string name="help_slideshow_image_condition_area_title">Khu vực phát hiện</string>
+
+<string name="help_slideshow_image_condition_area_step_2_text">Khi chọn \"Trong khu vực\", trường chọn khu vực sẽ bật; cho phép bạn xác định khu vực phát hiện.\n\nTheo mặc định, khu vực này sẽ giống với khu vực chụp nhưng bạn có thể di chuyển và mở rộng nó. Diện tích càng lớn thì khả năng phát hiện sẽ càng chậm, vì vậy hãy cố gắng chỉ bao gồm những phần thú vị của màn hình.</string>
+
+<string name="help_slideshow_image_condition_capture_step_3_text">Tính năng phát hiện hình ảnh sẽ chính xác hơn khi áp dụng cho những vật thể có nhiều đường viền. Nó cũng nhanh hơn nếu hình ảnh nhỏ hơn, nhưng sẽ mất tự tin nếu hình ảnh quá nhỏ và thiếu chi tiết. Hãy cố gắng ghi nhớ điều đó khi tạo Sự kiện hình ảnh mới.\n\nNếu bạn đang cố gắng phát hiện những thứ rất nhỏ, thay vào đó, bạn có thể muốn sử dụng một hoặc một số Sự kiện màu, chúng đáng tin cậy hơn cho những trường hợp như vậy và nhanh hơn nhiều.</string>
+
+<string name="help_slideshow_text_condition_area_step_2_text">Khi phát hiện văn bản có thể xuất hiện ở nhiều vị trí, hãy sử dụng vùng phát hiện nhỏ nhất có thể. Vùng phát hiện càng lớn thì tốc độ phát hiện sẽ càng chậm.\n\nNếu các vị trí khác nhau được biết đến và không phải ngẫu nhiên, thì việc sử dụng các Sự kiện văn bản riêng biệt cho từng vị trí có thể sẽ nhanh hơn so với vị trí có diện tích rất lớn. Bạn có thể kiểm tra thời gian của mình bằng cách sử dụng báo cáo gỡ lỗi nếu bạn muốn tối ưu hóa sâu về thời gian của kịch bản.</string>
+
+<string name="button_text_help_next">Kế tiếp</string>
+
+<string name="help_slideshow_image_condition_capture_step_2_text">Hãy cẩn thận với những hình ảnh có chứa vùng trong suốt. Nếu nền phía sau bề mặt trong suốt thay đổi, thuật toán phát hiện sẽ phát hiện những thay đổi về màu sắc hoặc hình dạng và sẽ không coi đó là đã phát hiện.\n\nCố gắng tránh các phần trong suốt trong Sự kiện của bạn trong khi vẫn giữ đủ chi tiết tĩnh để phát hiện. Bạn cũng có thể thay đổi dung sai phát hiện để bù đắp cho những thay đổi có thể xảy ra ở các vùng nhỏ trong suốt.\n\nNếu có văn bản trong mục tiêu mà bạn muốn khớp, bạn có thể cân nhắc sử dụng Sự kiện văn bản vì chúng ít bị ảnh hưởng bởi nhiễu thay đổi nền.</string>
+
+<string name="help_slideshow_number_condition_area_title">Khu vực phát hiện số</string>
+
+<string name="help_slideshow_image_condition_area_step_3_text">Tùy chọn cuối cùng, \"Toàn màn hình\" sẽ thay đổi vùng phát hiện thành toàn bộ màn hình.\n\nĐây là loại phát hiện chậm nhất cho đến nay và bạn chỉ nên sử dụng nó như là phương sách cuối cùng.</string>
+
+<string name="help_slideshow_image_condition_capture_step_1_text">Khi chụp ảnh theo Sự kiện, bạn cần tránh thay đổi các phần như nền. Việc chụp cần phải nhìn gần nhất có thể với những gì sẽ được hiển thị khi phát hiện.\n\nCố gắng luôn chụp càng gần mục tiêu bạn muốn khớp càng tốt trong khi vẫn giữ đủ chi tiết để phát hiện.\n\nLưu ý: Bạn có thể chụm để thu phóng để chụp và kiểm soát khu vực chính xác hơn.</string>
+
+<string name="help_slideshow_text_condition_area_step_1_text">Chọn trọn văn bản và chừa một khoảng nhỏ, tránh cắt ký tự hoặc để chữ sát mép.\n\nNhận dạng văn bản luôn dùng điểm ảnh gốc. Độ chính xác tìm ảnh của kịch bản không thay đổi đầu vào OCR. Với chữ nhỏ, hãy phóng to trong ứng dụng đích nếu được, loại vùng không liên quan rồi thử điều kiện.</string>
+
+<string name="help_slideshow_number_condition_area_step_1_text">Chọn toàn bộ số, gồm dấu và ký tự phân cách, chừa khoảng nhỏ và bỏ chữ không liên quan.\n\nNhận dạng số luôn dùng điểm ảnh gốc, không phụ thuộc độ chính xác tìm ảnh. Nếu số nhỏ, hãy phóng to trong ứng dụng đích nếu được, rồi kiểm tra định dạng và giá trị nhận dạng.</string>
+
+<string name="help_slideshow_image_condition_capture_title">Chụp ảnh</string>
+
+<string name="help_slideshow_text_condition_area_title">Khu vực phát hiện văn bản</string>
+
+<string name="button_text_help_close">Đóng</string>
+
+<string name="help_slideshow_image_condition_area_step_1_text">Khi tạo Sự kiện hình ảnh, bạn có thể xác định vị trí phát hiện sẽ xảy ra trên màn hình bằng cách thay đổi loại phát hiện.\n\nTheo mặc định, Sự kiện hình ảnh mới sẽ luôn phát hiện tại cùng một vị trí khi chụp. Đây là cách nhanh nhất để phát hiện hình ảnh.\n\nNếu hình ảnh bạn cần phát hiện có thể được hiển thị ở một số nơi thì bạn cần sử dụng một trong các tùy chọn khác.</string>
+
+<string name="dialog_title_stop_hint">Mẹo dừng</string>
+</resources>

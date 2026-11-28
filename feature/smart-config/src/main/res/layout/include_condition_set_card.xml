@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
+                android:id="@+id/condition_set_card"
+                style="@style/AppTheme.Config.Group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:strokeColor="?attr/colorOutlineVariant"
+
+                android:layout_marginBottom="0dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginBottom="@dimen/margin_vertical_default"
+                    android:orientation="vertical">
+                    <include android:id="@+id/conditions_header" layout="@layout/include_rule_conditions_header"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/condition_outcome"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp" android:layout_marginBottom="8dp"
+                        android:textAppearance="@style/AppTheme.Type.BodySmall"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone"/>
+                    <FrameLayout
+                        android:id="@+id/layout_condition_selector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset">
+                        <include
+                            layout="@layout/include_field_event_children"
+                            android:id="@+id/field_trigger_conditions_selector"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"/>
+                        <include
+                            layout="@layout/include_field_selector"
+                            android:id="@+id/field_empty_conditions_selector"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"/>
+                    </FrameLayout>
+                    <com.google.android.material.divider.MaterialDivider
+                        android:id="@+id/divider_condition_operator"
+                        style="@style/AppTheme.Widget.Divider.Horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                    <include
+                        layout="@layout/include_field_dual_state_text"
+                        android:id="@+id/field_conditions_operator"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/editor_list_horizontal_inset"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>

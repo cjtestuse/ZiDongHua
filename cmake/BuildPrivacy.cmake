@@ -1,0 +1,27 @@
+# Do not embed a maintainer's checkout or home directory in native assertions/debug info.
+# Apply before adding targets so OpenCV and ncnn inherit the same mapping.
+get_filename_component(ZDH_SOURCE_ROOT "${CMAKE_CURRENT_LIST_DIR}/.." ABSOLUTE)
+set(ZDH_BUILD_HOME "$ENV{HOME}")
+if(NOT ZDH_BUILD_HOME)
+    set(ZDH_BUILD_HOME "$ENV{USERPROFILE}")
+endif()
+file(TO_CMAKE_PATH "${ZDH_BUILD_HOME}" ZDH_BUILD_HOME)
+if(ZDH_BUILD_HOME AND NOT ZDH_BUILD_HOME STREQUAL "/")
+    add_compile_options("-ffile-prefix-map=${ZDH_BUILD_HOME}=/build")
+endif()
+add_compile_options("-ffile-prefix-map=${ZDH_SOURCE_ROOT}=/src")
+
+# OpenCV also embeds a generated build-information string, outside __FILE__.
+function(zdh_sanitize_build_info file_path)
+    if(EXISTS "${file_path}")
+        file(READ "${file_path}" contents)
+        set(original_contents "${contents}")
+        string(REPLACE "${ZDH_SOURCE_ROOT}" "/src" contents "${contents}")
+        if(ZDH_BUILD_HOME AND NOT ZDH_BUILD_HOME STREQUAL "/")
+            string(REPLACE "${ZDH_BUILD_HOME}" "/build" contents "${contents}")
+        endif()
+        if(NOT contents STREQUAL original_contents)
+            file(WRITE "${file_path}" "${contents}")
+        endif()
+    endif()
+endfunction()

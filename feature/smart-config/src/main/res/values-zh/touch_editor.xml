@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+  <string name="recording_touch_add_contact">新增触点轨迹</string>
+  <string name="recording_touch_add_point">插入采样点</string>
+  <string name="recording_touch_advanced">调整轨迹</string>
+  <string name="recording_touch_apply_point">应用采样点</string>
+  <string name="recording_touch_contact">轨迹 %1$d · %2$d–%3$d 毫秒</string>
+  <string name="recording_touch_contact_label">触点轨迹</string>
+  <string name="recording_touch_delete_contact">删除此轨迹</string>
+  <string name="recording_touch_delete_point">删除采样点</string>
+  <string name="recording_touch_editor_hint">选择轨迹和采样点，修改坐标与时间；也可整体平移和调速。时间从此动作开始计算。</string>
+  <string name="recording_touch_invalid">轨迹无效：请检查时间顺序、坐标范围和同时触点数（最多 10 指）。</string>
+  <string name="recording_touch_offset_x">整体平移 X（像素）</string>
+  <string name="recording_touch_offset_y">整体平移 Y（像素）</string>
+  <string name="recording_touch_point">采样点 %1$d · %2$d 毫秒</string>
+  <string name="recording_touch_point_label">采样点</string>
+  <string name="recording_touch_preview_hint">仅展示轨迹，不操作屏幕；超过 10 秒的手势将加速预览。</string>
+  <string name="recording_touch_preview_play">预览轨迹</string>
+  <string name="recording_touch_preview_progress">轨迹预览进度</string>
+  <string name="recording_touch_rerecord">重新录制</string>
+  <string name="recording_touch_speed">播放速度（0.1–10 倍）</string>
+  <string name="recording_touch_summary">%1$d 指 · %2$d 轨迹 · %3$d ms</string>
+  <string name="recording_touch_time">时间（毫秒）</string>
+  <string name="recording_touch_transform">应用整体调整</string>
+  <string name="recording_touch_x">X 坐标</string>
+  <string name="recording_touch_y">Y 坐标</string>
+</resources>

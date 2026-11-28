@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="config_duration_hint">Decimals supported. Changing units keeps the number.</string>
+    <string name="config_duration_error">Enter a duration greater than 0; check the value and unit.</string>
+    <string name="config_rate_error">Greater than 0; maximum %1$s.</string>
+    <string name="config_cooldown_summary">Interval %1$s %2$s</string>
+    <string name="config_scope_position">Original</string>
+    <string name="config_scope_screen">Screen</string>
+    <string name="config_scope_area">Area</string>
+    <string name="config_position_fixed">Fixed position</string>
+    <string name="config_position_detected">Matched target</string>
+    <string name="config_enable">Enable</string>
+    <string name="config_invert">Toggle</string>
+    <string name="config_disable">Disable</string>
+    <string name="config_static_value">Value</string>
+    <string name="config_counter_value">Counter</string>
+    <string name="config_threshold_hint">Lower values require a closer match; increase only if matching is too strict.</string>
+    <string name="config_rule_count_hint">Each match counts as one trigger. Disable the rule at this limit. Action group repetitions within each trigger are configured separately.</string>
+    <string name="config_number_error">Enter a valid number.</string>
+    <string name="config_text_threshold_title">Minimum text similarity</string>
+    <string name="config_number_threshold_title">Minimum recognition confidence</string>
+    <string name="config_text_threshold_hint">Higher values require a closer text match. At 100%, the target must be complete; letter case and whitespace are ignored.</string>
+    <string name="config_number_threshold_hint">Higher values reject less certain OCR results. This does not change the numeric comparison.</string>
+    <string name="config_text_threshold_summary">Similarity ≥ %1$d%%</string>
+    <string name="config_number_threshold_summary">Confidence ≥ %1$d%%</string>
+    <string name="config_interval_incomplete">Incomplete interval</string>
+</resources>

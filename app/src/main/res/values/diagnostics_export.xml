@@ -1,0 +1,3 @@
+<resources>
+    <string name="diagnostics_export_progress">Exporting diagnostic logs…</string>
+</resources>

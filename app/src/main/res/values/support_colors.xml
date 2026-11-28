@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the heart has a dedicated accent; the page inherits the app's blue Material theme. -->
+    <color name="support_heart_red">#D43C50</color>
+</resources>

@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- Generic =================================================================================================== -->
+    <!-- Those values are shared between several dialogs due to their generic meaning, such as name or formatting -->
+
+    <string name="generic_name">Name</string>
+    <string name="generic_select_the_position">Select the position</string>
+<string name="generic_detection_area_title">Detection area</string>
+    <string name="generic_detection_area_desc_empty">You must define a detection area. Click here to define one</string>
+    <string name="generic_condition_threshold_title">Tolerated difference</string>
+
+    <string name="generic_area_desc" translatable="false">[%1$d - %2$d; %3$d - %4$d]</string>
+
+    <!-- Scenario Items ============================================================================================ -->
+
+    <string name="item_event_desc_enabled_children">Enabled</string>
+    <string name="item_event_desc_disabled_children">Disabled</string>
+
+    <string name="item_image_condition_desc_threshold">%1$d%%</string>
+    <string name="item_image_condition_desc_complete_threshold">Difference: %1$d%%</string>
+
+    <string name="item_image_condition_visible">Visible</string>
+    <string name="item_image_condition_not_visible">Not visible</string>
+
+    <string name="item_counter_reached_title">On counter reached</string>
+    <string name="item_counter_reached_desc">Verify the value of a counter modified by an Action</string>
+    <string name="item_counter_reached_details">%1$s %2$s %3$s</string>
+
+    <string name="item_timer_reached_title">On time condition</string>
+    <string name="item_timer_reached_desc">Wait for a duration, or follow a daily, weekly, monthly or Cron schedule.</string>
+    <string name="item_timer_reached_details">Timer reaches %1$s</string>
+
+    <string name="item_broadcast_received_title">On Broadcast received</string>
+    <string name="item_broadcast_received_desc">Fulfilled when a Broadcast is received</string>
+    <string name="item_broadcast_received_details">%1$s received</string>
+
+    <string name="item_color_condition_title">On color detected</string>
+    <string name="item_color_condition_desc">Check whether the pixel at the selected position matches the configured color.</string>
+
+    <string name="item_image_condition_title">On image detected</string>
+    <string name="item_image_condition_desc">Find a reference image at its original position, across the screen or in a selected area.</string>
+
+    <string name="item_text_condition_title">On text detected</string>
+    <string name="item_text_condition_desc">Recognize text in the selected area and match it against the target text.</string>
+
+    <string name="item_number_condition_title">On number detected</string>
+    <string name="item_number_condition_desc">Recognize a number in the selected area and check the configured comparison.</string>
+
+    <string name="item_click_title">Click</string>
+    <string name="item_click_desc">Click somewhere on the screen</string>
+    <string name="item_click_details_on_condition">During %1$s on %2$s</string>
+    <string name="item_click_details_on_condition_unknown">During %1$s on detected condition</string>
+    <string name="item_click_details_at_position">During %1$s</string>
+
+    <string name="item_swipe_title">Swipe</string>
+    <string name="item_swipe_desc">Swipe from a position on the screen to another</string>
+    <string name="item_swipe_details">Duration: %1$s</string>
+
+    <string name="item_pause_title">Wait</string>
+    <string name="item_pause_desc">Pause the detection execution</string>
+    <string name="item_pause_details">During %1$s</string>
+
+    <string name="item_change_counter_title">Change counter</string>
+    <string name="item_change_counter_desc">Add, subtract or set a counter value for use in conditions</string>
+    <string name="item_change_counter_details">%1$s %2$s %3$s</string>
+    <string name="item_change_counter_details_error">Counter is invalid</string>
+
+    <string name="item_toggle_event_title">Change rule state</string>
+    <string name="item_toggle_event_desc">Enable, disable or toggle rules in this scenario</string>
+    <string name="item_toggle_event_details_enable_all">Enable all</string>
+    <string name="item_toggle_event_details_disable_all">Disable all</string>
+    <string name="item_toggle_event_details_invert_all">Invert all</string>
+    <string name="item_toggle_event_details_manual">Change %1$d rules</string>
+    <string name="item_toggle_event_details_error">Target rule not found</string>
+
+    <string name="item_intent_title">Intent</string>
+    <string name="item_intent_desc">Open an app or send an Android broadcast</string>
+    <string name="item_intent_details">Send %1$s</string>
+    <string name="item_intent_details_component_name">Send %1$s to %2$s</string>
+    <string name="item_intent_details_start_activity">Start %1$s</string>
+
+    <string name="item_notification_title">Notification</string>
+    <string name="item_notification_desc">Send a notification to your device</string>
+    <string name="item_notification_details_text">Send \"%1$s\"</string>
+
+    <string name="item_system_action_title">System action</string>
+    <string name="item_system_action_desc">Use an Android system action (back, home or recent apps)</string>
+    <string name="item_system_action_details_text">%1$s</string>
+
+    <string name="item_set_text_title">Write text</string>
+    <string name="item_set_text_desc">Write a text in the currently focused view</string>
+    <string name="item_set_text_details_text">%1$s</string>
+    <string name="item_set_text_details_text_empty">Clear text</string>
+
+    <!-- Dialog Copy =============================================================================================== -->
+
+    <string name="search_view_hint_event_copy">Search rules by name</string>
+    <string name="search_view_hint_action_copy">Search by action name</string>
+    <string name="search_view_hint_condition_copy">Search by condition name</string>
+
+    <string name="list_header_copy_conditions_this">Conditions from this rule</string>
+    <string name="list_header_copy_conditions_this_scenario">Conditions from this Scenario</string>
+    <string name="list_header_copy_conditions_all">Conditions from all Scenarios</string>
+
+    <string name="list_header_copy_action_this">Actions from this rule</string>
+    <string name="list_header_copy_action_this_scenario">Actions from this Scenario</string>
+    <string name="list_header_copy_action_all">Actions from other rules</string>
+
+    <string name="list_header_copy_event_this">Rules from this scene</string>
+    <string name="list_header_copy_event_all">Rules from all scenes</string>
+
+    <!-- Dialog Scenario =========================================================================================== -->
+
+    <string name="dialog_title_scenario_config">Scenario</string>
+
+    <string name="message_empty_screen_event_title">@string/rules_empty_title</string>
+
+    <string name="field_scenario_keep_screen_on_title">Keep screen on</string>
+    <string name="field_scenario_keep_screen_on_enabled">Keep the screen on while the scenario is running.</string>
+    <string name="field_scenario_keep_screen_on_disabled">Use the normal device screen behaviour.</string>
+
+    <string name="field_scenario_fps_limit_title">Limit recognition frequency</string>
+    <string name="field_scenario_fps_limit_desc">Limit checks per second or minute. Lower values increase the checking interval; this does not add waits between actions.</string>
+    <string name="field_scenario_fps_rate_label">Screen checks</string>
+    <string name="field_scenario_fps_rate_unit_label">Per</string>
+    <string name="field_scenario_fps_dropdown_item_second">Second</string>
+    <string name="field_scenario_fps_dropdown_item_minute">Minute</string>
+
+    <string name="field_scenario_fps_limit_disable_rate" translatable="false">∞</string>
+    <string name="field_scenario_quality_title">Detection resolution</string>
+    <string name="field_scenario_quality_description">Lower resolution makes recognition faster; higher resolution keeps more image detail but takes longer. Use the condition preview to check the result after adjusting.</string>
+    <string name="field_scenario_quality_resolution" translatable="false">%1$d x %2$d</string>
+
+    <string name="field_counters_title">Counters</string>
+
+    <!-- Dialog Event ============================================================================================== -->
+<string name="dialog_title_action_type">Action type</string>
+    <string name="message_empty_screen_condition_list_title">No conditions yet</string>
+<string name="message_empty_action_list_title">No actions !</string>
+    <string name="message_empty_action_list_desc">Add at least one action to save this rule. Start conditions are optional.</string>
+    <string name="menu_item_title_actions">Actions</string>
+    <string name="field_event_cooldown_edit_label">Retrigger interval</string>
+
+    <string name="field_operator_title">Operator</string>
+    <string name="field_operator_desc_or">Only one condition must be fulfilled to trigger the actions</string>
+    <string name="field_operator_desc_and">All conditions must be fulfilled to trigger the actions</string>
+
+    <!-- Brief overlays ============================================================================================ --><!-- Ex: "= Hello!"; "< 18" -->
+
+    <!-- Dialog Condition Color ==================================================================================== -->
+
+    <!-- Dialog Condition Image ==================================================================================== -->
+
+    <string name="field_condition_visibility_title">Visibility</string>
+    <string name="field_condition_visibility_desc_present">The condition must be detected</string>
+    <string name="field_condition_visibility_desc_absent">The condition must not be detected</string>
+
+    <string name="field_detection_type_title">Detection type</string>
+    <string name="field_detection_type_desc_exact">Detection at the captured position</string>
+    <string name="field_detection_type_desc_screen">Detection on the whole screen</string>
+
+    <string name="field_select_detection_area_title">Detection Area</string>
+    <string name="field_select_detection_area_desc">In [%1$d, %2$d, %3$d, %4$d]</string>
+
+    <string name="toast_capture_failed">Screenshot failed, no frames were generated.</string>
+
+    <!-- Dialog Condition Text ==================================================================================== -->
+
+    <string name="field_text_to_detect_label">Text to detect</string>
+    <string name="field_text_detection_alphabet_title">Alphabet</string>
+
+    <!-- Dialog Condition Number ==================================================================================== -->
+
+    <string name="field_number_condition_number_format_label">Detection number format</string>
+    <string name="dropdown_item_number_format_auto">Auto-detect</string>
+    <string name="dropdown_item_number_format_auto_helper">Infers separators from the number structure</string>
+    <string name="dropdown_item_number_format_dot_decimal">Dot decimal</string>
+    <string name="dropdown_item_number_format_dot_decimal_helper">Dot is decimal separator (e.g. 1,234.56)</string>
+    <string name="dropdown_item_number_format_comma_decimal">Comma decimal</string>
+    <string name="dropdown_item_number_format_comma_decimal_helper">Comma is decimal separator (e.g. 1.234,56)</string>
+
+    <string name="field_number_condition_effect_title">Condition effect</string>
+    <!--Ex: The detected number must be greater than 10 -->
+    <string name="message_number_condition_static_value_desc">The detected number must be %1$s %2$s</string>
+    <!--Ex: The detected number must be greater than counter "My counter" value -->
+    <string name="message_number_condition_counter_value_desc">The detected number must be %1$s counter \"%2$s\" value</string>
+
+    <string name="comparison_operator_greater_or_equals_full">greater or equal to</string>
+    <string name="comparison_operator_greater_full">greater than</string>
+    <string name="comparison_operator_equals_full">equal to</string>
+    <string name="comparison_operator_lower_or_equals_full">lower or equal to</string>
+    <string name="comparison_operator_lower_full">lower than</string>
+
+    <!-- Dialog Alphabet selection ================================================================================= -->
+
+    <string name="item_alphabet_selection_header">Choose an installed model. Simplified Chinese supports Chinese, English and digits. Import other models in Settings.</string>
+    <string name="item_alphabet_required_header">The following recognition models are required. Import missing models locally to continue.</string>
+
+    <string name="item_alphabet_name_arabic">Arabic</string>
+    <string name="item_alphabet_name_chinese_simplified">Simplified Chinese (English, digits)</string>
+    <string name="item_alphabet_name_chinese_traditional">Chinese traditional</string>
+    <string name="item_alphabet_name_cyrillic">Cyrillic</string>
+    <string name="item_alphabet_name_devanagari">Devanagari</string>
+    <string name="item_alphabet_name_japanese">Japanese</string>
+    <string name="item_alphabet_name_kannada">Kannada</string>
+    <string name="item_alphabet_name_korean">Korean</string>
+    <string name="item_alphabet_name_latin">Latin</string>
+    <string name="item_alphabet_name_tamil">Tamil</string>
+    <string name="item_alphabet_name_telugu">Telugu</string>
+
+    <string name="item_alphabet_name_arabic_desc" translatable="false">أبج</string>
+    <string name="item_alphabet_name_chinese_simplified_desc" translatable="false">汉字</string>
+    <string name="item_alphabet_name_chinese_traditional_desc" translatable="false">漢字</string>
+    <string name="item_alphabet_name_cyrillic_desc" translatable="false">АБВ</string>
+    <string name="item_alphabet_name_devanagari_desc" translatable="false">अआइ</string>
+    <string name="item_alphabet_name_japanese_desc" translatable="false">あア日</string>
+    <string name="item_alphabet_name_kannada_desc" translatable="false">ಅಆಇ</string>
+    <string name="item_alphabet_name_korean_desc" translatable="false">가나다</string>
+    <string name="item_alphabet_name_latin_desc" translatable="false">ABC</string>
+    <string name="item_alphabet_name_tamil_desc" translatable="false">அஆஇ</string>
+    <string name="item_alphabet_name_telugu_desc" translatable="false">అఆఇ</string>
+
+    <!-- Dialog Condition Counter Reached ========================================================================== -->
+
+    <string name="dialog_title_counter_reached">Counter value reached</string>
+    <string name="dropdown_comparison_operator_label">Operator</string>
+
+    <string name="field_change_counter_check_effect_title">Condition effect</string>
+    <string name="field_change_counter_check_effect_desc">%1$s %2$s %3$s</string> <!-- Toto = Tata; Toto <= Tata... -->
+
+    <!-- Dialog Condition Timer Reached ============================================================================ -->
+
+    <string name="dialog_title_timer_reached">Time condition</string>
+
+    <string name="input_field_label_timer_duration_no_unit">After</string>
+
+    <string name="field_timer_restart_title">Restart when reached</string>
+    <string name="field_timer_restart_desc_on">Once reached, the timer will restart, allowing this condition to be fulfilled again</string>
+    <string name="field_timer_restart_desc_off">Once reached, the timer will not be restarted, meaning that this condition can be fulfilled only once</string>
+
+    <!-- Dialog Condition broadcast received ======================================================================= -->
+
+    <string name="dialog_title_broadcast_received">Broadcast received</string>
+
+    <!-- Dialog Action Click ======================================================================================= -->
+
+    <string name="dialog_title_click">Click</string>
+    <string name="dialog_title_condition_selection">Select a condition</string>
+
+    <string name="field_click_type_title">Click on</string>
+    <string name="field_click_type_desc_on_condition">Click on the detected condition</string>
+    <string name="field_click_type_desc_on_position">Click on the selected position</string>
+
+    <string name="field_condition_selection_title_and_operator">Target condition</string>
+    <string name="field_condition_selection_desc_and_operator">%1$s</string>
+    <string name="field_condition_selection_desc_and_operator_not_found">Select the screen condition used for positioning.</string>
+
+    <string name="field_condition_selection_title_or_operator">First matching target</string>
+    <string name="field_condition_selection_desc_or_operator">Use the position of the first matching screen condition in this rule check.</string>
+
+    <string name="field_click_position_desc">Click on %1$d, %2$d</string>
+
+    <string name="field_click_offset_title">Click offset</string>
+    <string name="field_click_offset_desc_none">None</string>
+    <string name="field_click_offset_desc" translatable="false">X=%1$d Y=%2$d</string>
+    <string name="field_click_offset_x" translatable="false">X</string>
+    <string name="field_click_offset_y" translatable="false">Y</string>
+
+    <!-- Dialog Action Swipe ======================================================================================= -->
+
+    <string name="dialog_title_swipe">Swipe</string>
+
+    <string name="field_swipe_positions_title">Swipe positions</string>
+    <string name="field_swipe_positions_desc">Swipe from %1$d, %2$d to %3$d, %4$d</string>
+
+    <!-- Dialog Action Pause ======================================================================================= -->
+
+    <string name="dialog_title_pause">Wait</string>
+
+    <!-- Dialog Action Intent ====================================================================================== -->
+
+    <string name="dialog_title_intent">Intent</string>
+    <string name="dialog_title_intent_flags">Flags</string>
+    <string name="dialog_title_intent_actions">Choose an app action</string>
+    <string name="dialog_title_intent_component_name">Component name</string>
+    <string name="dialog_title_application_selection">Select an application</string>
+
+    <string name="menu_item_title_advanced">Advanced</string>
+    <string name="menu_item_title_simple">Simple</string>
+
+    <string name="field_application_selection_title">Select an application</string>
+    <string name="field_application_selection_desc">Start an application when this action is executed</string>
+
+    <string name="dropdown_intent_sending_type_label">Type</string>
+    <string name="dropdown_intent_sending_type_item_activity">Start Activity</string>
+    <string name="dropdown_intent_sending_type_item_broadcast">Send Broadcast</string>
+
+    <string name="field_intent_action_label">Action</string>
+    <string name="field_intent_broadcast_action_label">Broadcast event identifier</string>
+    <string name="field_intent_flags_label">Flags</string>
+    <string name="field_intent_component_name_label">Component name</string>
+
+    <string name="field_intent_extra_title">Extras</string>
+
+    <!-- Dialogs Intent Extras ===================================================================================== -->
+
+    <string name="dialog_intent_extra_title">Extra</string>
+
+    <string name="field_intent_extra_key_label">Key</string>
+    <string name="field_intent_extra_value_title">Value</string>
+
+    <string name="dropdown_intent_extra_type_title">Value type</string>
+    <string name="dropdown_intent_extra_type_item_boolean" translatable="false">Boolean</string>
+    <string name="dropdown_intent_extra_type_item_byte" translatable="false">Byte</string>
+    <string name="dropdown_intent_extra_type_item_char" translatable="false">Char</string>
+    <string name="dropdown_intent_extra_type_item_double" translatable="false">Double</string>
+    <string name="dropdown_intent_extra_type_item_int" translatable="false">Integer</string>
+    <string name="dropdown_intent_extra_type_item_float" translatable="false">Float</string>
+    <string name="dropdown_intent_extra_type_item_short" translatable="false">Short</string>
+    <string name="dropdown_intent_extra_type_item_string" translatable="false">String</string>
+
+    <string name="dropdown_extra_boolean_item_true" translatable="false">True</string>
+    <string name="dropdown_extra_boolean_item_false" translatable="false">False</string>
+
+    <!-- Dialog Action Change Counter ============================================================================== -->
+
+    <string name="dialog_title_change_counter">Change counter</string>
+
+    <string name="field_counter_operation_value_label">Value</string>
+    <string name="dropdown_counter_operation_item_add" translatable="false">+</string>
+    <string name="dropdown_counter_operation_item_set" translatable="false">=</string>
+    <string name="dropdown_counter_operation_item_minus" translatable="false">-</string>
+
+    <string name="field_change_counter_effect_title">Action effect</string>
+    <string name="field_change_counter_effect_desc_set">%1$s = %2$s</string> <!-- Toto = Tata -->
+    <string name="field_change_counter_effect_desc_operation">%1$s = %1$s %2$s %3$s</string> <!-- Toto = Toto + Tata -->
+
+    <!-- Dialogs Action ToggleEvent ================================================================================ -->
+
+    <string name="dialog_title_toggle_event">Rule state</string>
+    <string name="dialog_title_events_toggle">Select rule states</string>
+
+    <string name="list_header_rules">@string/rules_title</string>
+<string name="field_change_all_title">All rules</string>
+    <string name="field_change_all_desc_manual">Choose which rules to change below</string>
+    <string name="field_change_all_desc_enable_all">Enable all rules in this scenario</string>
+    <string name="field_change_all_desc_invert_all">Toggle all rules in this scenario</string>
+    <string name="field_change_all_desc_disable_all">Disable all rules in this scenario. The scenario stops when all rules are disabled.</string>
+
+    <string name="field_select_toggle_events_title">%1$d rules selected</string>
+    <string name="field_select_toggle_events_title_empty">No rules selected</string>
+    <string name="field_select_toggle_events_desc_empty">Select at least one rule to change</string>
+
+    <!-- Dialogs Notification ===================================================================================== -->
+
+    <string name="dialog_title_notification">Notification</string>
+    <string name="field_notification_message_text_label">Content</string>
+
+    <string name="field_dropdown_notification_importance_title">Alert style</string>
+    <string name="field_dropdown_item_notification_importance_type_low">Silent notification</string>
+    <string name="field_dropdown_item_notification_importance_type_low_desc">Appears in the notification shade without a sound.</string>
+    <string name="field_dropdown_item_notification_importance_type_default">Sound alert</string>
+    <string name="field_dropdown_item_notification_importance_type_default_desc">Plays a sound without a banner.</string>
+    <string name="field_dropdown_item_notification_importance_type_high">Sound and banner alert</string>
+    <string name="field_dropdown_item_notification_importance_type_high_desc">Plays a sound and shows a banner at the top of the screen.</string>
+
+    <string name="button_notification_config">System notification settings</string>
+    <string name="message_notification_config">Actual alerts depend on system notification settings and Do Not Disturb.</string>
+
+    <!-- Dialogs Action System ===================================================================================== -->
+
+    <string name="dialog_title_system_action">System action</string>
+
+    <string name="field_dropdown_system_action_type_title">Type</string>
+    <string name="field_dropdown_system_action_type_back">Back</string>
+    <string name="field_dropdown_system_action_type_home">Home</string>
+    <string name="field_dropdown_system_action_type_recent_apps">Recent apps</string>
+
+    <!-- Dialogs Action WriteText ================================================================================== -->
+
+    <string name="dialog_title_set_text_action">Write text</string>
+
+    <string name="field_input_set_text_text_to_write_title">Text</string>
+    <string name="field_set_text_validate_title">Submit after input</string>
+    <string name="field_set_text_validate_desc_enabled">Request the input field’s keyboard action after writing, such as Done, Search or Send. The target app determines its effect.</string>
+    <string name="field_set_text_validate_desc_disabled">Just write the text</string>
+    <string name="message_set_text_focus">Click the target input field before entering text. Add a wait action beforehand if needed. Some apps do not support automated text input; check this with step debugging.</string>
+
+    <!-- Dialogs Counters ========================================================================================== -->
+
+    <string name="dialog_title_counters_config">Counters</string>
+
+    <string name="message_empty_counter_name_list_title">No counter defined</string>
+    <string name="message_empty_counter_name_list_desc">A Counter stores a numeric value that can be changed, verified or used in your Actions or Conditions</string>
+
+    <string name="item_counter_desc_collapsed_no_reference">This counter is unused. (%1$s)</string>
+    <string name="item_counter_desc_collapsed_referenced">This counter is referenced %1$d times. (%2$s)</string>
+    <string name="item_counter_desc_expanded_no_reference">This counter is unused.</string>
+    <string name="item_counter_desc_expanded_referenced">This counter is referenced %1$d times.</string>
+
+    <string name="field_label_counter_starting_value">Starting value</string>
+
+    <string name="button_text_counter_actions_references">%1$d write</string>
+    <string name="button_text_counter_actions_no_reference">Never changed</string>
+    <string name="button_text_counter_conditions_references">%1$d read</string>
+    <string name="button_text_counter_conditions_no_reference">Never read</string>
+
+    <string name="button_text_counter_delete">Delete counter</string>
+    <string name="button_text_counter_delete_and_replace">Replace and delete</string>
+    <string name="message_replace_by">Replace by …</string>
+
+    <string name="dialog_title_new_counter">New Counter</string>
+    <string name="field_new_counter_starting_value">Starting value</string>
+    <string name="field_counter_name_already_declared">This counter name already exists</string>
+
+    <string name="field_counter_selection_title_empty">No counter selected</string>
+    <string name="field_counter_selection_desc">Starting value: %1$s</string>
+    <string name="field_counter_selection_desc_empty">Click here to select a counter</string>
+
+    <!-- Dialogs copy fix ===================================================================================== -->
+
+    <string name="dialog_title_copy_fix">Resolve issues</string>
+
+    <string name="item_header_event_copy_fix">One or more items in this copy are referencing an unreachable item.\nClick on the problematic item to fix those issues.</string>
+
+    <string name="item_copy_fix_description_ok">Item is valid</string>
+    <string name="item_copy_fix_description_missing">Missing referenced item(s)</string>
+
+    <!-- Dialogs warning/error ===================================================================================== -->
+
+<string name="warning_dialog_message_event_delete_associated_action">Other actions reference this rule. Deleting it clears those references and may remove dependent actions. Save the scene to apply the changes.</string>
+    <string name="warning_dialog_message_condition_delete_associated_action">This condition have one or more actions referencing it. Deleting this condition will delete the associated actions as well.\nAre you sure ?</string>
+    <string name="warning_dialog_message_close_without_saving">You have unsaved modifications, do you want to discard them?</string>
+    <string name="warning_dialog_message_delete">You are about to delete this item, are you sure ?</string>
+
+    <string name="error_dialog_message_scenario_saving">Your scenario can\'t be saved due to an internal error.\nDo you want to modify it or cancel all your modifications ?</string>
+    <string name="error_dialog_message_error_native_lib">The local recognition component could not be loaded. Install the complete app package for this device architecture and try again. If the issue persists, export diagnostic logs from Settings.</string>
+    <string name="error_dialog_message_screen_capture_unsupported">The screen image could not be read. Grant screen capture permission again and retry. If it still fails, export diagnostic logs from Settings to investigate device compatibility.</string>
+
+    <!-- Content description ======================================================================================= -->
+    <!--They are use as accessibility texts for visually impaired people. They will not be displayed but spoken. -->
+
+    <string name="content_desc_event_state">The state of the event</string>
+    <string name="content_desc_conditions_count">Number of conditions in this rule</string>
+    <string name="content_desc_actions_count">Number of actions in this rule</string>
+    <string name="content_desc_image_condition">The image to be detected</string>
+    <string name="content_desc_open_event_list">Open the rule list</string>
+    <string name="content_desc_application_icon">The icon of the application to start.</string>
+
+    <!-- Click presets -->
+    <!-- Personal build: click presets use English as fallback outside Simplified Chinese. -->
+    <string name="item_click_single_title" tools:ignore="MissingTranslation">Single click</string>
+</resources>

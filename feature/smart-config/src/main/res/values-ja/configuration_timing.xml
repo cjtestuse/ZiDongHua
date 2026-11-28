@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_actions_screen">画面操作</string>
+    <string name="config_actions_wait">待機と同期</string>
+    <string name="config_actions_apps">アプリとシステム</string>
+    <string name="config_actions_flow">ロジックと管理</string>
+    <string name="config_wait_duration_title">一定時間待つ</string>
+    <string name="config_wait_preset">%1$s秒</string>
+    <string name="config_wait_hint">アニメーションには固定時間の待機を使います。読み込み時間が変わる場合は条件を待ちます。</string>
+    <string name="config_gap_then">成立側</string>
+    <string name="config_gap_else">不成立側</string>
+</resources>
