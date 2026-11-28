@@ -44,8 +44,10 @@ jobs:
       - name: Verify native archive integrity helpers
         run: ./gradlew -p build-logic :source-download:test :source-download:validatePlugins --max-workers=2
       - name: Test and build without official signing credentials
+        env:
+          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=https://repo.maven.apache.org/maven2
         run: >-
           ./gradlew testFDroidDebugUnitTest :app:lintFDroidRelease :app:assembleFDroidRelease
-          -Pandroid.injected.build.abi=arm64-v8a -Pandroid.injected.testOnly=false --max-workers=2
+          -Pandroid.injected.build.abi=arm64-v8a -Pandroid.injected.testOnly=false --max-workers=2 --continue --info
       - name: Check the built APK for private data
         run: python3 scripts/check-release-privacy.py app/build/intermediates/apk/fDroid/release/app-fDroid-arm64-v8a-release-unsigned.apk
