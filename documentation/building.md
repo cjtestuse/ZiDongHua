@@ -3,7 +3,7 @@
 需要 JDK 21、Android SDK 37、Build Tools 37.0.0、NDK 28.2.13676358、CMake 3.22.1；设置 ANDROID_HOME 指向自己的 SDK。Gradle Wrapper 已固定版本及分发包 SHA-256。构建辅助检查使用 Python 3.10 或更新版本的标准库。
 
 ```sh
-sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
+sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
 ./gradlew testFDroidDebugUnitTest :app:lintFDroidRelease :app:assembleFDroidRelease \
   -Pandroid.injected.build.abi=arm64-v8a -Pandroid.injected.testOnly=false --max-workers=2
 ```

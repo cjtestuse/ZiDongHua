@@ -40,7 +40,7 @@ jobs:
           cmdline-tools-version: '15859902'
           log-accepted-android-sdk-licenses: false
       - name: Install Android build tools
-        run: sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
+        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
       - name: Verify native archive integrity helpers
         run: ./gradlew -p build-logic :source-download:test :source-download:validatePlugins --max-workers=2
       - name: Test and build without official signing credentials
