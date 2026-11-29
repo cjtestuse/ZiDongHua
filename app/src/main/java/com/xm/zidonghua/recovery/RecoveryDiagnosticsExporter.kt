@@ -65,7 +65,7 @@ internal class RecoveryDiagnosticsExporter(private val context: Context) {
                     }.toString(2).toByteArray())
                     entry("README.txt", """
                         ZiDongHua recovery diagnostics / 恢复模式诊断
-                        failure.json: fixed failure classification, time, exception type and bounded code frames. No exception messages or source paths.
+                        failure.json: fixed failure classification, time, exception type, bounded code frames and known missing database-upgrade version numbers. No exception messages, SQL or source paths.
                         The most recent record is retained after retry and may predate the currently installed APK. APP_BUILD events identify earlier builds.
                         logs/: bounded structured app diagnostics, read without opening the database or user settings. Missing/old-format lines are omitted.
                         device.json: current APK hash/version and basic Android/device specification. No unique device identifiers.

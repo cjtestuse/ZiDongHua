@@ -27,6 +27,18 @@ class StartupFailureTests {
         assertEquals(failure, StartupFailure.fromJson(failure.toJson()))
     }
 
+    @Test fun `missing database upgrade records only validated version numbers`() {
+        val failure = StartupFailure.capture(IllegalStateException(
+            "A migration from 1 to 2 was required but not found. SYNTHETIC_PRIVATE_SQL_OR_INPUT"))
+        assertEquals(StartupFailureReason.DATA_FORMAT, failure.reason)
+        assertEquals(DatabaseUpgradeFailure(1, 2), failure.databaseUpgrade)
+        assertFalse(failure.toJson().toString().contains("SYNTHETIC_PRIVATE"))
+        assertEquals(failure, StartupFailure.fromJson(failure.toJson()))
+        val malformed = failure.toJson().put("databaseUpgrade", org.json.JSONObject()
+            .put("fromVersion", "private data").put("toVersion", 99999).put("status", "MISSING_PATH"))
+        assertNull(StartupFailure.fromJson(malformed).databaseUpgrade)
+    }
+
     @Test fun `failure survives a new store and retry acknowledges without deleting the report`() {
         val store = StartupFailureStore(context)
         val failure = StartupFailure.capture(IllegalStateException("fixture"))

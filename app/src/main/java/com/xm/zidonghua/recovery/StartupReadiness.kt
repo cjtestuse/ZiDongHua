@@ -25,7 +25,7 @@ internal interface StartupEntryPoint {
     fun repository(): IRepository
 }
 
-/** Every process starts unvalidated. No migration, destructive fallback, or automatic data reset. */
+/** Verify each process against the schema, applying declared upgrades without a destructive reset. */
 internal object StartupReadiness {
     internal val ready = MutableStateFlow(false)
     private val mutex = Mutex()

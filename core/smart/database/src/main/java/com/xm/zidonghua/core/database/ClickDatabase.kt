@@ -17,6 +17,7 @@
 package com.xm.zidonghua.core.database
 
 import androidx.room.Database
+import androidx.room.AutoMigration
 
 import com.xm.zidonghua.core.database.entity.ActionEntity
 import com.xm.zidonghua.core.database.entity.ConditionEntity
@@ -42,6 +43,8 @@ import javax.inject.Singleton
         CountersEntity::class,
     ],
     version = DATABASE_VERSION,
+    // Modified 2026-11-28: add scene execution defaults without discarding configured rules.
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
     exportSchema = true,
 )
 abstract class ClickDatabase : ScenarioDatabase()
